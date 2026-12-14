@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Amount of layers of leaves before the inside of the leaves is culled.\n1 = Fastest but least good-looking.\n2 = Recommended.\n4 = Slowest but most good-looking.": "Cantidad de capas de hojas antes de que se elimine el interior de las hojas.\n1 = Más rápido pero menos atractivo visualmente.\n2 = Recomendado.\n4 = Más lento pero más atractivo visualmente.",
+  "Enables Cull Less Leaves mod.": "Activa el mod Cull Less Leaves."
+ }
+}

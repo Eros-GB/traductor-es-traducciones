@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Acceleration Change Chance": "Probabilidad de cambio de aceleración",
+  "Advanced Settings": "Ajustes avanzados",
+  "Base Max Age": "Edad máxima Base",
+  "Can Spawn in Rain": "Puede aparecer en lluvia",
+  "Cave Dust Settings": "Configuración de polvo de cueva",
+  "Color": "Color",
+  "Daily Random": "Aleatorio diario",
+  "Enabled Effects": "Efectos habilitados",
+  "End Time": "Hora de finalización",
+  "Exclude Biomes": "Excluir biomas",
+  "Fade Duration": "Duración del desvanecimiento",
+  "Falling Leaves Settings": "Configuración de hojas caídas",
+  "Firefly Settings": "Configuración de luciérnagas",
+  "Flowers": "Flores",
+  "Frequency Modifiers": "Modificadores de frecuencia",
+  "Grass": "Pasto",
+  "Lay Flat on the Ground": "Acostarse plano en el suelo",
+  "Max Acceleration": "Aceleración máxima",
+  "Maximum Temperature": "Temperatura máxima",
+  "Minimum Temperature": "Temperatura mínima",
+  "Right Angle Snap When Laying Flat": "Alineación exacta al acostarse",
+  "Spawn Chance": "Probabilidad de aparición",
+  "Spawn Ripples": "Generar ondas",
+  "Start Time": "Hora de inicio",
+  "Tall Flowers": "Flores altas",
+  "Tall Grass": "Pasto alto"
+ }
+}

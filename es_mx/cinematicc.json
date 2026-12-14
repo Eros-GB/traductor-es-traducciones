@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Amount by which the zoom factor changes per mouse wheel 'step'.": "Cantidad con la que cambia el factor de zoom por cada 'paso' de la rueda del ratón.",
+  "Animation Duration (ms)": "Duración de la animación (ms)",
+  "Cinematic Controls": "Controles cinematográficos",
+  "Cinematic Zoom": "Zoom cinematográfico",
+  "Default zoom factor for first person view. Now without limits.": "Factor de zoom por defecto para la vista en primera persona. Ahora sin límites.",
+  "Default zoom factor for third person views. Now without limits.": "Factor de zoom por defecto para las vistas en tercera persona. Ahora sin límites.",
+  "Duration of zoom and cinematic bars fade in/out animation in milliseconds.": "Duración de la animación de entrada/salida del zoom y las barras cinematográficas en milisegundos.",
+  "Enable Zoom Sounds": "Activar sonidos de zoom",
+  "Enable zoom sounds (activate/deactivate). If disabled, no sounds will play when zooming.": "Activar sonidos de zoom (activar/desactivar). Si se desactiva, no se reproducirán sonidos al hacer zoom.",
+  "First Person Default Zoom": "Zoom por defecto en primera persona",
+  "Maximum Zoom Factor": "Factor de zoom máximo",
+  "Maximum zoom factor (smallest zoom) that can be reached. Now without limits.": "Factor de zoom máximo (zoom más pequeño) que se puede alcanzar. Ahora sin límites.",
+  "Minimum Zoom Factor": "Factor de zoom mínimo",
+  "Minimum zoom factor (largest zoom) that can be reached. Now without limits.": "Factor de zoom mínimo (zoom más grande) que se puede alcanzar. Ahora sin límites.",
+  "Smooth Zoom Speed": "Velocidad suave del zoom",
+  "Third Person Default Zoom": "Zoom por defecto en tercera persona",
+  "Zoom Step": "Paso del zoom",
+  "Zoom activated": "Zoom activado",
+  "Zoom deactivated": "Zoom desactivado",
+  "Zoom smoothing speed when using mouse wheel (0.001 = very slow, 1.0 = instant).": "Velocidad de suavizado del zoom al usar la rueda del ratón (0.001 = muy lento, 1.0 = instantáneo)."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "The server does not have %s installed. Please remove the mod from your game or install it on the server as well.": "El servidor no tiene %s instalado. Por favor elimina el mod de tu juego o instálo también en el servidor.",
+  "Version mismatch for %s. The server expects version %s, but you currently have %s installed. Please install the correct version.": "Incompatibilidad de versiones para %s. El servidor espera la versión %s, pero actualmente tienes instalada la versión %s. Por favor instala la versión correcta.",
+  "You do not have %s installed. Please install %s version %s to play on this server.": "No tienes %s instalado. Por favor instala la versión %s de %s para jugar en este servidor."
+ }
+}

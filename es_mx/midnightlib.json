@@ -1,6 +1,8 @@
 {
  "revisadas": {},
  "ia": {
+  "Common Library for Team MidnightDust's mods.": "Biblioteca común para los mods de Team MidnightDust.",
+  "Common Library for Team MidnightDust's mods.\nProvides a config api, automatic integration with other mods, common utils, and cosmetics.": "Biblioteca común para los mods de Team MidnightDust.\nProporciona una API de configuración, integración automática con otros mods, utilidades comunes y cosméticos.",
   "Editing list at index %s": "Editando lista en el índice %s",
   "Open color chooser": "Abrir selector de color",
   "Open file chooser": "Abrir selector de archivos"

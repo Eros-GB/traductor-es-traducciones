@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Duermo en una cama muchísimo más cara que la tuya": "Duermo en una cama mucho más cara que la tuya",
+  "El cooldown de la cama para el jugador %s ha sido reiniciado.": "El tiempo de espera de la cama para el jugador %s se ha reiniciado.",
+  "El cooldown de las camas ahora es de %s horas y %s minutos.": "El tiempo de espera de las camas ahora es de %s horas y %s minutos.",
+  "Intenta establecer un nuevo punto de aparición antes de que acabe el tiempo.": "Intenta establecer un nuevo punto de reaparición antes de que acabe el tiempo.",
+  "Punto de reaparición fijado. ¡Que empiece la cuenta atrás!": "Punto de reaparición establecido. ¡Que comience la cuenta atrás!",
+  "Un administrador ha reiniciado tu cooldown de la cama.": "Un administrador ha reiniciado tu tiempo de espera de la cama.",
+  "¡Quieto ahí, vaquero! No puedes poner otra cama por %s minutos y %s segundos.": "¡Quieto ahí, vaquero! No puedes poner otra cama por %s minutos y %s segundos."
+ }
+}

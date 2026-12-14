@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Anchor": "Ancla",
+  "Anchor Offset": "Desplazamiento de ancla",
+  "And %s Other Item": "Y %s Otro Ítem",
+  "And %s Other Items": "Y %s Otros Ítems",
+  "Category Blacklist": "Lista negra de categorías",
+  "Category Whitelist": "Lista blanca de categorías",
+  "Default Behavior": "Comportamiento por defecto",
+  "Display": "Pantalla",
+  "Display Experience": "Mostrar experiencia",
+  "Display Total": "Mostrar Total",
+  "Experience": "Experiencia",
+  "Experience (%s)": "Experiencia (%s)",
+  "Experience Color": "Color de experiencia",
+  "Filtering": "Filtrado",
+  "Grouped Items Color": "Color de ítems agrupados",
+  "Items Blacklist": "Lista negra de ítems",
+  "Items Color": "Color de ítems",
+  "Items Whitelist": "Lista blanca de ítems",
+  "Loot Journal Options": "Opciones del diario de botín",
+  "Max Queued Notifications": "Notificaciones en cola máximas",
+  "Max Visible Notifications": "Notificaciones máx. visibles",
+  "Notification Lifetime": "Duración de notificación",
+  "Notification Separation": "Separación de notificaciones",
+  "Positioning": "Posicionamiento",
+  "Style": "Estilo",
+  "Use Rarity Color": "Usar Color de raridad"
+ }
+}

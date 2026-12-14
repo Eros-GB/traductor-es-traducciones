@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s px": "%s px",
+  "%s%% of players are sleeping. [%s/%s]": "%s%% jugadores están durmiendo. [%s/%s]",
+  "Bottom Center": "Centro inferior",
+  "Bottom Left": "Esquina inferior izquierda",
+  "Bottom Right": "Esquina inferior derecha",
+  "Center Center": "Centro central",
+  "Center Left": "Lado izquierdo central",
+  "Center Right": "Lado derecho central",
+  "Clock Alignment": "Alineación del reloj",
+  "Clock Margin": "Margen del reloj",
+  "Clock Scale": "Escala del reloj",
+  "Config %s is currently set to: %s": "La configuración %s está actualmente establecida en: %s",
+  "Config %s is now set to: %s": "La configuración %s ahora está establecida en: %s",
+  "Failed to set config: %s": "Falló al establecer la configuración: %s",
+  "Hourglass Config": "Reloj de arena: Configuración",
+  "Hourglass does not control this dimension.": "El Reloj de arena no controla esta dimensión.",
+  "Prevent Clock Wobble": "Prevenir el temblor del reloj",
+  "The time speed is %s": "La velocidad del tiempo es %s",
+  "Top Center": "Centro superior",
+  "Top Left": "Esquina superior izquierda",
+  "Top Right": "Esquina superior derecha"
+ }
+}

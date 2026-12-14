@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Blur Config": "Configuración de desenfoque",
+  "Blur Exclusions": "Exclusiones de desenfoque",
+  "Ease Animation": "Animación suave",
+  "Fade Out Time (in milliseconds)": "Tiempo de desvanecimiento (en milisegundos)",
+  "Fade Time (in milliseconds)": "Tiempo de desvanecimiento (en milisegundos)",
+  "Gradient End Alpha": "Transparencia final del degradado",
+  "Gradient End Color": "Color final del degradado",
+  "Gradient Start Alpha": "Transparencia inicial del degradado",
+  "Gradient Start Color": "Color inicial del degradado",
+  "Log screen title": "Mostrar título de la pantalla de registro",
+  "Radius": "Radio",
+  "Screens": "Pantallas",
+  "Strange effect...": "Efecto extraño...",
+  "Style": "Estilo"
+ }
+}

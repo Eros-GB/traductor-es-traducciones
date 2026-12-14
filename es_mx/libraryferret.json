@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Creative mode option, disable item group..": "Opción de modo creativo, desactivar grupo de ítems.",
+  "Do you want to save the changes applied ?": "¿Quieres guardar los cambios aplicados?",
+  "Do you want to save the changes applied to the configuration in the properties file? If you do not, your changes will be lost at the end of the minecraft instance.": "¿Quieres guardar los cambios aplicados a la configuración en el archivo de propiedades? Si no lo haces, tus cambios se perderán al final de la instancia de Minecraft.",
+  "Enable or disable the \"Ferret item\" group in the creative menu. To completely disable items/blocks, use a custom datapack or use the mod KubeJS/Crafttweaker.": "Activar o desactivar el grupo \"Ítem de Ferret\" en el menú creativo. Para desactivar completamente ítems/bloques, usa un datapack personalizado o usa el mod KubeJS/Crafttweaker.",
+  "Welcome to the configuration interface.\n\nThe list on the right display the property groups, once a group is selected you can click on the \"option...\" button (you can do the same with a double click on the desired item),  then the list will display you the properties of the selected group, select any property from the list to display it on the left panel.\n\nPress the \"back\" button to return to the main screen which displays the groups.\n\nFor reset all config, open the file with the button \"Open file\" and delete the content then restart Minecraft.": "Bienvenido a la interfaz de configuración.\n\nLa lista a la derecha muestra los grupos de propiedades; una vez seleccionado un grupo, puedes hacer clic en el botón \"opción...\" (también puedes hacerlo con un doble clic en el ítem deseado), luego la lista mostrará las propiedades del grupo seleccionado, selecciona cualquier propiedad de la lista para mostrarla en el panel izquierdo.\n\nPresiona el botón \"atrás\" para volver a la pantalla principal que muestra los grupos.\n\nPara restablecer toda la configuración, abre el archivo con el botón \"Abrir archivo\", borra el contenido y reinicia Minecraft."
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Afternoon": "Tarde",
+  "Back Pain": "Dolor de espalda",
+  "Campfire Resting": "Descanso en fogata",
+  "Campfire Resting Changes Weather": "Fogata descansa cambia el tiempo",
+  "Cooldown between Resting times at Campfire": "Tiempo de espera entre descansos en la Fogata",
+  "Midnight": "Medianoche",
+  "Night": "Noche",
+  "Rest": "Descansar",
+  "Resting Clears Current Weather Condition": "Descanso limpia condición de tiempo actual",
+  "Resting a at campfire will clear the current weather effect. (Doesn't interfere with changing weather gamerule)": "Descansar frente a una fogata limpiará el efecto del clima actual. (No interfiere con el cambio de tiempo gamerule)",
+  "Resting at a Campfire has a chance to alter the current weather": "Descansar en una fogata tiene un porcentaje de alterar el clima actual",
+  "Selected": "Seleccionado",
+  "Sets a cooldown between rests in ticks": "Establece un tiempo de espera entre descansos en ticks",
+  "Sunrise": "Amanecer"
+ }
+}

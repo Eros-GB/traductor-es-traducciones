@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Actions": "Acciones",
+  "Chat Mention": "Mención en chat",
+  "Chat Messages": "Mensajes de chat",
+  "Effects": "Efectos",
+  "Effects/Potions": "Efectos/poción",
+  "Empty Hotbar": "Barra de ítems vacía",
+  "ExtraSounds": "ExtraSounds",
+  "Footstep": "Paso",
+  "Hotbar": "Barra de ítems",
+  "Inventory": "Inventario",
+  "Item Drop": "Caída de ítem",
+  "Poof": "Poof",
+  "This volume is applied when Item interactions, Block interactions and Entity events.": "Este volumen se aplica cuando hay interacciones de Ítem, interacciones de Bloque y eventos de Entidad.",
+  "Typing": "Escribiendo"
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  " └ Average Bubble Particle Lifetime": " └ Vida media de partículas de burbuja",
+  " └ Bubble Biome Color Intensity": " └ Intensidad del color de la burbuja del bioma",
+  " └ Bubble Pop Sound Volume": " └ Volumen del sonido de la burbuja",
+  " └ Enable sound when opening chests or barrels underwater": " └ Activar sonido al abrir cofres o barriles bajo el agua",
+  " └ Maintain bubble velocity for bubble pop particles": " └ Mantener la velocidad de la burbuja para las partículas de pop",
+  "Additional Features": "Características adicionales",
+  "Default: §aYes§f": "Predeterminado: §aSí§f",
+  "Default: §b10%§f": "Predeterminado: §b10%§f",
+  "Default: §b65%§f": "Predeterminado: §b65%§f",
+  "Default: §cNo§f": "Predeterminado: §cNo§f",
+  "Enable Barrel Bubbles": "Activar burbujas en barriles",
+  "Enable Biome Dependent Bubble Colors": "Activar colores de burbujas dependientes del bioma",
+  "Enable Bubble Physics": "Activar física de burbujas",
+  "Enable Bubble Pop Particles": "Activar partículas de pop de burbuja",
+  "Enable Chest Bubbles": "Activar burbujas en cofres",
+  "Enable Explosion Bubbles": "Activar burbujas de explosión",
+  "Enables overhauled bubble physics when colliding with blocks or entities. \nDefault: §aYes§f \n§dℹ Note:§f This does not currently work for bubbles from soul sand or magma blocks.": "Activa la física de burbuja mejorada al chocar con bloques o entidades.\nPredeterminado: §aSí§f \n§dℹ Nota:§f Esto no funciona actualmente para las burbujas provenientes de arena de almas o bloques de magma.",
+  "Make Bubbles Pop Configuration": "Configuración de burbujas Pop",
+  "The time it takes for a bubble to pop underwater. \nBy default, this is set longer than in vanilla to allow bubbles to reach the water surface. \nDefault: §b32.0§f §7(Vanilla: 8.0)§f": "El tiempo que tarda una burbuja en romperse bajo el agua.\nPor defecto, este valor se establece más alto que en la versión base para permitir que las burbujas lleguen a la superficie del agua.\nPredeterminado: §b32.0§f §7(Versión base: 8.0)§f",
+  "Tints all bubble types depending on the water color. \nDefault: §aYes§f": "Añade un tinte a todos los tipos de burbuja según el color del agua.\nPredeterminado: §aSí§f"
+ }
+}

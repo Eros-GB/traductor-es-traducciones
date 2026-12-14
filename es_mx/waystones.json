@@ -17,6 +17,7 @@
   "Deepslate Waystone": "Waystone de pizarra profunda",
   "Ender Waystone": "Waystone de piedra del End",
   "Ensures that pretty much every village will have a waystone, by spawning it as early as possible. In addition, this means waystones will generally be located in the center of the village.": "Asegura que prácticamente todas las aldeas tengan una waystone, generándola lo antes posible. Además, esto significa que las waystones generalmente se ubicarán en el centro de la aldea.",
+  "Global Waystone Setup Requires Creative Mode": "Configuración de piedra Global requiere modo creativo",
   "How much xp is needed per leashed animal to travel with you.": "Cuánta XP se necesita por animal atado para viajar contigo.",
   "If enabled, JourneyMap waypoints will be created for each activated waystone.": "Si se activa, se crearán puntos de referencia de JourneyMap para cada Waystone activada.",
   "If enabled, JourneyMap waypoints will only be created if the mod 'JourneyMap Integration' is not installed.": "Si se activa, los puntos de referencia de JourneyMap solo se crearán si el mod 'JourneyMap Integration' no está instalado.",

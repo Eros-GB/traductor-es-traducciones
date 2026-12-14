@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Chat AI is disabled.": "La IA de chat está deshabilitada.",
+  "Chat AI is enabled.": "La IA de chat está habilitada.",
+  "High quality text to speech is enabled (will not work with ChatAI).": "La alta calidad de texto a voz está habilitada (no funcionará con ChatAI).",
+  "Minecraft Comes Alive": "Minecraft vive",
+  "Player2 integration is now active. Click here to know more about Player2!": "La integración de Player2 ahora está activa. Haz clic aquí para saber más sobre Player2!",
+  "Realtime text to speech is enabled (Works with ChatAI).": "El texto a voz en tiempo real está habilitado (Funciona con ChatAI).",
+  "Text to speech is disabled.": "El texto a voz está deshabilitado.",
+  "Text to speech via ElevenLabs is enabled (requires an API key set in the config!).": "El texto a voz vía ElevenLabs está habilitado (requiere una clave API establecida en la configuración!).",
+  "Use \"%s\" to enable Player2 for MCA!": "Usa \"%s\" para habilitar Player2 en MCA!"
+ }
+}

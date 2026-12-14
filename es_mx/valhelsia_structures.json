@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Castle Explorer Map": "Mapa del explorador del castillo",
+  "Cut Stripped Mangrove Post": "Poste de mangle sin corteza cortado",
+  "Spawner Dungeon Explorer Map": "Mapa del explorador del generador",
+  "The Spacing Value of the Structure needs to be greater than the Separation Value!": "El valor de espaciado de la Estructura debe ser mayor que el valor de separación!",
+  "This sleeping bag is obstructed": "Esta bolsa de dormir está obstruida",
+  "This sleeping bag is occupied": "Esta bolsa de dormir está ocupada",
+  "Using %s as Spacing Value instead (Separation + 1)": "Usando %s como valor de espaciado en su lugar (Separación + 1)",
+  "Valhelsia Structures": "Valhelsia Structures",
+  "Valhelsia Structures detected that Valhelsia Furniture is not installed.": "Valhelsia Structures detectó que Valhelsia Furniture no está instalado.",
+  "While it is not required, it greatly enhances the structures.": "Aunque no es requerido, mejora enormemente las estructuras.",
+  "You can sleep only at night or during thunderstorms": "Solo puedes dormir de noche o durante tormentas eléctricas",
+  "You may not rest now; the sleeping bag is too far away": "No puedes descansar ahora; la bolsa de dormir está demasiado lejos",
+  "You may not rest now; there are monsters nearby": "No puedes descansar ahora; hay monstruos cerca"
+ }
+}

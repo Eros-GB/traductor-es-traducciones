@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Chat Impressive Animation": "Animación impresionante del Chat",
+  "Chat bar animation duration (ms)": "Duración de la animación de la barra de chat (ms)",
+  "Enable chat bar animations": "Activar animaciones de la barra de chat",
+  "Enable message sending animation": "Activar animación de envío de mensajes",
+  "Makes the chat look better by adding animations, such as opening/closing the chat bar, sending messages, etc. It also removes the message indicator": "Mejora el chat añadiendo animaciones, como abrir/cerrar la barra de chat, enviar mensajes, etc. También elimina el indicador de mensaje.",
+  "Message sending animation duration (ms)": "Duración de la animación de envío de mensajes (ms)",
+  "Removes the message indicator": "Eliminar el indicador de mensaje"
+ }
+}

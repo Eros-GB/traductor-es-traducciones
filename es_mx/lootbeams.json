@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Common": "Común",
+  "Epic": "Épico",
+  "Legendary": "Legendario",
+  "Mythic": "Mítico",
+  "Rare": "Raro",
+  "Uncommon": "Poco común"
+ }
+}

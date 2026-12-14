@@ -1,6 +1,14 @@
 {
  "revisadas": {},
  "ia": {
-  "Team name is too short! (must be >=3 characters)": "¡El nombre del equipo es muy corto! (debe ser >=3 caracteres)"
+  "Create a Party team to invite members and progress together": "Crea un equipo de partido para invitar miembros y progresar juntos",
+  "Forcibly disbanded party team '%s' (%s) !": "¡Equipo de partido '%s' (%s) disuelto forzosamente !",
+  "In this modpack you can only create party from inventory 'My Team' button!": "En este modpack solo puedes crear un equipo de partido desde el botón 'Mi Equipo' del inventario.",
+  "In this modpack you cannot create party teams directly!": "En este modpack no puedes crear equipos de partido directamente!",
+  "Player %s is no longer an ally of your team!": "El jugador(a) %s ya no es aliado de tu equipo!",
+  "Server permissions prevent you from doing that.": "Las permisos del servidor te impiden hacer eso.",
+  "Team data has not been received from the server!\nFTB Teams will not function correctly.\nCheck server log for errors, and ensure your server is in online mode.": "Los datos del equipo no se han recibido del servidor!\nFTB Teams no funcionará correctamente.\nRevisa el registro del servidor para errores y asegúrate de que tu servidor esté en modo online.",
+  "Team name is too short! (must be >=3 characters)": "¡El nombre del equipo es muy corto! (debe ser >=3 caracteres)",
+  "You must transfer ownership of the team before you can leave!": "Debes transferir la propiedad del equipo antes de poder salir!"
  }
 }

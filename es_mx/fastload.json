@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Are you impatient? Do you hate loading screens? Just switch it on, load a world, and you will regret it. -_-": "¿Estás impaciente? ¿Odias las pantallas de carga? Solo actívalo, carga un mundo y te arrepentirás. -_-",
+  "Building Visible Chunks": "Parcelas de construcción visibles",
+  "Chunk Try Limit": "Límite de intentos por parcela",
+  "Completed / Goal": "Completado / meta",
+  "Debug Mode": "Modo depuración",
+  "Disabled": "Desactivado",
+  "Fastload Configuration": "Configuración de Fastload",
+  "How many times would the same chunk count be allowed to be returned in a row before bailing on pre-rendering": "¿Cuántas veces se permitiría que la misma parcela devolviera resultados consecutivamente antes de abandonar el renderizado previo?",
+  "Instant Load": "Carga instantánea",
+  "Local Radius": "Radio Local",
+  "NASA PC": "PC de NASA",
+  "Preparing All Chunks": "Preparando todas las parcelas",
+  "Radius for how many chunks in a circle should render in Fastload's Building Terrain for Servers.": "Radio para cuántas parcelas en círculo deben renderizarse en el Terreno de Construcción de Fastload para los Servidores.",
+  "Radius for how many chunks in a circle should render in Fastload's Building Terrain for Singleplayer.": "Radio para cuántas parcelas en círculo deben renderizarse en el Terreno de Construcción de Fastload para Jugar Solo.",
+  "Server Radius": "Radio del servidor",
+  "Should debugs be printed in the logs?": "¿Se deben imprimir las depuraciones en los registros?",
+  "Snail": "Caracol",
+  "Starting Session": "Iniciando sesión",
+  "Wtf": "¿Qué tal?"
+ }
+}

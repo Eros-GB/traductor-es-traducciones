@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "EMF Animation Halt": "Detener animaciones de EMF",
+  "EMF Animation Halt Animation Blacklist": "Lista negra de detener animaciones EMF",
+  "EMF Animation Halt Blacklist": "Lista negra de detener animaciones EMF",
+  "EMF Force Vanilla Models": "Forzar modelos originales de EMF",
+  "For these Player Animator animations, blacklist them from causing EMF animations to be halted when only they are active.": "Para estas animaciones de Jugador(a) Animator, las excluye de causar que las animaciones EMF se detengan cuando solo ellas estén activas.",
+  "For these entities, blacklist them from having their EMF animations being halted when a Player Animator animation is active": "Para estas entidades, las excluye de tener sus animaciones EMF detenidas cuando una animación de Jugador(a) Animator esté activa",
+  "For these entities, force EMF to use their vanilla model instead of halting their animations when a Player Animator animation is active.": "Para estas entidades, fuerce a EMF que use su modelo original en lugar de detener sus animaciones cuando una animación de Jugador(a) Animator esté activa.",
+  "Guess EMF Part Modifier Animation Groups": "Adivinar grupos de animación de modificadores de partes de EMF",
+  "If the entity has a Player Animator animation active": "Si el entidad tiene una animación de Jugador(a) Animator activa",
+  "Mob Player Animator": "Animador de jugadores de criaturas",
+  "Stop Entity Model Features animations from playing when a Player Animator animation is active.": "Detiene las animaciones de características de modelo de entidad de jugar cuando una animación de Jugador(a) Animator esté activa.",
+  "When an animation group is not specified for an EMF Part Modifier, allow the internal system to guess the group for it.": "Cuando un grupo de animación no se especifique para un Modificador de parte de EMF, permite que el sistema interno adivine el grupo para él."
+ }
+}

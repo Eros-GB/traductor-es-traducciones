@@ -19,6 +19,7 @@
   "Caves": "Cuevas",
   "Caves of Chaos": "Cuevas del caos",
   "Center Height": "Altura central",
+  "Common": "Común",
   "Connection closed": "Conexión cerrada",
   "Converting world": "Convirtiendo mundo",
   "Coordinate Scale": "Escala de coordenadas",
@@ -44,6 +45,7 @@
   "Easter Egg Animations": "Animaciones de Easter Egg",
   "Empty Hand Animations": "Animaciones de mano vacía",
   "Enables the swimming above water animation. Enable if facing conflicts with another pack": "Activa la animación de nado sobre el Agua. Actívalo si la orientación entra en conflicto con otro pack",
+  "Epic": "Épico",
   "Extra Advanced Settings (Expert Users Only!)": "Configuración extra avanzada (¡solo usuarios expertos!)",
   "Failed to log in": "Error al iniciar sesión",
   "Fixed tuning for [Create Diesel Generators] Wire Cutters": "Ajuste corregido para los Alicates de [Create Diesel Generators]",
@@ -91,6 +93,7 @@
   "Previous Page": "Página anterior",
   "Quitting": "Saliendo",
   "Randomize": "Aleatorio",
+  "Rare": "Raro",
   "Ravines": "Barrancos",
   "Realms could not be opened right now, please try again later": "No se pudo abrir Realms en este momento, inténtalo de nuevo más tarde",
   "Respawning": "Reapareciendo",
@@ -113,6 +116,7 @@
   "Trader's current level": "Nivel actual del comerciante",
   "Trader's next level": "Siguiente nivel del comerciante",
   "Treasure Fished": "Tesoros pescados",
+  "Uncommon": "Poco común",
   "Upper Limit Scale": "Escala del límite superior",
   "Use \"@a\" to target all players": "Usa \"@a\" para seleccionar a todos los jugadores",
   "Use \"@e\" to target all entities": "Usa \"@e\" para seleccionar a todas las entidades",
@@ -130,6 +134,8 @@
   "Woodland Mansions": "Mansiones del bosque",
   "settings and cannot be undone.": "actual y no se puede deshacer.",
   "zMezo's Punchy": "zMezo's Punchy",
+  "§7Berries pop": "§7Las bayas estallan",
+  "§bDefault": "§bDefault",
   "§lEnable Modded Compatibility": "§lActivar compatibilidad con mods"
  }
 }

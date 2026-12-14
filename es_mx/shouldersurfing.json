@@ -97,6 +97,7 @@
   "Turning speed multiplier": "Multiplicador de velocidad de giro",
   "Unpickable invisible entities": "Entidades invisibles no seleccionables",
   "View bobbing": "Balanceo de vista",
+  "Whether or not to turn the player model transparent when aiming. This config option only applies when adjust player transparency is enabled.": "¿Hacer el modelo del jugador transparente al apuntar? Esta opción de configuración solo se aplica cuando está habilitado el ajuste de transparencia del jugador.",
   "Whether the x-rot of the player turns such that it is always facing the camera. This config option only applies when camera is decoupled and player x-rot turning with camera is enabled.": "Si la rotación x del Jugador(a) debe girar para que siempre esté mirando hacia la cámara. Esta opción de configuración solo se aplica cuando la cámara está desacoplada y el giro de la rotación x del Jugador(a) con la cámara está activado.",
   "Whether to allow target lock-on when camera is decoupled.": "Si se permite el bloqueo de Diana cuando la cámara está desacoplada.",
   "Whether to apply the FOV override when in shoulder surfing perspective.": "Si se aplica la anulación de FOV cuando se está en la perspectiva de hombro.",
