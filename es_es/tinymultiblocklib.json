@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disable Multiblock Previews": "Desactivar vistas previas de multiobjecos",
+  "Disables ghost previews when trying to place a multiblock": "Desactiva las vistas previas fantasma al intentar colocar un multiobjeco",
+  "Edit": "Editar",
+  "Enables previews for everything, Used for debugging": "Activa las vistas previas para todo. Se usa para depuración",
+  "List of blocks for which to hide previews": "Lista de bloques para los cuales se ocultan las vistas previas",
+  "List of blocks for which to show previews": "Lista de bloques para los cuales se muestran las vistas previas",
+  "Preview Blacklist": "Lista negra de vistas previas",
+  "Preview Whitelist": "Lista blanca de vistas previas",
+  "Previews for Everything": "Vistas previas para todo",
+  "TMBL Client Config": "Configuración de cliente de TMBL",
+  "Tiny Multiblock Lib": "Tiny Multiblock Lib"
+ }
+}

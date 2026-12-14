@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s to %s XP": "%s a %s XP",
+  "Config options for showing a history of ingredient lookups in JEI": "Opciones de configuración para mostrar un historial de búsquedas de ingredientes en JEI",
+  "Display Side": "Lado de visualización",
+  "Display or hide the lookup history overlay.": "Mostrar u ocultar la superposición del historial de búsquedas.",
+  "Enabled": "Habilitado",
+  "Hide JEI Bookmarks": "Ocultar marcadores de JEI",
+  "Ingredients summary:": "Resumen de ingredientes:",
+  "Lookup History": "Historial de búsquedas",
+  "Max Ingredients": "Máximo de ingredientes",
+  "Max Rows": "Máximo de filas",
+  "Max number of lookup history ingredients to save.": "Número máximo de ingredientes del historial de búsquedas a guardar.",
+  "Max number of rows to display in the lookup history overlay.": "Número máximo de filas a mostrar en la superposición del historial de búsquedas.",
+  "Recipe Ingredient Summary": "Resumen de ingredientes de la receta",
+  "Show JEI Bookmarks": "Mostrar marcadores de JEI",
+  "Show a summary of ingredients needed for a recipe, on its output ingredient's tooltip.": "Muestra un resumen de los ingredientes necesarios para una receta en la descripción del ingrediente resultante.",
+  "Shows a list of the ingredients recently used for looking up recipes.": "Muestra una lista de los ingredientes usados recientemente para buscar recetas.",
+  "Side of the screen to display the lookup history overlay.": "Lado de la pantalla donde se mostrará la superposición del historial de búsquedas."
+ }
+}

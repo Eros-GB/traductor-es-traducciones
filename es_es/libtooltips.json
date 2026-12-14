@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds X spaces BEFORE the tooltip text": "Añade X espacios ANTES del texto de la descripción",
+  "Adds an empty line AFTER the description": "Añade una línea vacía DESPUÉS de la descripción",
+  "Adds an empty line BEFORE the description, AFTER the [shift]": "Añade una línea vacía ANTES de la descripción, DESPUÉS del [shift]",
+  "And look, it even supports several lines, wow": "Y mira, incluso admite varias líneas, guau",
+  "Description Color": "Color de la descripción",
+  "Empty line after": "Línea vacía después",
+  "Empty line before": "Línea vacía antes",
+  "Enable Tooltips": "Habilitar descripciones",
+  "Expand Tooltip": "Expandir descripción",
+  "LibTooltip's Config": "Configuración de LibTooltip",
+  "LibTooltips": "LibTooltips",
+  "Setting a line as 'hide' will stop the rest of the lines from displaying.": "Configurar una línea como 'Piel' evitará que se muestre el resto de las líneas.",
+  "Spaces before tooltip": "Espacios antes de la descripción",
+  "Such a fancy <ltrgb>rgb rainbow</ltrgb> tooltip!": "¡Qué descripción tan elegante con <ltrgb>arcoíris rgb</ltrgb>!",
+  "This is useful for translations where different languages might have less lines than the default.": "Esto es útil para traducciones donde diferentes idiomas pueden tener menos líneas que la predeterminada, lo que requiere más Potencia.",
+  "This tooltip will always show!": "¡Esta descripción siempre se mostrará!",
+  "To prevent incompatibilities with other text processor APIs,": "Para evitar incompatibilidades con otras API de procesamiento de texto,",
+  "Which color to use as a base for the tooltip. The value is the color as an integer (use an online color picker)": "Qué color usar como base para la descripción. El valor es el color como un número entero (usa un selector de color en línea)",
+  "hide": "Piel",
+  "it is recommended tags have a non-generic name such as 'ltrgb' instead of 'rgb'": "se recomienda que las etiquetas tengan un nombre no genérico como 'ltrgb' en lugar de 'rgb'",
+  "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫": "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫",
+  "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬": "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬"
+ }
+}

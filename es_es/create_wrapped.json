@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Barley Sugar": "Caramelo de cebada",
+  "Blue Present": "Regalo azul",
+  "Blue Wrapping Paper": "Papel de regalo azul",
+  "Christmas Present": "Regalo de navidad",
+  "Cyan Present": "Regalo cian",
+  "Cyan Wrapping Paper": "Papel de regalo cian",
+  "Gingerbread": "Pan de jengibre",
+  "Green Present": "Regalo verde",
+  "Green Wrapping Paper": "Papel de regalo verde",
+  "Inventory": "Inventario",
+  "Magenta Present": "Regalo magenta",
+  "Magenta Wrapping Paper": "Papel de regalo magenta",
+  "Pine Cone": "Piña de pino",
+  "Present": "Regalo",
+  "Purple Present": "Regalo morado",
+  "Purple Wrapping Paper": "Papel de regalo morado",
+  "Red Present": "Regalo rojo",
+  "Red Wrapping Paper": "Papel de regalo rojo",
+  "Wrapped": "Envuelto",
+  "Wrapping Station": "Estación de empaquetado",
+  "Yellow Present": "Regalo amarillo",
+  "Yellow Wrapping Paper": "Papel de regalo amarillo",
+  "§7Dropped occasionally when breaking Spruce Leaves.": "§7Se suelta ocasionalmente al romper Hojas de abeto.",
+  "§7Place your item and close this GUI to wrap your gift": "§7Coloca tu objeto y cierra esta interfaz para envolver tu regalo",
+  "§7Used to craft Saplings. Also makes an excellent fuel.": "§7Se usa para crear retoños. También es un combustible excelente.",
+  "§7Used to wrap christmas presents": "§7Se usa para envolver regalos de Navidad"
+ }
+}

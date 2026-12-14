@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Less memory allocated(%s mb) than recommended for this pack, minimum is: %s mb. Recommended amount for your system is:  %s mb.\n": "Hay menos memoria asignada (%s MB) de la recomendada para este paquete, el mínimo es: %s MB. La cantidad recomendada para tu sistema es: %s MB.\n",
+  "Less memory allocated(%s mb) than recommended for your system, recommended is: %s mb.\n": "Hay menos memoria asignada (%s MB) de la recomendada para tu sistema, lo recomendado es: %s MB.\n",
+  "More memory allocated(%s mb) than recommended for this pack, maximum is: %s mb.Recommended amount for your system is: %s mb.\n": "Hay más memoria asignada (%s MB) de la recomendada para este paquete, el máximo es: %s MB. La cantidad recomendada para tu sistema es: %s MB.\n",
+  "More memory allocated(%s mb) than recommended for your system, recommended is: %s mb.\n": "Hay más memoria asignada (%s MB) de la recomendada para tu sistema, lo recomendado es: %s MB.\n",
+  "Recommended %s for your system is lower than the required minimum of %s mb for this pack. You may experience issues like frequent stutters.\n": "La cantidad recomendada de %s para tu sistema es inferior al mínimo requerido de %s MB para este paquete. Es posible que experimentes problemas como tirones frecuentes.\n",
+  "You're using 32bit java on a 64bit system, please install 64bit java.": "Estás usando Java de 32 bits en un sistema de 64 bits, por favor, instala Java de 64 bits."
+ }
+}

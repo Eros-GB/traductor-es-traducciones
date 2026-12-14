@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Animated": "Animado",
+  "Background Fade Speed": "Velocidad de fundido del fondo",
+  "Center heart animation?": "¿Animación de centrado del corazón?",
+  "Center heart?": "¿Centrar corazón?",
+  "Configures the style of the shattered heart pieces.\n  Animated: The piece will animate but not rotate.\n  Rotated: The piece will rotate but will not be animated.": "Configura el estilo de los trozos del corazón destrozado.\n  Animado: El fragmento se animará pero no rotará.\n  Rotado: El fragmento rotará pero no se animará.",
+  "Heart center speed": "Velocidad de centrado del corazón",
+  "Heart shatters": "Corazón destrozado",
+  "Play music?": "¿Reproducir música?",
+  "Rotated": "Rotado",
+  "Shard Render Style": "Estilo de renderizado de fragmentos",
+  "Speed of the heart center animation.": "Velocidad de la animación de centrado del corazón.",
+  "Stop all music?": "¿Detener toda la música?",
+  "The speed at which to fill the screen with black.\nIf set to 0, it is disabled.\nIf set to 1, it is instantaneous": "La velocidad a la que se llena la pantalla de negro.\nSi se establece en 0, se desactiva.\nSi se establece en 1, es instantáneo",
+  "Undertale - Determination": "Undertale - Determination",
+  "Use dynamic hearts?": "¿Usar corazones dinámicos?",
+  "Whether to center the heart in the middle.": "Si se debe centrar el corazón en el medio.",
+  "Whether to dynamically change the heart texture and color based on the player status. Supported is:\n - Being poisoned\n - Withering away\n - Freezing": "Si se debe cambiar dinámicamente la textura y el color del corazón según el estado del Jugador. Es compatible con:\n - Estar envenenado\n - Sufrir descomposición\n - Congelación",
+  "Whether to play music (by default Determination from Undertale) on the death screen.": "Si se debe reproducir música (por defecto, Determination de Undertale) en la pantalla de muerte.",
+  "Whether to smoothly animate the heart to the center of the\nscreen before shattering.": "Si se debe animar suavemente el corazón hacia el centro de la\npantalla antes de romperse.",
+  "Whether to stop all sound & music whenever you die": "Si se deben detener todos los sonidos y música al morir"
+ }
+}

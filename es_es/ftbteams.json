@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s team stage(s) for this team:": "%s etapa(s) de equipo para este equipo:",
+  "Added team stage: %s": "Etapa de equipo añadida: %s",
+  "Cannot add new players, your party is full! Max size is %s member(s)": "¡No se pueden añadir nuevos jugadores, tu equipo está lleno! El tamaño máximo es de %s miembro(s)",
+  "Failed to parse value: %s": "Error al analizar el valor: %s",
+  "If >0, limited party team lives apply:\n• When members die, a party life is lost\n• If a member dies when the party has no lives remaining, they are kicked from the party\n• If the party owner dies, a random member is promoted to owner (officers have priority)\n• Parties with no lives remaining cannot invite new members.": "Si es >0, se aplican vidas de equipo limitadas:\n• Cuando los miembros mueren, se pierde una vida del equipo\n• Si un miembro muere cuando al equipo no le quedan vidas, es expulsado del equipo\n• Si el propietario del equipo muere, un miembro aleatorio es ascendido a propietario (los oficiales tienen prioridad)\n• Los equipos sin vidas restantes no pueden invitar a nuevos miembros.",
+  "If >0, party teams can contain no more than this number of players.\nIf 0, there is no limit to team sizes.\nNote: if this setting is altered and teams larger than the new value already exist on the server, they will be allowed to continue at their current size, but not able to invite new members.": "Si es >0, los equipos no pueden contener más de este número de jugadores.\nSi es 0, no hay límite en el tamaño de los equipos.\nNota: si se modifica este ajuste y ya existen equipos más grandes que el nuevo valor en el servidor, se les permitirá continuar con su tamaño actual, pero no podrán invitar a nuevos miembros.",
+  "If you die, you will be kicked from the party!": "¡Si mueres, serás expulsado del equipo!",
+  "Limited Team Lives": "Vidas de equipo limitadas",
+  "Max Party Team Size": "Tamaño máximo de equipo",
+  "No team stages for this team": "No hay etapas de equipo para este equipo",
+  "Player %s was kicked because they died and your party has no lives left!": "¡El jugador %s fue expulsado porque murió y a tu equipo no le quedan vidas!",
+  "Property %s may not be edited!": "¡La propiedad %s no se puede editar!",
+  "Removed team stage: %s": "Etapa de equipo eliminada: %s",
+  "Set property %s to %s": "Propiedad %s establecida en %s",
+  "Team %s already exists!": "¡El equipo %s ya existe!",
+  "Your party has %s / %s lives remaining!": "¡A tu equipo le quedan %s / %s vidas!",
+  "Your party has lost a life! %s / %s lives remaining!": "¡Tu equipo ha perdido una vida! ¡Quedan %s / %s vidas!",
+  "Your party has run out of lives! Can't invite new members!": "¡A tu equipo se le han acabado las vidas! ¡No se pueden invitar nuevos miembros!",
+  "Your party was disbanded because you ran out of lives and players!": "¡Tu equipo se disolvió porque os quedasteis sin vidas y sin jugadores!"
+ }
+}

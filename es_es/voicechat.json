@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Auto": "Automática",
+  "Exceeding %s dB amplification may produce audio distortion and other issues!": "¡Superar %s dB de amplificación puede producir distorsión de audio y otros problemas!",
+  "Gain: %s": "Ganancia: %s",
+  "Got a response in %s ms after %s attempts": "Respuesta recibida en %s ms tras %s intentos",
+  "Group Chat Icons": "Iconos de chat de grupo",
+  "If the voice chat icons next to player names should be visible": "Define si los iconos del chat de voz junto a los nombres de los jugadores deben ser visibles",
+  "If the voice chat icons on the HUD should be visible": "Define si los iconos del chat de voz deben ser visibles en la interfaz",
+  "Manual": "Manual",
+  "Please keep automatic microphone gain adjustment enabled to ensure consistent volume levels for everyone hearing you.": "Mantén activado el ajuste automático de ganancia del micrófono para garantizar unos niveles de volumen constantes para quienes te escuchen.",
+  "Press to play a test sound.": "Pulsa para reproducir un sonido de prueba.",
+  "Push to talk deactivation delay": "Retraso de desactivación de hablar por voz",
+  "Show voice chat HUD icons": "Mostrar iconos del chat de voz en la interfaz",
+  "Show voice chat name tag icons": "Mostrar iconos de chat de voz en las etiquetas",
+  "Some modules failed to load - Your Operating System might not be supported.": "No se han podido cargar algunos módulos. Es posible que tu sistema operativo no sea compatible.",
+  "System Default": "Predeterminado del sistema",
+  "The time it takes for the microphone to deactivate when using push to talk.\nA value of 1 means 20 milliseconds, 2=40 ms, 3=60 ms, and so on.": "El tiempo que tarda el micrófono en desactivarse al usar la función de pulsar para hablar.\nUn valor de 1 equivale a 20 milisegundos, 2=40 ms, 3=60 ms, y así sucesivamente.",
+  "Voice Activation: %s": "Activación por voz: %s"
+ }
+}

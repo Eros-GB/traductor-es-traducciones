@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Boss Entities": "Entidades de jefes",
+  "Flat Drop Multiplier": "Multiplicador de botín plano",
+  "Flat Health Multiplier": "Multiplicador de salud plano",
+  "Health Multiplier Per Player": "Multiplicador de salud por jugador",
+  "Item List": "Lista de objetos",
+  "Loot Bag": "Bolsa de botín",
+  "Loot Bag Tints": "Tintes de bolsa de botín",
+  "MultiplayerBosses Configs": "Configuraciones de MultiplayerBosses",
+  "Proximity Scaling Range": "Rango de escalado por proximidad",
+  "Should Drop Loot Bags": "Soltar bolsas de botín",
+  "Should Scale Boss Drops": "Escalar botín de jefes",
+  "Should Scale Boss Health": "Escalar salud de jefes",
+  "Should Use Forge Tags": "Usar etiquetas de Forge",
+  "Use Proximity Scaling": "Usar escalado por proximidad"
+ }
+}

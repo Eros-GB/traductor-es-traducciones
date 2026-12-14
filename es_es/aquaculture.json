@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Bobber": "Corcho",
+  "Fish Mounts": "Expositores de peces",
+  "Fishing Line": "Sedal",
+  "Hook": "Anzuelo",
+  "Knives": "Cuchillos",
+  "Neptunium Ingots": "Lingotes de neptunio",
+  "Neptunium Nuggets": "Pepitas de neptunio",
+  "Neptunium Storage Blocks": "Bloques de almacenamiento de neptunio",
+  "Null Pointer Exception: Aquaculture.MessageInABottle (String) cannot be null.": "Excepción de puntero nulo: Aquaculture.MessageInABottle (Hilo) no puede ser nulo.",
+  "Tackle Box": "Caja de pesca",
+  "Tackle Box Green Dye": "Caja de pesca con tinte verde",
+  "Turtle": "Tortuga",
+  "Turtle Edible": "Tortuga comestible"
+ }
+}

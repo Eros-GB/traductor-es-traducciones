@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  " Generator Template": " Plantilla del generador",
+  "Average Biome Size (in Chunks)": "Tamaño medio de los biomas (en chunks)",
+  "Barrens": "Baldíos",
+  "BetterX": "BetterX",
+  "BetterX - Amplified": "BetterX: amplificado",
+  "BetterX - Large Biomes": "BetterX: biomas grandes",
+  "BetterX - Superflat": "BetterX: superplano",
+  "Biome Height": "Altura de los biomas",
+  "Biome Size": "Tamaño de los biomas",
+  "Central Biomes": "Biomas centrales",
+  "Central Void Radius (in Chunks)": "Radio del vacío central (en chunks)",
+  "Custom End Terrain Generator": "Generador de terreno del End personalizado",
+  "Double the Nether Height (Amplified)": "Duplicar la altura del Nether (amplificado)",
+  "End": "Final",
+  "End Generator": "Generador de End",
+  "Generate Small Islands": "Generar islas pequeñas",
+  "Generate vertical Biomes": "Generar biomas verticales",
+  "Land Biomes": "Biomas terrestres",
+  "Nether": "Nether",
+  "Nether Generator": "Generador del Nether",
+  "Other Settings": "Otra configuración",
+  "Overworld": "Superficie",
+  "Overworld Generator": "Generador del mundo normal",
+  "Small Island Biomes": "Biomas de islas pequeñas",
+  "This generator has no additional configuration options.": "Este generador no tiene opciones de configuración adicional.",
+  "Use Custom End Biome Source": "Usar fuente de biomas del End personalizada",
+  "Use Legacy Map (1.17)": "Usar mapa antiguo (1.17)",
+  "World Generator Settings": "Configuración del generador del mundo"
+ }
+}

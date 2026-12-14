@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "BetterX World Type as default for new server worlds": "Tipo de mundo de BetterX por defecto para nuevos mundos de servidor",
+  "Cosmetics": "Cosméticos",
+  "General": "General",
+  "Link to Modrinth": "Enlazar a Modrinth",
+  "Mobs and Player": "Criaturas y jugador",
+  "Performance": "Rendimiento",
+  "Rendering": "Renderizado",
+  "Server Settings": "Configuración del servidor",
+  "Sometimes we present download links to updates. If you prefer those to link to Modrinth instead of CurseForge, you can enable this option.": "A veces presentamos enlaces de descarga para las actualizaciones. Si prefieres que enlacen a Modrinth en vez de a CurseForge, puedes activar esta opción.",
+  "Structures": "Estructuras",
+  "User Interface": "Interfaz de usuario",
+  "Verbose Logging": "Registro detallado",
+  "When you create a new world on a server, the BetterX World Type will be selected by default. This can be changed in teh server-properties file.": "Cuando crees un mundo nuevo en un servidor, el tipo de mundo de BetterX se seleccionará por defecto. Esto se puede cambiar en el archivo server-properties.",
+  "World Loading and Creation": "Carga y creación de mundo",
+  "WorldWeaver Configuration": "Configuración de WorldWeaver",
+  "Writes additional info into the log file. Usefull for debugging issues": "Escribe información adicional en el archivo de registro. Útil para depurar problemas."
+ }
+}

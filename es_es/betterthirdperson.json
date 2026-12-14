@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Aim Duration": "Duración de puntería",
+  "Aim Player on Interact": "Apuntar al jugador al interactuar",
+  "Better Third Person": "Mejor tercera persona",
+  "Follow Yaw Angle": "Seguir ángulo de guiñada",
+  "Free Camera During Elytra Flight": "Cámara libre durante el vuelo con élitros",
+  "Pitch Change Speed": "Velocidad de cambio de inclinación",
+  "Player Rotation Speed": "Velocidad de rotación del jugador",
+  "Skip Third-Person Front View": "Omitir vista frontal en tercera persona"
+ }
+}

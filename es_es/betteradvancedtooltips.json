@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Component Tooltip": "Información de componentes",
+  "Fuel Tooltip": "Información de combustible",
+  "Remove Component Count Tooltip": "Ocultar cantidad de componentes",
+  "Remove Creative Tab Tooltip": "Ocultar pestaña creativa",
+  "Tag Tooltip": "Información de etiquetas"
+ }
+}

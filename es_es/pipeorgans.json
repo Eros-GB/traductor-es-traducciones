@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Available MIDI Files": "Archivos MIDI disponibles",
+  "Lead 4 (Chiff)": "Rienda 4 (Chiff)",
+  "Lead 5 (Charang)": "Rienda 5 (Charang)",
+  "No MIDI Files Saved": "No hay archivos MIDI guardados",
+  "Open Folder": "Abrir carpeta",
+  "Paper roll rustles": "El rollo de papel cruje",
+  "Refresh Files": "Actualizar archivos",
+  "Roll Authoring Table": "Mesa de perforación de rollos",
+  "Upload Finished!": "¡Carga finalizada!",
+  "Vox Celeste": "Vox celeste",
+  "Vox Humana": "Vox humana",
+  "[!] Invalid Item - Use the Roll Authoring Table instead": "[!] Objeto inválido - Usa la Mesa de perforación de rollos en su lugar"
+ }
+}

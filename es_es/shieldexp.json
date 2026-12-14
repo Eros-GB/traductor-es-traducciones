@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disable all Shield Expansion behaviour (for use with other shield mods like Guarding).": "Desactiva todo el comportamiento de Shield Expansion (para usar con otros mods de escudos como Guarding).",
+  "Double the available shield stamina.": "Duplica la resistencia del escudo disponible.",
+  "Double the parry window timing.": "Duplica el tiempo de la ventana de desvío.",
+  "Enable shield cooldowns mechanisms.": "Activa los mecanismos de tiempo de recarga del escudo.",
+  "Enable the cooldown applied when you lower your shield manually.": "Activa el tiempo de recarga que se aplica al bajar el escudo manualmente.",
+  "Enable the speed adjustment to make blocking faster (reduces the vanilla movement penalty).": "Activa el ajuste de velocidad para hacer el bloqueo más rápido (reduce la penalización de movimiento de vainilla).",
+  "List of items considered as shields. Automatically populated by data packs.": "Lista de objetos considerados como escudos. Se rellena automáticamente mediante paquetes de datos.",
+  "List of items to ignore, even if they are in the whitelist.": "Lista de objetos que se ignoran, incluso si están en la lista blanca.",
+  "Shields only block partial damage from explosions based on their Blast Resistance stat.": "Los escudos solo bloquean el daño parcial de las explosiones según su estadística de Resistencia a explosiones."
+ }
+}

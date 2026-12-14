@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Configures the update rate for Creeper lighting.": "Configura la velocidad de actualización de la luz de los creeper.",
+  "Configures the update rate for TNT lighting.": "Configura la velocidad de actualización de la luz de la dinamita.",
+  "Configures the update rate for dynamic light sources": "Configura la velocidad de actualización para las fuentes de luz dinámica.",
+  "Enables first-person dynamic lighting. It's recommended to disable this if you're using shaders that has their own dynamic lighting.": "Activa la luz dinámica en primera persona. Se recomienda desactivar esto si usas shaders que tienen su propia luz dinámica.",
+  "Enables the water-sensitive light sources check. This means that some items will not emit light while being submerged in water.": "Activa la comprobación de fuentes de luz sensibles al agua. Esto significa que algunos objetos no emitirán luz mientras estén sumergidos en agua.",
+  "If enabled, block entities will have dynamic lighting.": "Si está activado, las entidades de bloque emitirán luz dinámica.",
+  "If enabled, entities (such as mobs and dropped items) will have dynamic lighting.": "Si está activado, las entidades (como criaturas y objetos soltados) emitirán luz dinámica."
+ }
+}

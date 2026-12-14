@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "All Living Entities": "Todas las entidades vivas",
+  "Disabled": "Desactivado",
+  "Downloading...": "Descargando...",
+  "EMI": "EMI",
+  "Edit NBT\n§7Left-click: quick string editor\n§7Right-click: interactive NBT editor": "Editar NBT\n§7Clic izquierdo: editor rápido de hilo\n§7Clic derecho: editor interactivo de NBT",
+  "Enable Sidebar Buttons": "Habilitar botones de la barra lateral",
+  "Enabled": "Habilitado",
+  "FTB Icon": "Icono de FTB",
+  "FTB Library Client Config": "Configuración del cliente de FTB Library",
+  "FTB Suite": "FTB Suite",
+  "Like this mod? Click to support my projects!": "¿Te gusta este mod? ¡Haz clic para apoyar mis proyectos!",
+  "Open FTB Client Library config": "Abrir la configuración de FTB Client Library",
+  "Position of Sidebar Buttons": "Posición de los botones de la barra lateral",
+  "Right-click on a tank to empty the container": "Haz clic derecho en un tanque para vaciar el contenedor",
+  "Right-click to edit sidebar buttons": "Haz clic derecho para editar los botones de la barra lateral",
+  "Scanning for images: this could take a few seconds...": "Escaneando imágenes: esto podría tardar unos segundos...",
+  "Search...": "Buscar...",
+  "Server Config": "Configuración del servidor",
+  "Show Mod Name in Entity Face Select GUI": "Mostrar nombre del mod en la interfaz de selección de entidades",
+  "Sidebar Buttons": "Botones de la barra lateral",
+  "Toggles between survival and creative mode": "Alterna entre el modo supervivencia y creativo",
+  "Toggles weather between clear and raining": "Alterna el clima entre despejado y lluvioso",
+  "Tooltips": "Descripciones emergentes",
+  "read-only": "solo lectura"
+ }
+}

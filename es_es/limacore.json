@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Absorption": "Absorción",
+  "Armor": "Armadura",
+  "Bottom": "Inferior",
+  "Damage Multiplier": "Multiplicador de daño",
+  "Disabled": "Desactivado",
+  "Down": "Abajo",
+  "East": "Este",
+  "Enchantments": "Encantamientos",
+  "Front": "Frontal",
+  "Input Only": "Solo entrada",
+  "Input/Output": "Entrada/salida",
+  "Invulnerability": "Invulnerabilidad",
+  "Knockback Multiplier": "Multiplicador de empuje",
+  "Left": "Izquierda",
+  "Mob Effects": "Efectos de estado",
+  "North": "Norte",
+  "Output Only": "Solo salida",
+  "Primary Output": "Salida principal",
+  "Rear": "Trasera",
+  "Right": "Derecha",
+  "Secondary Output": "Salida secundaria",
+  "South": "Sur",
+  "Tertiary Output": "Salida terciaria",
+  "Top": "Superior",
+  "Up": "Arriba",
+  "West": "Oeste"
+ }
+}

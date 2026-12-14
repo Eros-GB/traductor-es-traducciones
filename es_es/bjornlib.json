@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Consume %s - %s / %s": "Consumir %s - %s / %s",
+  "Kill %s - %s / %s": "Matar %s - %s / %s",
+  "Main Quest": "Misión principal",
+  "Obtain %s - %s / %s": "Obtener %s - %s / %s",
+  "Secondary Quest": "Misión secundaria"
+ }
+}

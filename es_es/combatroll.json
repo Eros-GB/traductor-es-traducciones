@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "关闭": "Cerrar",
+  "减少翻滚的冷却时间": "Reduce el tiempo de recarga de la voltereta",
+  "创造模式下显示箭头": "Mostrar flecha en modo creativo",
+  "在HUD界面显示键位绑定": "Mostrar asignación de teclas en la pantalla HUD",
+  "增加翻滚的次数": "Aumenta el número de volteretas",
+  "增加翻滚的距离": "Aumenta la distancia de la voltereta",
+  "战斗翻滚": "Voltereta de combate",
+  "战斗翻滚配置": "Configuración de voltereta de combate",
+  "更改角落位置": "Cambiar posición de la esquina",
+  "杂技": "Acrobacia",
+  "移动箭头": "Mover flecha",
+  "箭头背景不透明度": "Opacidad del fondo de la flecha",
+  "箭头颜色": "Color de la flecha",
+  "翻滚": "Voltear",
+  "翻滚冷却": "Recarga de voltereta",
+  "翻滚冷却箭头闪烁": "Destello de flecha al recargar voltereta",
+  "翻滚冷却结束时显示箭头": "Mostrar flecha al terminar el enfriamiento del rodar",
+  "翻滚冷却结束音效": "Sonido al terminar la recarga de la voltereta",
+  "翻滚距离": "Distancia de voltereta",
+  "翻滚音效": "Sonido de voltereta",
+  "设置": "Ajustes",
+  "跃进": "Zancada larga",
+  "连续翻滚": "Rodamiento múltiple",
+  "重置": "Restablecer",
+  "键位绑定标签位置": "Posición de la etiqueta de atajo",
+  "额外翻滚次数": "Repeticiones de voltereta"
+ }
+}

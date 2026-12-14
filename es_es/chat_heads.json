@@ -1,6 +1,10 @@
 {
  "revisadas": {},
  "ia": {
-  "Chat Heads": "Cabezas en el chat"
+  "Auto-detect Name Aliases": "Detectar alias de nombre automáticamente",
+  "Chat Heads": "Cabezas en el chat",
+  "Render Shadow": "Renderizar sombra",
+  "Renders the hat layer slightly bigger\nto make chat heads appear less flat.\nThis can cause some rendering issues.": "Renderiza la capa del sombrero ligeramente más grande\npara que los cabezales de chat parezcan menos planos.\nEsto puede causar algunos problemas de renderizado.",
+  "This will look for responses to /realname commands on\nEssentialsX servers and automatically add an alias for it.": "Buscará respuestas a los comandos /realname en\nservidores EssentialsX y añadirá automáticamente un alias para ello."
  }
 }

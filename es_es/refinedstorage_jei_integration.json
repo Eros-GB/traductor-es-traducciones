@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "All are autocraftable": "Todo es autocraftiable",
+  "CTRL + click to autocraft": "CTRL + clic para autocraftear",
+  "Disk Manipulator": "Manipulador de discos",
+  "JEI two-way": "JEI bidireccional",
+  "Missing items, all are autocraftable": "Faltan objetos, pero todos son autocraftiables",
+  "Missing items, some are autocraftable": "Faltan objetos, algunos son autocraftiables",
+  "Some are autocraftable": "Algunos son autocraftiables",
+  "Sync the search box text to the JEI filter, and the JEI filter to the search box text.": "Sincroniza el texto de la caja de búsqueda con el filtro de JEI, y el filtro de JEI con el texto de la caja de búsqueda.",
+  "Sync the search box text to the JEI filter.": "Sincroniza el texto de la caja de búsqueda con el filtro de JEI."
+ }
+}

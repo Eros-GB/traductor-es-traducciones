@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "After:": "Después:",
+  "Before:": "Antes:",
+  "Capacity:": "Capacidad:",
+  "Contains:": "Contiene:",
+  "Energy Storage": "Almacenamiento de energía",
+  "Fluid Storage": "Almacenamiento de fluidos",
+  "Found %s entities.": "Se han encontrado %s entidades.",
+  "Found no entities.": "No se han encontrado entidades.",
+  "Killed %s": "Se han matado %s",
+  "Killed %s entities.": "Se han matado %s entidades.",
+  "Performing GC..": "Ejecutando GC..",
+  "Stored:": "Almacenado:",
+  "You cannot kill players with this command.": "No puedes matar jugadores con este comando."
+ }
+}

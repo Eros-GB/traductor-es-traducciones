@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s RPM": "%s RPM",
+  "Biome Tag:": "Etiqueta de bioma:",
+  "Biome:": "Bioma:",
+  "Enabled Lemon stuff feature for Mechanicals": "Habilita la característica de cosas de Limón para Mechanicals",
+  "Incorrect biome": "Bioma incorrecto",
+  "Max Speed:": "Velocidad máxima:",
+  "Max Y:": "Y máxima:",
+  "Mechanicals": "Mechanicals",
+  "Min Speed:": "Velocidad mínima:",
+  "Min Y:": "Y mínima:",
+  "Missing ingredients": "Ingredientes faltantes",
+  "None": "Ninguno",
+  "Not enough speed": "Velocidad insuficiente",
+  "Output full or incompatible": "Salida llena o incompatible",
+  "Progress: %d%%": "Progreso: %d%%",
+  "Rare Oierbravo Package": "Paquete de Oierbravo raro",
+  "Requirements:": "Requisitos:",
+  "Too fast": "Demasiada velocidad",
+  "Y position Too high": "Posición Y demasiado alta",
+  "Y position Too low": "Posición Y demasiado baja"
+ }
+}

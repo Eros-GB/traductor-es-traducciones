@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Changes apply after you reload the world (quit to title and re-enter, or run /reload), and only affect newly generated chunks.": "Los cambios se aplicarán tras recargar el mundo (volver al menú principal y reentrar, o ejecutar /reload) y solo afectarán a los trozos generados a partir de ese momento.",
+  "Moog's Structure Lib's config screen requires Cloth Config API. Install it to configure in game.": "La pantalla de configuración de Moog's Structure Lib requiere Cloth Config API. Instálalo para configurarlo en el juego.",
+  "Multiplies the spacing of every %s structure.": "Multiplica el espaciado de cada estructura de %s.",
+  "Multiplies the spacing of every Moog's structure. Higher = rarer, lower = more common.": "Multiplica la separación de todas las estructuras de Moog. Un valor más alto las hace más raras; un valor más bajo, más comunes.",
+  "No preview: this mod hasn't set a preview link (mod_slug).": "Sin vista previa: este mod no ha definido un enlace de vista previa (mod_slug).",
+  "Universal rarity": "Rareza universal"
+ }
+}

@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Apply Blur to Books": "Aplicar desenfoque a los libros",
+  "Apply Blur to Command Blocks": "Aplicar desenfoque a los bloques de comandos",
+  "Apply Blur to Death Screen": "Aplicar desenfoque a la pantalla de muerte",
+  "Apply Blur to Signs": "Aplicar desenfoque a los carteles",
+  "Background Gradiant Animation Curve": "Curva de animación del degradado de fondo",
+  "Blur Animation Curve": "Curva de animación del desenfoque",
+  "Reduce Blur on In-Game Screens": "Reducir desenfoque en pantallas del juego",
+  "Show Screen ID": "Mostrar ID de pantalla",
+  "Show's the current screen's ID on the top left corner of the game window, use to find screen IDs to add to the fields below": "Muestra la ID de la pantalla actual en la esquina superior izquierda de la ventana del juego, úsala para encontrar IDs de pantalla y añadirlos a los campos de abajo"
+ }
+}

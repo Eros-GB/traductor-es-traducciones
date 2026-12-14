@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s\n\n§6⚠ This option requires a world reload or /reload command to apply!": "%s\n\n§6⚠ ¡Esta opción requiere recargar el mundo o usar el comando /reload para aplicarse!",
+  "%s\n\n§6⚠ This option requires a world reload to apply!": "%s\n\n§6⚠ ¡Esta opción requiere recargar el mundo para aplicarse!",
+  "%s Block(s)": "%s bloque(s)",
+  "%s Chunk(s)": "%s chunk(s)",
+  "%s Minute(s)": "%s minuto(s)",
+  "%s Second(s)": "%s segundo(s)",
+  "I": "I",
+  "V": "V",
+  "X": "X"
+ }
+}

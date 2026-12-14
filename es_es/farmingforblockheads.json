@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disabled Default Presets": "Preajustes predeterminados desactivados",
+  "Enabled Optional Presets": "Preajustes opcionales activados",
+  "Excluded Groups": "Grupos excluidos",
+  "Farming for Blockheads registries reloaded.": "Registros de Farming for Blockheads recargados.",
+  "If true, merchants will be considered babies (on a technical level only), which may resolve exploits based on merchant death loot (like blood)": "Si es verdadero, los mercaderes serán considerados bebés (solo a nivel técnico), lo que puede resolver exploits basados en el botín de muerte del mercader (como sangre).",
+  "Included Groups": "Grupos incluidos",
+  "List of default presets to disable.": "Lista de preajustes predeterminados a desactivar.",
+  "List of groups to disable. Has precedence over includedGroups. 'selling.seeds' for example would disable all seeds from the market.": "Lista de grupos a desactivar. Tiene prioridad sobre includedGroups. 'selling.seeds', por ejemplo, desactivaría todas las semillas del mercado.",
+  "List of groups to enable. 'default' is an alias for the inbuilt defaults (selling.seeds, selling.saplings and selling.fertilizers.minecraft).": "Lista de grupos a activar. 'default' es un alias para los valores predeterminados integrados (selling.seeds, selling.saplings y selling.fertilizers.minecraft).",
+  "List of names the merchant can have.": "Lista de nombres que puede tener el mercader.",
+  "List of optional presets to enable.": "Lista de preajustes opcionales a activar.",
+  "The chance for Fertilized Farmland to turn back into regular Farmland (per provided bonus).": "La probabilidad de que la tierra de cultivo fertilizada vuelva a convertirse en tierra de cultivo normal (por bonificación proporcionada).",
+  "The chance to get a bonus crop when using Green Fertilizer.": "La probabilidad de obtener un cultivo adicional al usar fertilizante verde.",
+  "The chance to get a bonus growth when using Red Fertilizer.": "La probabilidad de obtener un crecimiento adicional al usar fertilizante rojo.",
+  "The maximum amount of animals (per type) until the feeding trough stops feeding.": "La cantidad máxima de animales (por tipo) hasta que el comedero deja de alimentar.",
+  "The range at which the chicken nest picks up laid eggs.": "El rango en el que el nido de gallina recoge los huevos puestos.",
+  "The range within animals can be fed by the feeding trough.": "El rango dentro del cual el comedero puede alimentar a los animales."
+ }
+}

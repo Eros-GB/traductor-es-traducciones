@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "CTM Configuration": "Configuración de CTM",
+  "Choose whether the inside corner is disconnected on a CTM block - https://imgur.com/eUywLZ4": "Elige si la esquina interior se desconecta en un bloque CTM - https://imgur.com/eUywLZ4",
+  "Connect Inside CTM": "Conectar interior de CTM",
+  "Disable CTM": "Desactivar CTM",
+  "Disable connected textures entirely": "Desactiva las texturas conectadas por completo"
+ }
+}

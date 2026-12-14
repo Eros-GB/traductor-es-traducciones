@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s's ping is %sms": "El ping de %s es de %s ms",
+  "%sFE/%sFE": "%s FE / %s FE",
+  "Block: %s": "Bloque: %s",
+  "Copy to clipboard": "Copiar al portapapeles",
+  "Item: %s": "Objeto: %s",
+  "NBT: %s": "NBT: %s",
+  "Tags: %s": "Etiquetas: %s",
+  "Teleported %s entities to %s": "Se han teletransportado %s entidades a %s",
+  "Teleported %s entities to %s at %s, %s, %s": "Se han teletransportado %s entidades a %s en %s, %s, %s",
+  "Teleported %s to %s": "Se ha teletransportado a %s a %s",
+  "Teleported %s to %s at %s, %s, %s": "Se ha teletransportado a %s a %s en %s, %s, %s",
+  "These items can be dyed with dye in the crafting field.": "Estos objetos se pueden teñir con tinte en la cuadrícula de fabricación.",
+  "Your ping is %sms": "Tu ping es de %s ms"
+ }
+}

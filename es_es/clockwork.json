@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s is now flying": "%1$s ahora está volando",
+  "%1$s is now walking": "%1$s ahora está caminando",
+  "Automatic Crossbow": "Ballesta automática",
+  "Broken Dragonfly": "Libélula rota",
+  "Broken Dragonfly Spawn Egg": "Huevo de generación de libélula rota",
+  "Clockwork": "Clockwork",
+  "Clockwork Arrow": "Flecha de mecanismo",
+  "Clockwork Drill": "Taladro de mecanismo",
+  "Clockwork Gear": "Engranaje de mecanismo",
+  "Clockwork Wings": "Alas de mecanismo",
+  "Correctly repaired the clockwork drill!": "¡Taladro de mecanismo reparado correctamente!",
+  "Crossbow Barrel": "Cañón de ballesta",
+  "Dragonfly": "Libélula",
+  "Dragonfly Spawn Egg": "Huevo de generación de libélula",
+  "Flamethrower": "Lanzallamas",
+  "Potion Sprayer": "Pulverizador de pociones",
+  "Scoped Crossbow": "Ballesta con mira",
+  "Toggle Dragonfly Flight Mode": "Alternar modo de vuelo de libélula",
+  "You need to use %1$d clockwork gear%2$s to repair the clockwork drill": "Necesitas usar %1$d engranaje de mecanismo%2$s para reparar el taladro de mecanismo"
+ }
+}

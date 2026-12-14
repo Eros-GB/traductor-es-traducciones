@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s bonks": "%1$s bonks",
+  "Block generation": "Generación de bloques",
+  "Bonks:": "Bonks:",
+  "Brass extruder": "Extrusora de latón",
+  "Consumes block": "Consume bloque",
+  "Create Mechanical Extruder": "Create extrusora mecánica",
+  "Extruding recipe": "Receta de extrusión",
+  "Generation depends on side & below blocks.": "La generación depende de los bloques laterales y de abajo.",
+  "Mechanical Brass Extruder": "Extrusora mecánica de latón",
+  "Mechanical Extruder": "Extrusora mecánica",
+  "The Extruder uses rotational force to generate blocks": "La extrusora usa fuerza rotacional para generar bloques",
+  "The outputs can also be extracted by automation": "Las salidas también pueden extraerse mediante automatización",
+  "When a conbination of ingredient has multiple possible outcomes, the filter slot can specify it": "Cuando una combinación de ingredientes tiene varios resultados posibles, la ranura de filtro puede especificarlo",
+  "When the process is done, the result can be obtained via Right-click": "Cuando el proceso termina, el resultado se puede obtener con clic derecho"
+ }
+}

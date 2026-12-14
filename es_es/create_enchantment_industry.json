@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Any Banner": "Cualquier estandarte",
+  "Lumen Nexus": "Nexo de Lumen",
+  "Mechanical Grindstone blew out %1$s's hand.": "La Amoladora Mecánica le sopló la mano a %1$s.",
+  "Multiple patterns to copy from this banner.": "Múltiples diseños para copiar de este estandarte.",
+  "No pattern to copy from this banner.": "No hay diseño para copiar de este estandarte.",
+  "Printed Pattern Color follows Fluid Dye": "El color del diseño impreso sigue al Tinte fluido",
+  "Printing Banner Pattern:": "Imprimiendo diseño de estandarte:",
+  "Single Banner Pattern": "Diseño de estandarte único",
+  "can be processed by Mechanical Grindstone": "puede procesarse con Amoladora Mecánica",
+  "cannot be processed by Mechanical Grindstone": "no puede procesarse con Amoladora Mecánica"
+ }
+}

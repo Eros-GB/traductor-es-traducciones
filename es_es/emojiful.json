@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Enable Emoji Selection GUI in the chat text line": "Activa la interfaz de selección de emojis en la línea de texto del chat",
+  "Enable Profanity Filter, this will replace bad words with emoji": "Activa el filtro de lenguaje soez, esto reemplazará las palabras malsonantes con emojis",
+  "Load animated emojis, if disabled they will be a still image": "Carga emojis animados; si está desactivado, serán imágenes estáticas",
+  "Loads Twemojis used in sites like Twitter and Discord": "Carga los Twemojis utilizados en sitios como Twitter y Discord",
+  "Loads datapack emojis provided by the server you join": "Carga los emojis de datapack proporcionados por el servidor al que te unes",
+  "Replace short versions of emoji like :) into :smile: so they can be rendered as emoji": "Reemplaza las versiones cortas de emojis como :) por :smile: para que puedan renderizarse como emojis",
+  "Replacement word for the profanity filter": "Palabra de reemplazo para el filtro de lenguaje soez"
+ }
+}
