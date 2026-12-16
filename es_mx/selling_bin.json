@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "- Price is increased based on the Quality.": "- El precio aumenta según la calidad.",
+  "- Price is increased based on the beers's quality.": "- El precio aumenta según la calidad de la cerveza.",
+  "- Price is increased based on the enchantments.": "- El precio aumenta según los encantamientos.",
+  "- Price is increased based on the wine's age.": "- El precio aumenta según la edad del vino.",
+  "- Price is increased by hunger & saturation.": "- El precio aumenta según el hambre y la saturación.",
+  "- Price is scaled based on remaining durability.": "- El precio se escala según la durabilidad restante.",
+  "Check the wiki at github.com/wdiscute/Selling-Bin/wiki for premade": "Consulta la wiki en github.com/wdiscute/Selling-Bin/wiki para obtener paquetes de datos predefinidos",
+  "The Selling Bin does do anything without a datapack.": "El Contenedor de venta no hace nada sin un paquete de datos.",
+  "There are no Selling Bin currencies registered!": "No se han registrado monedas para el Contenedor de venta.",
+  "There are no Selling Bin sellable items registered!": "¡No se han registrado elementos vendibles para el Contenedor de venta!",
+  "You can also select one of the premade built-in datapacks": "También puedes seleccionar uno de los paquetes de datos integrados predefinidos",
+  "datapacks you can use, and how to add and customize your own.": "que puedes usar, y cómo agregar y personalizar los tuyos propios.",
+  "during world creation, under the datapack section, same as vanilla,": "durante la creación del mundo, en la sección de paquetes de datos, igual que en el juego vanilla."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allows dodging in mid-air": "Permite esquivar en el aire.",
+  "Allows dodging in water": "Permite esquivar en el agua.",
+  "Armor too heavy": "Armadura demasiado pesada",
+  "Attack dodged": "Ataque esquivado",
+  "Avoid a hit using the dodge invulnerability frame": "Evita un golpe utilizando el marco de invulnerabilidad del esquive",
+  "Cloudy Scale": "Escama nubosa",
+  "Combine with gear to remove 1 heavy dodge point": "Combina con el equipo para eliminar 1 punto de peso del esquive.",
+  "Curse of Heaviness": "Maldición de la pesadez",
+  "Dodge": "Esquivar",
+  "Dodges also evade melee and magic attacks": "Los esquives también evaden ataques cuerpo a cuerpo y mágicos.",
+  "Dodging": "Esquivando",
+  "Doubles the dodge invulnerability frame.": "Duplica el marco de invulnerabilidad del esquive.",
+  "Doubles the weight of the armor piece.": "Duplica el peso de la pieza de armadura.",
+  "Duelist's Charm": "Amuleto del duelista",
+  "Echo Tablet": "Tableta del eco",
+  "Ethereal Seashell": "Mejillón etéreo",
+  "Feather Recovery": "Recuperación de plumas",
+  "Legendary Dodge": "Esquive legendario",
+  "Lilypad Relic": "Reliquia de nenúfar",
+  "Max Feathers": "Máximo de plumas",
+  "Stone of Agility": "Piedra de agilidad",
+  "Ultra Instinct": "Instinto Ultra"
+ }
+}

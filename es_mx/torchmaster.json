@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Clears residual lights from a Feral Flare Lantern": "Elimina las luces residuales de un Farol de Llamarada Feral.",
+  "Entities have been dumped to the log file": "Las entidades han sido exportadas al archivo de registro.",
+  "Places invisible lights": "Coloca luces invisibles.",
+  "Prevents natural spawning of hostile monsters in a big radius around the torch": "Evita la aparición natural de monstruos hostiles en un radio amplio alrededor de la antorcha.",
+  "Prevents natural spawning of passive animals like squids, bats or ocelots in a big radius around the lamp": "Evita la aparición natural de animales pasivos como calamares, murciélagos u ocelotes en un radio amplio alrededor del farol.",
+  "Torches have been dumped to the log file": "Las antorchas han sido exportadas al archivo de registro.",
+  "Torchmaster": "Torchmaster",
+  "Torchmaster range display disabled": "Visualización del alcance de la antorcha desactivada.",
+  "Torchmaster range display enabled - Shift+Right-Click with empty hand to disable": "Visualización del alcance de la antorcha activada. Mantén presionada la tecla Shift y haz clic con el botón derecho con la mano vacía para desactivar."
+ }
+}

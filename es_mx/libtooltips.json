@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds an empty line BEFORE the description, AFTER the [shift]": "Agrega una línea en blanco ANTES de la descripción, DESPUÉS de [shift].",
+  "And look, it even supports several lines, wow": "Y mira, incluso admite varias líneas, ¡increíble!",
+  "Setting a line as 'hide' will stop the rest of the lines from displaying.": "Establecer una línea como 'hide' evitará que se muestren las líneas restantes.",
+  "Such a fancy <ltrgb>rgb rainbow</ltrgb> tooltip!": "¡Una descripción <ltrgb>rgb arcoíris</ltrgb> muy elegante!",
+  "This is useful for translations where different languages might have less lines than the default.": "Esto es útil para traducciones donde diferentes idiomas podrían tener menos líneas que el valor predeterminado.",
+  "To prevent incompatibilities with other text processor APIs,": "Para evitar incompatibilidades con otras API de procesamiento de texto,",
+  "Which color to use as a base for the tooltip. The value is the color as an integer (use an online color picker)": "¿Qué color usar como base para la descripción. El valor es el color como un número entero (usa un selector de color en línea).",
+  "it is recommended tags have a non-generic name such as 'ltrgb' instead of 'rgb'": "se recomienda que las etiquetas tengan un nombre no genérico, como 'ltrgb' en lugar de 'rgb'.",
+  "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫": "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬",
+  "§7⏬ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏬": "§7⏫ [<ltkeybind>keybind=key.libtooltips.expand;§7</ltkeybind>§7] ⏫"
+ }
+}
