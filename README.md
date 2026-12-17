@@ -4,6 +4,8 @@ Traducciones al español de mods de Minecraft hechas con [Traductor ES](https://
 El mod las descarga antes de usar la IA: si alguien ya tradujo un mod, no hace falta gastar cupo ni esperar.
 La descarga se puede apagar desde el panel del mod.
 
+**[Ver los mods traducidos y el ranking](https://luchomart.github.io/traductor-es-traducciones/)** de quienes los compartieron.
+
 ## Formato
 Una carpeta por variante del español y un archivo por mod (o por libro: Patchouli, GuideME, Manual de IE…).
 
@@ -45,6 +47,10 @@ solo agregan textos, con el formato y los marcadores correctos, sin links nuevos
 
 Para muchos modpacks a la vez está [`tools/compartir.py`](https://github.com/luchomart/traductor-es/blob/main/tools/compartir.py)
 del repo del mod. Para mejorar una traducción a mano: editala y pasala de `ia` a `revisadas`.
+
+## La página y el ranking
+`pagina/` es la página; `herramientas/ranking.py` saca los datos del historial del repo y explica cómo se cuenta. Se publica sola con cada aporte.
+Si no querés aparecer, abrí un issue: tu usuario va a `herramientas/sin_ranking.txt`.
 
 ## Licencia
 [CC BY-NC-SA 4.0](LICENSE). Los textos originales pertenecen a los autores de cada mod.

@@ -1,0 +1,151 @@
+"use strict";
+// Todo lo que viene de datos.json lo escribieron otros: se pone con textContent, nunca como HTML.
+const $ = id => document.getElementById(id);
+const num = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
+const plural = (n, uno, varios) => `${num(n)} ${n === 1 ? uno : varios}`;
+const PAIS = { es_ar: "Argentina", es_mx: "México", es_es: "España", es_cl: "Chile", es_uy: "Uruguay", es_ve: "Venezuela", es_ec: "Ecuador" };
+const LIBRO = { patchouli: "Patchouli", mantle: "Tinkers’", guideme: "GuideME", citadel: "Citadel", manual: "Immersive Engineering" };
+const PASO = 60;
+let datos, mods, persona = "", visibles = PASO;
+
+function crear(tag, clase, texto) {
+  const e = document.createElement(tag);
+  if (clase) e.className = clase;
+  if (texto !== undefined) e.textContent = texto;
+  return e;
+}
+const sinTildes = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+const compacto = s => sinTildes(s).replace(/[^a-z0-9]/g, "");
+const lindo = id => id.split(/[_.-]+/).filter(Boolean).map(p => p[0].toUpperCase() + p.slice(1)).join(" ");
+
+/** "ad_astra" → «Ad Astra»; "@patchouli__ae2__guide" → «Ae2: libro Guide». */
+function nombre(id) {
+  if (id[0] !== "@") return lindo(id.replaceAll("__", " "));
+  const [tipo, mod, ...libro] = id.slice(1).split("__");
+  return `${lindo(mod || tipo)}: ${libro.length ? lindo(libro.join(" ")) : "libro"} (guía de ${LIBRO[tipo] || lindo(tipo)})`;
+}
+function nombreMes(m) {
+  const [a, n] = m.split("-").map(Number);
+  return new Date(a, n - 1, 1).toLocaleDateString("es-AR", { month: "long", year: "numeric" });
+}
+
+function pintarRanking() {
+  const periodo = $("periodo").value;
+  const filas = periodo ? datos.meses[periodo] || [] : datos.historico;
+  const ol = $("tabla");
+  ol.replaceChildren();
+  if (!filas.length) {
+    const li = crear("li", "vacio");
+    li.append(crear("b", "", "El primer puesto está libre"), "Todavía nadie sumó mods este mes.");
+    ol.append(li);
+  }
+  filas.forEach((f, i) => {
+    const li = crear("li"), b = crear("button", "persona");
+    b.type = "button";
+    b.setAttribute("aria-pressed", String(f.u === persona));
+    const img = crear("img");
+    img.src = `https://github.com/${encodeURIComponent(f.u)}.png?size=96`;
+    img.alt = "";
+    img.loading = "lazy";
+    img.addEventListener("error", () => { img.src = "icono.svg"; }, { once: true });
+    const quien = crear("span", "quien");
+    quien.append(crear("span", "nombre", f.u), crear("span", "detalle",
+      `${plural(f.textos, "texto", "textos")} · ${(datos.variantes[f.u] || []).map(v => PAIS[v] || v).join(", ")}`));
+    const cantidad = crear("span", "cantidad");
+    cantidad.append(crear("b", "", num(f.mods)), f.mods === 1 ? " mod" : " mods");
+    const xp = crear("span", "xp"), barra = crear("i");
+    barra.style.width = `${Math.max(1, f.mods / Math.max(1, filas[0].mods) * 100)}%`;
+    xp.append(barra);
+    b.append(crear("span", "puesto", i + 1), img, quien, cantidad, xp);
+    b.addEventListener("click", () => {
+      elegir(f.u === persona ? "" : f.u);
+      if (persona) $("mods").scrollIntoView();
+    });
+    li.append(b);
+    ol.append(li);
+  });
+}
+
+function elegir(u) {
+  persona = u;
+  visibles = PASO;
+  for (const b of document.querySelectorAll(".persona")) b.setAttribute("aria-pressed", String(b.querySelector(".nombre").textContent === u));
+  pintarMods();
+}
+
+function pintarMods() {
+  const texto = $("buscar").value.trim(), q = compacto(texto), v = $("variante").value;
+  const hallados = [];
+  for (const m of mods) {
+    if (q && !m.busca.includes(q)) continue;
+    const vs = m.variantes.filter(x => (!v || x.v === v) && (!persona || x.cuentan.includes(persona)));
+    if (vs.length) hallados.push({ m, vs });
+  }
+  // Primero lo que empieza igual que lo buscado: «create» antes que «createaddition».
+  if (q) hallados.sort((a, b) => (compacto(b.m.id) === q) - (compacto(a.m.id) === q) || b.m.busca.startsWith(q) - a.m.busca.startsWith(q));
+  const ul = $("lista");
+  ul.replaceChildren();
+  for (const { m, vs } of hallados.slice(0, visibles)) {
+    const li = crear("li", "mod"), izq = crear("div"), der = crear("ul", "variantes");
+    izq.append(crear("span", "nombre", m.nombre));
+    if (m.id[0] !== "@") izq.append(crear("code", "", m.id));
+    for (const x of vs) {
+      const r = crear("li");
+      r.append(crear("span", "", PAIS[x.v] || x.v), crear("span", "", plural(x.n, "texto", "textos")), crear("span", "", x.quien ? `lo trajo ${x.quien}` : ""));
+      der.append(r);
+    }
+    li.append(izq, der);
+    ul.append(li);
+  }
+  if (!hallados.length) {
+    const li = crear("li", "vacio");
+    li.append(crear("b", "", texto && !persona && !v ? `Nadie trajo «${texto}» todavía` : "No hay mods con esos filtros"),
+      texto && !persona && !v ? "Si lo traducís y lo compartís, queda a tu nombre. Fijate también si el nombre interno del mod es otro." : "Probá con otro país o sacá el filtro de la persona.");
+    ul.append(li);
+  }
+  $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}` : ""}`;
+  $("quitar").hidden = !persona;
+  $("quitar").textContent = "Ver los de todos";
+  const faltan = hallados.length - visibles;
+  $("mas").hidden = faltan <= 0;
+  $("mas").textContent = `Mostrar ${Math.min(PASO, faltan)} más`;
+}
+
+function preparar(d) {
+  datos = d;
+  const porMod = new Map();
+  for (const [id, v, n, quien, , cuentan] of d.archivos) {
+    if (!porMod.has(id)) porMod.set(id, { id, nombre: nombre(id), busca: compacto(id) + " " + compacto(nombre(id)), variantes: [] });
+    porMod.get(id).variantes.push({ v, n, quien, cuentan });
+  }
+  mods = [...porMod.values()].sort((a, b) => (a.id[0] === "@") - (b.id[0] === "@") || a.nombre.localeCompare(b.nombre, "es"));
+  const libros = mods.filter(m => m.id[0] === "@").length, r = $("resumen");
+  r.replaceChildren(crear("b", "", `${num(mods.length - libros)} mods y ${num(libros)} libros`), " ya están traducidos: ",
+    crear("b", "", plural(d.total, "texto", "textos")), ` que compartieron ${plural(d.historico.length, "persona", "personas")}. El mod los baja solo: lo que está acá no hay que volver a traducirlo.`);
+
+  const hoy = new Date(), actual = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}`;
+  $("periodo").append(new Option("desde el comienzo", ""));
+  for (const m of new Set([actual, ...Object.keys(d.meses)])) $("periodo").append(new Option(nombreMes(m), m));
+  const usadas = [...new Set(d.archivos.map(a => a[1]))].sort((a, b) => (PAIS[a] || a).localeCompare(PAIS[b] || b, "es"));
+  for (const v of usadas) $("variante").append(new Option(PAIS[v] || v, v));
+
+  const deNuevo = () => { visibles = PASO; pintarMods(); };
+  $("periodo").addEventListener("change", pintarRanking);
+  $("buscar").addEventListener("input", deNuevo);
+  $("variante").addEventListener("change", deNuevo);
+  $("quitar").addEventListener("click", () => { elegir(""); $("buscar").focus(); });
+  $("mas").addEventListener("click", () => {
+    const desde = visibles;
+    visibles += PASO;
+    pintarMods();
+    const primero = $("lista").children[desde];
+    if (primero) { primero.tabIndex = -1; primero.focus({ preventScroll: true }); }
+  });
+  pintarRanking();
+  pintarMods();
+}
+
+fetch("datos.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(preparar).catch(e => {
+  console.error(e);
+  $("resumen").textContent = "No se pudieron cargar las traducciones. Recargá la página en un rato.";
+});

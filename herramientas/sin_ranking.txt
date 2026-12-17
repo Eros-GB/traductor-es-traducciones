@@ -1,0 +1,2 @@
+# Usuarios de GitHub que pidieron no aparecer en la página de la comunidad (uno por renglón).
+# Sus traducciones siguen contando en los totales, sin nombre.

@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
   pull-requests: write
+  actions: write # para actualizar la página de la comunidad
 concurrency:
   group: aportes
   cancel-in-progress: false
@@ -35,7 +36,13 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ "$MODO" = "aceptar" ]; then
-            python3 herramientas/revisar_aportes.py --aceptar
+            antes=$(git rev-parse HEAD)
+            falla=0
+            python3 herramientas/revisar_aportes.py --aceptar || falla=1
+            # Lo que sube el robot no dispara otros workflows: si aceptó algo, se pide a mano.
+            git fetch -q origin main
+            if [ "$antes" != "$(git rev-parse origin/main)" ]; then gh workflow run pagina.yml; fi
+            exit $falla
           else
             python3 herramientas/revisar_aportes.py --comentar
           fi
