@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Disables ghost previews when trying to place a multiblock": "Desactiva las previsualizaciones fantasma al intentar colocar un multiblock.",
+  "Enables previews for everything, Used for debugging": "Habilita las previsualizaciones para todo, útil para depuración.",
+  "List of blocks for which to hide previews": "Lista de bloques para los cuales ocultar las previsualizaciones.",
+  "List of blocks for which to show previews": "Lista de bloques para los cuales mostrar las previsualizaciones."
+ }
+}

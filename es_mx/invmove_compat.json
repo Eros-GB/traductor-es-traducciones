@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cloth Config": "Configuración de Cloth",
+  "Controls if movement is allowed while pressing the Ponder key on an item.": "Controla si se permite el movimiento mientras se mantiene presionada la tecla de Ponder en un ítem.",
+  "EMI": "EMI",
+  "Hold To Ponder": "Mantener pulsado para Ponder",
+  "Just Enough Items": "Just Enough Items",
+  "Ponder": "Ponder",
+  "Ponder Category": "Categoría de Ponder",
+  "Ponder Index": "Índice de Ponder",
+  "Ponder UI": "Interfaz de usuario de Ponder",
+  "Recipe Screen": "Pantalla de recetas",
+  "Roughly Enough Items": "Roughly Enough Items",
+  "This menu is a pause screen so this option may be overridden.": "Este menú es una pantalla de pausa, por lo que esta opción puede ser anulada.",
+  "§6§oFull Ponder support requires Create 6.0.7+.\nSome features (Hold To Ponder option) are disabled.": "§6§oEl soporte completo para Ponder requiere Create 6.0.7+.\nAlgunas funciones (la opción de mantener pulsado) están deshabilitadas."
+ }
+}

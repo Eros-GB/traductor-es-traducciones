@@ -124,6 +124,8 @@
   "Steel Ingot": "Lingote de acero",
   "Steel Plated Shield": "Escudo de acero",
   "Steel Tower Shield": "Escudo de torre de acero",
+  "Stone Braced Shield": "Escudo reforzado de piedra",
+  "Stone Tower Shield": "Escudo de torre de piedra",
   "Target: Single": "Diana: Individual",
   "Target: Sweep": "Diana: Barrido",
   "Terrasteel Shield": "Escudo de terrasteel",
@@ -142,6 +144,7 @@
   "Uses %s µI per heart of damage absorbed": "Usa %s µI por cada corazón de daño absorbido",
   "Using the exotic material $(item)Elementium$() from $(thing)Alfheim$(), another new variant of shield is available to make. It has a similar durability to the $(item)Manasteel Shield$(), but has an extra effect. Like $(l:tools/elf_gear)$(item)Elementium Tools$(), when hurt, there is a chance to spawn a $(thing)Pixie$().$(br2)This shield is also capable of performing a $(thing)Shield Bash$() by blocking and pressing $(2)$(k:attack)$().": "Usando el material exótico $(item)Elementium$() de $(thing)Alfheim$(), otra nueva variante de escudo está disponible para fabricar. Tiene una durabilidad similar al $(item)Escudo de manasteel$(), pero tiene un efecto extra. Al igual que las $(l:tools/elf_gear)$(item)Herramientas de elementium$(), cuando recibes daño, hay una probabilidad de que aparezca una $(thing)Pixie$().$(br2)Este escudo también es capaz de realizar un $(thing)Golpe de escudo$() al bloquear y presionar $(2)$(k:attack)$().",
   "With the discovery of $(item)Manasteel$(), an additional option for shields have opened up.$(br)Shaping $(item)Manasteel$() around a $(item)Livingwood$() frame, and adding $(item)Runes$() has resulted in a shield that is able to self-repair using $(thing)Mana$().$(br2)This shield is also capable of performing a $(thing)Shield Bash$() by blocking and pressing $(2)$(k:attack)$().": "Con el descubrimiento del $(item)Manasteel$(), se ha abierto una opción adicional para los escudos.$(br)Dar forma al $(item)Manasteel$() alrededor de un marco de $(item)Madera viva$(), y añadir $(item)Runas$(), ha dado como resultado un escudo capaz de repararse a sí mismo usando $(thing)Mana$().$(br2)Este escudo también es capaz de realizar un $(thing)Golpe de escudo$() al bloquear y presionar $(2)$(k:attack)$().",
+  "Wooden Tower Shield": "Escudo de torre de madera",
   "[Critical Error] A mod has caused the Event Bus to shut down before/during registration and prevented Spartan Shields from registering its items! Check your log to find out which mod is causing this!": "[Error crítico] ¡Un mod ha causado que el Event Bus se detenga antes/durante el registro y ha impedido que Spartan Shields registre sus ítems! ¡Revisa tu registro para saber qué mod está causando esto!",
   "[Spartan Shields] Shield Bashes Hit": "[Spartan Shields] Golpes de escudo acertados"
  }

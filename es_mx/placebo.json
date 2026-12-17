@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s was not found.": "No se encontró %s.",
+  "An error occured during the serialization process.": "Ocurrió un error durante el proceso de serialización.",
+  "Saved %s to %s.": "Guardado %s en %s."
+ }
+}

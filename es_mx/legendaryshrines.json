@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A shrine has been activated nearby.": "Se ha activado un santuario cerca.",
+  "Legendary Shrines": "Santuarios legendarios",
+  "Linked to shrine at %s in %s, %s blocks away": "Enlazado al santuario en %s, en %s, a %s bloques de distancia",
+  "Linked to shrine at %s in %s, another dimension": "Enlazado al santuario en %s, en %s, en otra dimensión",
+  "No targeted player was linked to a shrine": "Ningún jugador al que hayas apuntado estaba enlazado a un santuario",
+  "Not linked to any shrine": "No está enlazado a ningún santuario",
+  "Respawn at the Shrine": "Revivir en el santuario",
+  "Shrine": "Santuario",
+  "Shrine awakens": "El santuario se activa",
+  "Shrine restores you": "El santuario te restaura",
+  "The Shrine no longer stands. Your bond with it is broken.": "El Santuario ya no existe. Tu vínculo con él se ha roto.",
+  "The shrine activates on death": "El santuario se activa al morir",
+  "The shrine effect is no more.": "El efecto del santuario ya no está activo.",
+  "Unlinked %s player(s)": "Desvinculado a %s jugador(es)",
+  "Unlinked from your shrine": "Desvinculado de tu santuario",
+  "You are already bound to this shrine": "Ya estás vinculado a este santuario",
+  "You are not linked to a shrine": "No estás enlazado a ningún santuario"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "revisadas": {},
+ "ia": {
+  "1.0 = original Windy default spawn rate, 0.5 = half as many, 2.0 = twice as many, 0.0 = off": "1.0 = tasa de aparición predeterminada original de Windy, 0.5 = la mitad, 2.0 = el doble, 0.0 = desactivado",
+  "Biome IDs, biome tags, blacklist, and examples can be edited in windy-config.json": "Los ID de biomas, las etiquetas de biomas, la lista negra y los ejemplos se pueden editar en windy-config.json",
+  "Biome wind: %s": "Viento del bioma: %s",
+  "Constant": "Constante",
+  "Constant minimum wind height": "Altura mínima constante del viento",
+  "Constant spawn rate multiplier": "Multiplicador constante de tasa de aparición",
+  "Max Y": "Y máx.",
+  "Max mult.": "Mult. máx.",
+  "Min Y": "Y mín.",
+  "Min mult.": "Mult. mín.",
+  "Minimum wind height": "Altura mínima del viento",
+  "Multiplier": "Multiplicador",
+  "Particle spawn rate multiplier": "Multiplicador de tasa de aparición de partículas",
+  "Spawn wind particles": "Generar partículas de viento",
+  "Unofficial configurable Windy fork settings": "Configuración configurable no oficial de la bifurcación de Windy",
+  "Wind density: %s": "Densidad del viento: %s",
+  "Wind must see sky": "El viento debe ver el cielo",
+  "Windy: Configurable Settings": "Windy: Configuración",
+  "Y-Level Scaling": "Escalado por nivel de altura",
+  "Y-scaling maximum height multiplier": "Multiplicador máximo de tasa de aparición al escalar con la altura Y",
+  "Y-scaling maximum wind height": "Altura máxima del viento al escalar con la altura Y",
+  "Y-scaling minimum height multiplier": "Multiplicador mínimo de tasa de aparición al escalar con la altura Y",
+  "Y-scaling minimum wind height": "Altura mínima del viento al escalar con la altura Y"
+ }
+}

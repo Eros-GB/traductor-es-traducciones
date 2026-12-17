@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s was added to blacklist": "%s fue añadido a la lista negra",
+  "%s was added to whitelist": "%s fue añadido a la lista blanca",
+  "%s was removed from blacklist": "%s fue removido de la lista negra",
+  "%s was removed from whitelist": "%s fue removido de la lista blanca",
+  "Auto Leveling Tools": "Herramientas de Auto nivelado",
+  "Blacklist Tool": "Herramienta de lista negra",
+  "Level": "Nivel",
+  "Level: %d": "Nivel: %d",
+  "Lv.%s": "Nivel %s",
+  "Whitelist Tool": "Herramienta de lista blanca",
+  "§eAdds or removes entity from blacklist": "§e Agrega o remueve una entidad de la lista negra",
+  "§eAdds or removes entity from whitelist": "§e Agrega o remueve una entidad de la lista blanca"
+ }
+}
