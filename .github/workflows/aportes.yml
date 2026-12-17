@@ -1,0 +1,41 @@
+name: Revisar aportes
+# El robot de los aportes (herramientas/revisar_aportes.py). Corre con el código de main, nunca con el del aporte.
+#
+# Modo prueba: solo comenta qué haría. Para que acepte solo:   gh variable set ROBOT_APORTES --body aceptar
+# Para volver al modo prueba:                                  gh variable set ROBOT_APORTES --body prueba
+# Para que no toque un pull request: etiqueta «no-aceptar».
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: aportes
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m unittest discover -s herramientas
+      - name: Revisar los pull requests abiertos
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODO: ${{ vars.ROBOT_APORTES }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ "$MODO" = "aceptar" ]; then
+            python3 herramientas/revisar_aportes.py --aceptar
+          else
+            python3 herramientas/revisar_aportes.py --comentar
+          fi

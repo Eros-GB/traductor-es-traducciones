@@ -14,6 +14,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python3 herramientas/validar.py
+      - run: python3 -m unittest discover -s herramientas
       # Al entrar algo a main, index.json se rehace solo (nadie tiene que tocarlo en un pull request).
       - name: Rehacer index.json
         if: github.event_name == 'push'

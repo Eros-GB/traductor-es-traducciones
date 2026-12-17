@@ -37,7 +37,11 @@ Después, en el juego: **Herramientas → Compartir…**
   página de subida de este repo. Arrastrá esa carpeta, pegá el título que el mod ya copió (Ctrl+V) y tocá *Propose changes*.
 
 En los dos casos la variante sale sola, y cada archivo ya trae lo que estaba en el repo más lo tuyo: no se pisa nada.
-Un control automático revisa cada pull request antes de aceptarlo. `index.json` no se toca: se rehace solo.
+`index.json` no se toca: se rehace solo.
+
+**Qué pasa después.** Cada hora, un robot con reglas fijas revisa los aportes y deja un comentario con el resultado. Están bien los que
+solo agregan textos, con el formato y los marcadores correctos, sin links nuevos ni insultos. Si cambian o borran algo que ya estaba
+(por ejemplo, para corregir una traducción), los mira una persona. Si un texto ya estaba en el repo, queda el que estaba.
 
 Para muchos modpacks a la vez está [`tools/compartir.py`](https://github.com/luchomart/traductor-es/blob/main/tools/compartir.py)
 del repo del mod. Para mejorar una traducción a mano: editala y pasala de `ia` a `revisadas`.
