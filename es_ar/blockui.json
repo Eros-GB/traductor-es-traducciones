@@ -4,6 +4,9 @@
   "BlockState properties:": "Propiedades de BlockState:",
   "Container content is visible only when playing on integrated server (singleplayer, no lan).": "El contenido del contenedor solo es visible cuando jugás en un servidor integrado (un jugador, sin LAN).",
   "Hold %s to show additional information": "Mantené %s para mostrar información adicional",
-  "This container is empty.": "Este contenedor está vacío."
+  "This container is empty.": "Este contenedor está vacío.",
+  "[Default: %s, min: %s, max: %s]": "[Predeterminado: %s, mín: %s, máx: %s]",
+  "[Default: %s, values: %s]": "[Predeterminado: %s, valores: %s]",
+  "[Default: %s]": "[Predeterminado: %s]"
  }
 }

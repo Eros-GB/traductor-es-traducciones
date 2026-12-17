@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Inventory Tweaks ReFoxed": "Inventario Tweaks ReFoxed",
+  "Quick stack into container\nShift-click: move everything": "Apilar rápidamente en el contenedor\nShift + clic: mover todo",
+  "Quick stack into inventory\nShift-click: move everything": "Apilar rápidamente en el inventario\nShift + clic: mover todo",
+  "Sort External Inventory": "Ordenar el inventario externo",
+  "Sort Inventory Under Cursor": "Ordenar el inventario bajo el cursor",
+  "Sort Player Inventory": "Ordenar el inventario del jugador"
+ }
+}

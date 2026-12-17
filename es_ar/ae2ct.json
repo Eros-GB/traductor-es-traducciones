@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Crafting Tree": "Árbol de crafteo",
+  "Info:": "Info:",
+  "Screenshot": "Captura de pantalla",
+  "Setting": "Configuración",
+  "Show Crafting Tree": "Mostrar árbol de crafteo",
+  "Show Missing Only": "Mostrar solo faltantes",
+  "Waiting for craft confirm calculation to complete": "Esperando a que se complete el cálculo de confirmación de crafteo",
+  "crafting: %s": "crafteando: %s",
+  "missing: %s": "faltante: %s",
+  "need: %s": "necesitás: %s",
+  "screenshot Not ready yet, please try again later": "La captura de pantalla aún no está lista, intentá de nuevo más tarde",
+  "screenshot show count": "mostrar cantidad en captura de pantalla",
+  "screenshots faild, reason: %s": "fallaron las capturas de pantalla, motivo: %s",
+  "show missing only by default": "mostrar solo faltantes por defecto",
+  "stored: %s": "almacenado: %s",
+  "use compact crafting tree (beta)": "usar árbol de crafteo compacto (beta)",
+  "use: %s": "usás: %s"
+ }
+}

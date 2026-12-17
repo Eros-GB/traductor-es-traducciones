@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Added %s missing entries to language %s": "Agregadas %s entradas faltantes al idioma %s",
+  "All Language files split successfully": "Todos los archivos de idioma se dividieron correctamente",
+  "FTB Quests Lang Splitter Configs": "Configuraciones de FTB Quests Lang Splitter",
+  "File at %s already exists, skipping...": "El archivo en %s ya existe, se omite...",
+  "Language Manager force saved": "Administrador de idiomas guardado forzosamente",
+  "Language file %s split successfully": "El archivo de idioma %s se dividió correctamente",
+  "Locale %s is not supported": "El idioma %s no es compatible",
+  "Purged merged files": "Archivos combinados eliminados",
+  "There is no missing entry on language %s": "No hay entradas faltantes en el idioma %s",
+  "You are in edit mode and looks like a lang file was saved, remember to split it when you are fully done!": "Parece que estás en modo de edición y se guardó un archivo de idioma. Recordá dividirlo cuando hayas terminado.",
+  "You don't have permission to run this command": "No tenés permiso para ejecutar este comando"
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Block Generator": "Generador de bloques",
+  "Copper Block Generator": "Generador de bloque de cobre",
+  "Diamond Block Generator": "Generador de diamante falso",
+  "Emerald Block Generator": "Generador de esmeralda",
+  "Gold Block Generator": "Generador de oro falso",
+  "Iron Block Generator": "Generador de bloque de hierro",
+  "Netherite Block Generator": "Generador de bloque de netherita",
+  "Source block is consumed": "El bloque de origen se consume",
+  "Speed modifier: %s": "Modificador de velocidad: %s",
+  "Stone Block Generator": "Generador de piedra"
+ }
+}

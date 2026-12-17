@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s: Empty container into drawer": "%s: Contenedor vacío, insertá en el cajón",
+  "%s: Fill container from drawer": "%s: Llená el contenedor desde el cajón",
+  "Fluid Drawer": "Cajón para líquidos",
+  "Functional Storage": "Functional Storage",
+  "Priority": "Prioridad",
+  "Search": "Buscar"
+ }
+}

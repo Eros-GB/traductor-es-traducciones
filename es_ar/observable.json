@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Enter profile URL/hash...": "Ingresá la URL/picadillo del perfil...",
+  "Entity not found. Perhaps it died or was otherwise removed?": "Entidad no encontrada. ¿Quizás murió o fue eliminada?",
+  "It seems your server is running a little slow (%s tps). %s to find lag sources.": "Parece que tu servidor está funcionando un poco lento (%s TPS). Usá %s para encontrar las causas de la latencia.",
+  "Observable is a server-side entity profiler that can help you figure out what's lagging your server. To learn more, go to %s.": "Observable es un perfilador de entidades del lado del servidor que puede ayudarte a identificar qué está causando la latencia en tu servidor. Para obtener más información, visitá %s.",
+  "Observable is not installed on the server": "Observable no está instalado en el servidor",
+  "Please report this at github.com/tasgon/observable/issues": "Por favor, reportá esto en github.com/tasgon/observable/issues",
+  "Running Observable profile for %d seconds...": "Ejecutando el perfil de Observable durante %d segundos...",
+  "This pack contains Observable for finding lag sources. See %s to learn how to use it.": "Este pack contiene Observable para encontrar las causas de la latencia. Consultá %s para aprender cómo usarlo.",
+  "You don't have permissions to start a profiler": "No tenés permisos para iniciar un perfilador"
+ }
+}

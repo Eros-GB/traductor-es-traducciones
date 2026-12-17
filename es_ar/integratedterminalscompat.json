@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Auto-Craft Fail": "Fallo en la creación automática",
+  "Auto-Craft Partial Fail": "Fallo parcial en la creación automática",
+  "Auto-Craft Start": "Inicio de la creación automática",
+  "Auto-craftable items": "Ítems que se pueden crear automáticamente",
+  "Auto-crafting failed for %s": "La creación automática falló para %s",
+  "Cmd+click to trigger auto-crafting": "Cmd+clic para activar la creación automática",
+  "Crafting Job Error": "Error en la tarea de creación",
+  "Ctrl+click to trigger auto-crafting": "Ctrl+clic para activar la creación automática",
+  "EMI Search Sync": "Sincronización de búsqueda con EMI",
+  "Gui": "Interfaz",
+  "JEI Search Sync": "Sincronización de búsqueda con JEI",
+  "Missing items": "Ítems faltantes",
+  "Partially auto-craftable items": "Ítems que se pueden crear automáticamente (parcialmente)",
+  "REI Search Sync": "Sincronización de búsqueda con REI",
+  "Started auto-crafting for %s": "Se inició la creación automática para %s",
+  "Started auto-crafting for %s, but failed for %s": "Se inició la creación automática para %s, pero falló para %s",
+  "Synchronize search box with EMI.": "Sincroniza la casilla de búsqueda con EMI.",
+  "Synchronize search box with JEI.": "Sincroniza la casilla de búsqueda con JEI.",
+  "Synchronize search box with REI.": "Sincroniza la casilla de búsqueda con REI."
+ }
+}

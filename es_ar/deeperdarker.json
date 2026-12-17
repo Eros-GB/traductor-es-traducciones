@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "%s was given a deadly case of tinnitus by %s": "%s sufrió un caso mortal de acúfenos por culpa de %s",
   "Ancient Vase": "Vasija antigua",
   "Angler Fish": "Pez rape",
   "Angler Fish Spawn Egg": "Huevo de generador de pez rape",
@@ -100,6 +101,8 @@
   "Grime Brick": "Ladrillo de mugre",
   "Heart of the Deep": "Corazón de las profundidades",
   "Ice Lily": "Lirio de hielo",
+  "Increases damage from sonic blasts.": "Aumenta el daño de las ráfagas sónicas.",
+  "Increases the range of sonic blasts.": "Aumenta el alcance de las ráfagas sónicas.",
   "Infested Sculk": "Sculk infestado",
   "Lily Flower": "Flor de lirio",
   "Linked transmitter": "Transmisor vinculado",
@@ -174,6 +177,7 @@
   "Shriek Worm Spawn Egg": "Huevo de aparicion de lombriz chillona",
   "Sludge": "Lodo",
   "Sludge Spawn Egg": "Huevo de aparicion de lodo",
+  "Smithing Template": "Plantilla de herrería",
   "Smooth Gloomslate": "Pizarra sombría lisa",
   "Smooth Gloomslate Slab": "Losa de pizarra sombría lisa",
   "Smooth Gloomslate Stairs": "Escaleras de pizarra sombría lisa",
@@ -203,6 +207,7 @@
   "Warden Leggings": "Perneras de warden",
   "Warden Pickaxe": "Pico de celador",
   "Warden Shovel": "Pala de celador",
-  "Warden Sword": "Espada de celador"
+  "Warden Sword": "Espada de celador",
+  "You feel something pulling you toward the source...": "Sentís que algo te empuja hacia la fuente..."
  }
 }

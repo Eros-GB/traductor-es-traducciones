@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s has no NBT": "%s no tiene etiquetas NBT",
+  "%s is not a block entity": "%s no es una entidad de bloque",
+  "Loot Table: %s": "Tabla de botín: %s",
+  "No item in main hand": "No tenés ningún objeto en la mano principal",
+  "Received: %dx %s": "Recibido: %dx %s"
+ }
+}

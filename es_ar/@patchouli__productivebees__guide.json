@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Another resource hog can be the comb rendering in centrifuges. If you have a lot of centrifuges running, consider turning off the comb rendering. The option can be found in config/productivebees-client.toml": "Otro consumidor de recursos puede ser la renderización de los panales en los centrifugadores. Si tenés muchos centrifugadores funcionando, considerá desactivar la renderización de los panales. La opción se puede encontrar en config/productivebees-client.toml",
+  "Are you drowning in gene samples? Are you getting RSI from combining genes? Then this block is for you!": "¿Te estás ahogando en muestras de genes? ¿Te está dando tendinitis por combinar genes? Entonces, este bloque es para vos.",
+  "Bee Helmet": "Casco de abeja",
+  "Bees being entities in the world and not just a block or item will inherently use more resources. A big resource hog from entities is pathing and AI of which bees are not great. To prevent unnecessary AI calculations, make sure all bees have a place to live and their required flower block. Also keep the bees in an enclosure that's not too big, or they will start wandering off. Alternatively you can use a simulator upgrade in the hive to prevent the bee entities being in the world.": "Las abejas, al ser entidades en el mundo y no solo un bloque o un objeto, inherentemente usarán más recursos. Un gran consumidor de recursos de las entidades es el pathing y la IA, y las abejas no son muy buenas en eso. Para evitar cálculos de IA innecesarios, asegurate de que todas las abejas tengan un lugar donde vivir y su bloque de flor requerido. También, mantené a las abejas en un recinto que no sea demasiado grande, o comenzarán a vagar. Alternativamente, podés usar una mejora de simulador en la colmena para evitar que las entidades de las abejas estén en el mundo.",
+  "Breeding Chamber": "Cámara de reproducción",
+  "Collector Bee": "Abeja recolectora",
+  "Collects items on the ground and puts them in its hive.$(br)Combine with the farmer bee for an automated farm.": "Recolecta objetos del suelo y los guarda en su colmena. $(br)Combinala con la abeja granjera para una granja automatizada.",
+  "Fill up this extra big container with all the genes you have lying around, flip a switch and watch as the automated internal gene indexer thingy combines the genes for you. It might not be the most efficient way...but it's automated!$(br2)Needs a redstone signal.": "Llená este contenedor extra grande con todos los genes que tengas dando vueltas, activá un interruptor y mirá cómo el indexador de genes interno automatizado combina los genes por vos. Quizás no sea la forma más eficiente... ¡pero está automatizado! $(br2) Necesita una señal de redstone.",
+  "Gene Indexer": "Indexador de genes",
+  "In this machine you can breed bees in a safe environment. Supply the machine with the two parent bees, their respective breeding items as well as power and empty cages for the offspring. You can speed up the process with speed upgrades.": "En esta máquina, podés criar abejas en un ambiente seguro. Suministrá la máquina con las dos abejas progenitoras, sus respectivos objetos de cría, así como energía y jaulas vacías para la descendencia. Podés acelerar el proceso con mejoras de velocidad.",
+  "Items added by this mod": "Objetos añadidos por este mod",
+  "Misc": "Varios",
+  "Obtained by fishing in an ocean biome.": "Se obtiene pescando en un bioma oceánico.",
+  "Performance": "Rendimiento",
+  "Press-fit a bee nest on your pretty diamond helmet to get it all sticky. Bees in the nest will surely become accustomed to you and might even defend your when you are in peril. Wearing this garment will also show your well intentions to other bees and keep them from attacking you.": "Poné una colmena en tu lindo casco de diamante para que quede todo pegajoso. Las abejas de la colmena seguramente se acostumbrarán a vos y podrían incluso defenderte cuando estés en peligro. Usar esta prenda también mostrará tus buenas intenciones a otras abejas y las mantendrá alejadas.",
+  "Prismarine Bee": "Abeja de prismarina",
+  "Some things with this mod can be resource intensive if not set up correctly. This section will give some advice on how to get most out of your bees without it dragging you computer down.": "Algunas cosas de este mod pueden consumir muchos recursos si no se configuran correctamente. Esta sección te dará algunos consejos sobre cómo aprovechar al máximo a tus abejas sin que tu ordenador se ralentice."
+ }
+}

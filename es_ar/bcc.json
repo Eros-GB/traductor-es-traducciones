@@ -1,7 +1,9 @@
 {
  "revisadas": {},
  "ia": {
+  "§3Server: %s\n§2Client (You): %s": "§3Servidor: %s\n§2Cliente (vos): %s",
   "§3Server: {0}\n§2Client (You): {1}": "§3Servidor: {0}\n§2Cliente (vos): {1}",
+  "§6You are not running the same version\n§6of the modpack as the server :(\n \n§4Server: %s\n§4Client (You): %s": "§6No tenés la misma versión\n§6del modpack que el servidor :(\n \n§4Servidor: %s\n§4Cliente (vos): %s",
   "§6You are not running the same version of the modpack as the server :(\n \n§4Server: {0}\n§4Client (You): {1}": "§6No tenés la misma versión del modpack que el servidor :(\n \n§4Servidor: {0}\n§4Cliente (vos): {1}"
  }
 }

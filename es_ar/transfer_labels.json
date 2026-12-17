@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "*Scroll to change the filter type*": "*Usá el pergamino para cambiar el tipo de filtro*",
+  "Amount": "Cantidad",
+  "Blacklist": "Lista negra",
+  "Exact Count Filter": "Filtro de cantidad exacta",
+  "Fluidstack Extract Transfer Label": "Etiqueta de extracción de fluidos",
+  "Fluidstack Insert Transfer Label": "Etiqueta de inserción de fluidos",
+  "Itemstack Extract Transfer Label": "Etiqueta de extracción de ítems",
+  "Itemstack Insert Transfer Label": "Etiqueta de inserción de ítems",
+  "Label Accessor": "Accesor de etiquetas",
+  "Mod Filter": "Filtro de mod",
+  "Normal Filter": "Filtro Normal",
+  "Regulating Filter": "Filtro regulador",
+  "Speed": "Velocidad",
+  "Tag Filter": "Filtro de etiquetas",
+  "Transfer Labels": "Etiquetas de transferencia",
+  "Transfer only if it has same count as the defined filter": "Transfiere solo si tiene la misma cantidad que el filtro definido",
+  "Transfer only if it has the same mod id as the defined filter": "Transfiere solo si tiene el mismo ID de mod que el filtro definido",
+  "Transfer only if it has the same tag as the defined in the filter": "Transfiere solo si tiene la misma etiqueta que la definida en el filtro",
+  "Transfer only if it is the same as the filter": "Transfiere solo si es lo mismo que el filtro",
+  "Transfer to keep the defined filter amount on the destination": "Transfiere para mantener la cantidad definida en el filtro en el destino",
+  "Whitelist": "Lista blanca"
+ }
+}

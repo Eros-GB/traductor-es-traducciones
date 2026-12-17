@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Client": "Cliente",
+  "Line Color": "Color de la línea",
+  "Line Width": "Ancho de la línea",
+  "Line Width Max": "Ancho máximo de la línea",
+  "Measurements": "Mediciones",
+  "NeoForge Config": "Configuración de NeoForge",
+  "Tape Measure": "Cinta métrica",
+  "Text Color": "Color del texto",
+  "Text Size": "Tamaño del texto"
+ }
+}

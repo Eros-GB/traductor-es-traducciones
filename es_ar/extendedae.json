@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%sx %s are now highlighted in world": "%sx %s están ahora resaltados en el mundo",
+  "Area Config": "Configuración de área",
+  "Fast Speed": "Velocidad rápida",
+  "Hide working area": "Ocultar área de trabajo",
+  "ME Vacuum Interface": "Interfaz de vacío ME",
+  "Normal Speed": "Velocidad Normal",
+  "Offset (X Y Z)": "Offset (X y Z)",
+  "Shift+Click to highlight": "Shift+Click para resaltar",
+  "Show working area": "Mostrar área de trabajo",
+  "Working Range (X Y Z)": "Rango de trabajo (X y Z)"
+ }
+}

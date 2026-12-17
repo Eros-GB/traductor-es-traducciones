@@ -3,6 +3,11 @@
  "ia": {
   "Ender Chest": "Cofre de ender",
   "Ender Pouch": "Bolso de ender",
-  "Ender Tank": "Tanque de ender"
+  "Ender Tank": "Tanque de ender",
+  "Invalid color: %s": "Color inválido: %s",
+  "Invalid freq": "Frecuencia inválida",
+  "Invalid number of arguments": "Número inválido de argumentos",
+  "Operator": "Operador",
+  "enderstorage <freq>|(<colour> <colour> <colour>) [owner]": "enderstorage <freq>|(<colour> <colour> <colour>) [propietario]"
  }
 }

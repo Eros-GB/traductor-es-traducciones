@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Debug Tool": "Herramienta de depuración",
+  "Queries are performed on the server side by default": "Por defecto, las consultas se realizan en el lado del servidor.",
+  "Right-click a block to show debug info": "Hacé clic derecho en un bloque para mostrar información de depuración.",
+  "query on the client side": "Realiza una consulta en el lado del cliente."
+ }
+}

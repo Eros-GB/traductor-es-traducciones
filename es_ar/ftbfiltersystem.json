@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Add...": "Agregar...",
+  "Advanced filter intended for modders and modpack makers.\nFires a CustomFilterEvent when a match is attempted; set the event result to indicate a successful or failed match.\nUse the textfield to provide freeform text data which is passed to the event as the 'data' parameter.": "Filtro avanzado diseñado para modders y creadores de modpacks.\nDispara un evento CustomFilterEvent cuando se intenta una coincidencia; establece el resultado del evento para indicar una coincidencia exitosa o fallida.\nUsá el campo de texto para proporcionar datos de texto sin formato que se pasan al evento como el parámetro 'data'.",
+  "Allows a literal filter expression to be entered or loaded from a Filter item in your inventory.\nIt is optional (but recommended!) to assign a custom name, for clarity.": "Permite ingresar una expresión de filtro literal o cargarla desde un objeto Filter en tu inventario.\nEs opcional (¡pero recomendado!) asignar un nombre personalizado, para mayor claridad.",
+  "Any of these %s items": "Cualquiera de estos %s objetos",
+  "Compound filter: this filter matches if ALL of its child filters match.": "Filtro compuesto: este filtro coincide si TODOS los filtros secundarios coinciden.",
+  "Compound filter: this filter matches if ANY of its child filters match.": "Filtro compuesto: este filtro coincide si CUALQUIERA de sus filtros secundarios coincide.",
+  "Compound filter: this filter matches if exactly ONE of its child filters matches.": "Filtro compuesto: este filtro coincide si EXACTAMENTE UNO de sus filtros secundarios coincide.",
+  "Compound filter: this filter matches if its child filter does NOT match. At most one child can be added.": "Filtro compuesto: este filtro coincide si el filtro secundario NO coincide. Solo se puede agregar un filtro secundario.",
+  "Configure...": "Configurar...",
+  "Created an 'Any Of' Filter with %s unique item(s)": "Se creó un Filtro 'Cualquiera de' con %s objeto(s) único(s)",
+  "Hold Shift for extended information": "Mantén presionada la tecla Shift para obtener información adicional",
+  "Hold an item to be tested in your off hand": "Tené un objeto en la mano para probarlo",
+  "Matches against a specific item.\nItem component data is not checked here (see Component Filter)\nItems can be picked from Creative or Inventory item lists.\nUse the textfield to filter item ID's to limit the displayed items.": "Coincide con un objeto específico.\nLos datos de los componentes del objeto no se verifican aquí (ver Filtro de Componentes).\nLos objetos se pueden seleccionar de las listas de objetos Creativos o del Inventario.\nUsá el campo de texto para filtrar los ID de los objetos para limitar los objetos mostrados.",
+  "Matches against an item tag; items which are in the tag will be matched.\nUse the textfield to filter displayed item tags.": "Coincide con una etiqueta de objeto; los objetos que estén en la etiqueta coincidirán.\nUsá el campo de texto para filtrar las etiquetas de objetos mostradas.",
+  "Matches against an item's current stack size.": "Coincide con el tamaño de pila actual de un objeto.",
+  "Matches against an item's maximum stack size.\nUnstackable items have a maximum stack size of 1.": "Coincide con el tamaño máximo de pila de un objeto.\nLos objetos que no se pueden apilar tienen un tamaño máximo de pila de 1.",
+  "Matches against the mod which adds the item.\nVanilla items are in the Minecraft 'mod'.": "Coincide con el mod que agrega el objeto.\nLos objetos de Vainilla están en el mod 'Minecraft'.",
+  "Matches an item based on its nutritional value (half-shanks of food restored)\nNon-food items have a nutritional value of 0": "Coincide con un objeto según su valor nutricional (mitades de porciones de comida restauradas).\nLos objetos que no son alimentos tienen un valor nutricional de 0",
+  "Matches an item based on its remaining durability.\nNon-damageable items are considered to have a durability of 0.": "Coincide con un objeto según su durabilidad restante.\nLos objetos que no se pueden dañar se consideran que tienen una durabilidad de 0.",
+  "Matches item data components on an item.\nSupports exact (all components must match) and fuzzy matches (only match components in the filter).\nIf you have admin permissions, items in your inventory which have (non-default) component data can be clicked to copy their current data into the text editor, serialized as SNBT.": "Coincide con los datos de los componentes de un objeto.\nAdmite coincidencias exactas (todos los componentes deben coincidir) y coincidencias difusas (solo coinciden los componentes del filtro).\nSi tenés permisos de administrador, los objetos en tu inventario que tengan datos de componentes (no predeterminados) se pueden hacer clic para copiar sus datos actuales en el editor de texto, serializados como SNBT.",
+  "Simple filter which matches if the item is a placeable block.": "Filtro simple que coincide si el objeto es un bloque colocable.",
+  "Sneak + Right-click: Test filter with item in off hand": "Agáchate + Haz clic derecho: Prueba el filtro con el objeto en la mano izquierda",
+  "This Smart Filter has no filter configured": "Este Filtro inteligente no tiene ningún filtro configurado",
+  "You must hold a Smart Filter in your main hand": "Debés tener un Filtro inteligente en tu mano principal"
+ }
+}

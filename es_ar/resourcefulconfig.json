@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "If this is enabled, only the users in the white list can access the server, if users are on the server that are not in the whitelist they will be kicked.": "Si está habilitado, solo los usuarios de la lista blanca pueden acceder al servidor; si hay usuarios en el servidor que no están en la lista blanca, serán expulsados.",
+  "If this is enabled, only the users in the white list can access the server.": "Si está habilitado, solo los usuarios de la lista blanca pueden acceder al servidor.",
+  "If this is enabled, players are allowed to fly in the server, usually needed in a modded server.": "Si está habilitado, los jugadores pueden volar en el servidor, generalmente necesario en un servidor modificado.",
+  "If this is enabled, players can attack each other.": "Si está habilitado, los jugadores pueden atacarse entre sí.",
+  "Properties that can be can update real-time.": "Propiedades que se pueden actualizar en tiempo real.",
+  "Select a config to view or edit.": "Seleccioná una configuración para verla o editarla.",
+  "The maximum number of players that can play on the server at the same time.": "El número máximo de jugadores que pueden jugar en el servidor al mismo tiempo.",
+  "The message that is displayed in the server list.": "El mensaje que se muestra en la lista de servidores."
+ }
+}

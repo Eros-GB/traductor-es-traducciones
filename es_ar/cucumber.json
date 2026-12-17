@@ -1,0 +1,21 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Uses Left": "Quedan %s usos",
+  "1 Use Left": "Queda 1 uso",
+  "Block Tags:": "Etiquetas de bloque:",
+  "Data Components:": "Componentes de datos:",
+  "Empty": "Vacío",
+  "Filled": "Lleno",
+  "Fluid Tags:": "Etiquetas de fluido:",
+  "Hold ALT to see Data Components": "Mantené presionado ALT para ver los componentes de datos",
+  "Hold CTRL to see tags": "Mantené presionado CTRL para ver las etiquetas",
+  "Hold §e§oSHIFT §r§7for info": "Mantené §e§oSHIFT §r§7para ver info",
+  "Item Tags:": "Etiquetas de objeto:",
+  "Not Yet Implemented": "Aún no implementado",
+  "This %s has taken your energy!": "¡Este %s absorbió tu energía!",
+  "This %s is unable to take your energy.": "Este %s no puede absorber tu energía.",
+  "Unlimited Uses": "Usos ilimitados",
+  "Watering Can": "Regadera"
+ }
+}

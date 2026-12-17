@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allow Deletion While TrashSlot is Invisible": "Permitir la eliminación mientras el contenedor de descarte está oculto",
+  "Delete All Items of Type": "Eliminar todos los objetos del tipo",
+  "Delete Keys in Creative": "Atajos de eliminación en modo creativo",
+  "Deletion Deny List": "Lista de exclusión para la eliminación",
+  "Destroy Item": "Destruir objeto",
+  "Enable Hints": "Activar sugerencias",
+  "Instant Deletion": "Eliminación instantánea",
+  "Item cannot be trashed!": "¡No se puede enviar este objeto al contenedor de descarte!",
+  "Item trashed!": "¡Objeto enviado al contenedor de descarte mientras estaba oculto!",
+  "List of items that cannot be deleted, in comma-separated format of \"modid:name\".": "Lista de objetos que no se pueden eliminar, en formato de lista separada por comas de \"modid:nombre\".",
+  "Lock/Unlock TrashSlot": "Bloquear/desbloquear el contenedor de descarte",
+  "Not recommended, but this will allow you to use the keybinds for deleting items even if the trash slot itself is hidden.": "No es recomendable, pero esto te permitirá usar los atajos de teclado para eliminar objetos incluso si el contenedor de descarte está oculto.",
+  "Press %s to enable the trash slot for this screen!": "¡Presioná %s para activar el contenedor de descarte para esta pantalla!",
+  "Set to true if you want the delete keybindings to work in creative as well. Note: Items will be deleted permanently in creative, regardless of instantDeletion setting!": "Establece en verdadero si querés que los atajos de teclado para eliminar funcionen también en modo creativo. ¡Tené en cuenta que los objetos se eliminarán permanentemente en modo creativo, sin importar la configuración de instantDeletion!",
+  "This causes the deletion slot to delete items instantly, similar to Creative Mode.": "Esto hace que el contenedor de eliminación elimine los objetos instantáneamente, similar al modo creativo.",
+  "Trash Item": "Enviar al contenedor de descarte",
+  "Trash slot locked. Press %s to unlock it.": "Contenedor de descarte bloqueado. Presioná %s para desbloquearlo.",
+  "Trash slot unlocked. Press %s to lock it.": "Contenedor de descarte desbloqueado. Presioná %s para bloquearlo.",
+  "TrashSlot will show a hint the first time the trash slot is toggled off or can be enabled on a supported screen. Set to false to disable.": "El contenedor de descarte mostrará una sugerencia la primera vez que se desactiva el contenedor de descarte o se puede habilitar en una pantalla compatible. Establece en falso para desactivar.",
+  "You've toggled off the trash slot! Press %s to re-enable it.": "¡Desactivaste el contenedor de descarte! Presioná %s para volver a activarlo."
+ }
+}

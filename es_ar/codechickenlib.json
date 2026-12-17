@@ -1,6 +1,11 @@
 {
  "revisadas": {},
  "ia": {
-  "RF": "RF"
+  "Found %s entities.": "Se encontraron %s entidades.",
+  "Found no entities.": "No se encontraron entidades.",
+  "Killed %s entities.": "Se eliminaron %s entidades.",
+  "Performing GC..": "Ejecutando recolección de basura...",
+  "RF": "RF",
+  "You cannot kill players with this command.": "No podés eliminar jugadores con este comando."
  }
 }

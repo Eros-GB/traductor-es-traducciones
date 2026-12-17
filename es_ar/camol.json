@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Camo Block": "Bloque de camuflaje",
+  "Camo Block - %s": "Bloque de camuflaje - %s",
+  "Craft together with a block.": "Craféalo junto con un bloque.",
+  "Right click a block to disguise it as this block. Right click a camoed block to undisguise it.": "Hacé clic derecho a un bloque para disfrazarlo como este bloque. Hacé clic derecho a un bloque camuflado para revelar su forma.",
+  "Shape Retaining Camo Block": "Bloque de camuflaje con retención de forma",
+  "Shape Retaining Camo Block - %s": "Bloque de camuflaje con retención de forma - %s",
+  "Uses the collision shape of the camoed block.": "Usa la forma de colisión del bloque camuflado.",
+  "Uses the collision shape of the camoing block.": "Usa la forma de colisión del bloque que se está camuflando."
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "AE2 Import Export Card": "Tarjeta de importación y exportación de AE2",
+  "Blacklist": "Lista negra",
+  "Block Picker Amount": "Cantidad del selector de bloques",
+  "Block Picker Card": "Tarjeta selector de bloques",
+  "Block Picker amount: %s": "Cantidad del selector de bloques: %s",
+  "Export Card": "Tarjeta de exportación",
+  "Import Card": "Tarjeta de importación",
+  "Whitelist": "Lista blanca"
+ }
+}

@@ -13,12 +13,16 @@
   "Drops items if necessary": "Tira los objetos si es necesario",
   "Force Clear Grid": "Forzar vaciado de cuadrícula",
   "Mode": "Modo",
+  "Offset from the right when repositioning the vanilla recipe book button.": "Desplazamiento desde la derecha al reposicionar el botón del libro de recetas de vainilla.",
+  "Offset from the top when repositioning the vanilla recipe book button.": "Desplazamiento desde arriba al reposicionar el botón del libro de recetas de vainilla.",
   "Refill Last": "Rellenar último",
   "Refill Last (Stack)": "Rellenar último (pack)",
   "Rotate Grid": "Rotar cuadrícula",
   "Rotate Grid (CCW)": "Rotar cuadrícula (antihorario)",
   "Spread Grid": "Repartir cuadrícula",
   "Toggle Buttons": "Alternar botones",
-  "Transfer to Crafting Grid": "Transferir a la cuadrícula de crafteo"
+  "Transfer to Crafting Grid": "Transferir a la cuadrícula de crafteo",
+  "Vanilla Crafting Guide Offset X": "Desplazamiento x de la guía de crafteo de vainilla",
+  "Vanilla Crafting Guide Offset Y": "Desplazamiento y de la guía de crafteo de vainilla"
  }
 }

@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "Allows strongholds to be slightly destroyed by small noodle caves.": "Permite que las fortalezas sean destruidas levemente por pequeñas cuevas tipo fideo.",
   "Cobweb Spawn Rate (NORMAL)": "Tasa de aparición de telarañas (NORMAL)",
   "Cobweb Spawn Rate (SPAWNER)": "Tasa de aparición de telarañas (GENERADOR)",
   "Default: 0.1": "Predeterminado: 0.1",
@@ -9,6 +10,8 @@
   "General Settings": "Configuración general",
   "General settings.": "Configuración general.",
   "Lantern Spawn Rate": "Tasa de aparición de faroles",
+  "Note that they will remain unaffected by large caverns.": "Tené en cuenta que no se verán afectadas por cavernas grandes.",
+  "The chance for each End Portal Frame block to spawn already filled with an Eye of Ender.": "La probabilidad de que cada bloque de Marco del portal del End aparezca ya lleno con un Ojo de ender.",
   "The rate at which cobwebs will spawn around spider spawners in libraries.": "La tasa a la que aparecerán telarañas alrededor de los generadores de arañas en las bibliotecas.",
   "The rate at which cobwebs will spawn in various parts of the stronghold.": "La tasa a la que aparecerán telarañas en varias partes de la fortaleza.",
   "The rate at which lanterns spawn throughout the stronghold.": "La tasa a la que aparecerán linternas por toda la fortaleza.",

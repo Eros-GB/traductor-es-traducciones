@@ -3,7 +3,12 @@
  "ia": {
   "Resummoned Dragon Drops Egg": "El Enderdragón invocado suelta un huevo",
   "Spawn Vanilla Obsidian Platform": "Usar plataforma de obsidiana original",
+  "Whether the Ender Dragon drops an egg every time it's defeated": "Determina si el Enderdragón suelta un huevo cada vez que es derrotado.",
   "Whether the Ender Dragon drops an egg when every time it's defeated": "Define si el Enderdragón suelta un huevo cada vez que es derrotado",
+  "Whether the bell sound should play before the Ender Dragon is summoned for the first time and during re-summonings": "Determina si el sonido de la campana debe reproducirse antes de invocar al Enderdragón por primera vez y durante las re-invocaciones.",
+  "Whether the central tower should respawn in the End when the Ender Dragon is re-summoned": "Determina si la torre central debe reaparecer en el End cuando se vuelve a invocar al Enderdragón.",
+  "Whether the central tower should spawn in the End when the world is first generated": "Determina si la torre central debe aparecer en el End cuando se genera el mundo por primera vez.",
+  "Whether the vanilla End Gateways should spawn in the End instead of the revamped gateways": "Determina si deben aparecer los portales de acceso al End de Vainilla en lugar de los portales renovados.",
   "Whether the vanilla obsidian platform should spawn in the End instead of the revamped platform": "Define si la plataforma de obsidiana original debe aparecer en El End en lugar de la plataforma renovada",
   "YUNG's Better End Island": "YUNG's Better End Island"
  }

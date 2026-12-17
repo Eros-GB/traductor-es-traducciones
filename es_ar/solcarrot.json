@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Failed to synchronize food list! %s": "Falló la sincronización de la lista de alimentos! %s",
+  "How many foods have been disabled by the blacklist.": "Cantidad de alimentos que han sido desactivados por la lista negra.",
+  "How many foods the whitelist allows.": "Cantidad de alimentos que la lista blanca permite.",
+  "Out of %1$s foods, %2$s are nourishing enough to improve your health.": "De %1$s alimentos, %2$s son lo suficientemente nutritivos para mejorar tu salud.",
+  "Out of the %1$s foods that aren't nourishing enough to improve your health, you've eaten %2$s.": "De los %1$s alimentos que no son lo suficientemente nutritivos para mejorar tu salud, has comido %2$s.",
+  "The minimum hunger value foods need to provide in order to count towards milestones.": "El valor mínimo de saciedad que deben proporcionar los alimentos para contar hacia los logros.",
+  "This food is in the blacklist and thus cannot improve your health.": "Este alimento está en la lista negra y, por lo tanto, no puede mejorar tu salud.",
+  "This food is not in the whitelist and thus cannot improve your health.": "Este alimento no está en la lista blanca y, por lo tanto, no puede mejorar tu salud.",
+  "This food is not nourishing enough to improve your health.": "Este alimento no es lo suficientemente nutritivo para mejorar tu salud.",
+  "You do not have the permissions necessary to apply this command to other players!": "No tenés los permisos necesarios para aplicar este comando a otros jugadores.",
+  "You need %s more to increase your max health.": "Necesitás %s más para aumentar tu máximo de puntos de vida.",
+  "You sadly cannot gain any more health from trying new foods.": "Lamentablemente, no podés obtener más puntos de vida probando nuevos alimentos.",
+  "You've gained %s. Your desire to seek unique foods is finally satisfied.": "Ganaste %s. Tu deseo de buscar alimentos únicos finalmente se ha satisfecho.",
+  "Your desire to seek unique foods is finally satisfied.": "Tu deseo de buscar alimentos únicos finalmente se ha satisfecho."
+ }
+}

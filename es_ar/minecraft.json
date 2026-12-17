@@ -1,11 +1,15 @@
 {
  "revisadas": {},
  "ia": {
+  "Extra Advanced Settings (Expert Users Only!)": "Configuraciones avanzadas adicionales (solo para usuarios expertos)",
   "Infinity Boots": "Botas de infinidad",
   "Infinity Chestplate": "Pechera de infinidad",
   "Infinity Helmet": "Casco de infinidad",
   "Infinity Leggings": "Pantalones de infinidad",
   "Infinity Sword": "Espada de infinidad",
-  "Minecraft Realms": "Minecraft Realms"
+  "Minecraft Realms": "Minecraft Realms",
+  "No advancement was found by the name '%1$s'": "No se encontró ningún logro con el nombre '%1$s'",
+  "Realms could not be opened right now, please try again later": "No se pudieron abrir los Realms en este momento, por favor, intentá de nuevo más tarde",
+  "settings and cannot be undone.": "La configuración se aplicará y no se podrá deshacer."
  }
 }

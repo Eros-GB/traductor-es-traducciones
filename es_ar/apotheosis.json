@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s bonuses are now %s": "Las bonificaciones de %s ahora están %s",
+  "+%s%% %s Resist": "+%s%% Resistencia a %s",
+  "A tool with the %s affix can convert between these blocks.": "Una herramienta con el afijo %s puede convertir estos bloques entre sí.",
+  "Caner Crebes - Glimmer": "Caner Crebes - Glimmer",
+  "Chamberlain Kaifry - Shimmer": "Chamberlain Kaifry - Shimmer",
+  "Difficulty:": "Dificultad:",
+  "Fired arrows are unaffected by gravity.": "Las flechas disparadas no se ven afectadas por la Gravedad.",
+  "Malice intertwines with %s and fully claims your item!": "¡La malicia se entrelaza con %s y reclama por completo tu objeto!",
+  "Nullifying": "Anuladora",
+  "Off": "Desactivado",
+  "On": "Encendido",
+  "Press %s to toggle all Movement Speed and Step Height bonuses.": "Presioná %s para activar o desactivar todas las bonificaciones de Velocidad de movimiento y Altura de paso.",
+  "Press %s to toggle all Movement Speed bonuses.": "Presioná %s para activar o desactivar todas las bonificaciones de Velocidad de movimiento.",
+  "Press %s to toggle all Step Height bonuses.": "Presioná %s para activar o desactivar todas las bonificaciones de Altura de paso.",
+  "Renren - Flash": "Renren - Flash",
+  "Runebreaking": "Romperrunas",
+  "Shift-right-click a block to select a target.": "Hacé Shift + clic derecho en un bloque para seleccionar una Diana.",
+  "Steadfast": "Firmeza",
+  "Stoneforming": "Formación de piedra",
+  "Surefooted": "Paso seguro",
+  "Toggle Boots Attribute Bonuses": "Alternar bonificaciones de atributo de las botas",
+  "Unhurried": "Sin prisa",
+  "Your boots do not have an attribute toggle affix.": "Tus botas no tienen un afijo de alternancia de atributos.",
+  "of Nullification": "de anulación",
+  "of Rigidity": "de rigidez",
+  "of the Calm Journey": "del viaje tranquilo",
+  "of the Measured Step": "del paso medido",
+  "of the Runebreaker": "del romperrunas"
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Autocrafting energy usage": "Consumo de energía para la fabricación automática",
+  "Clear matrix energy usage": "Consumo de energía para limpiar la matriz",
+  "Configuration for the Wireless Crafting Grid.": "Configuración para la Rejilla de Fabricación Inalámbrica.",
+  "Crafting energy usage": "Consumo de energía para la fabricación",
+  "Creative Wireless Crafting Grid": "Rejilla de fabricación inalámbrica creativa",
+  "Energy capacity": "Capacidad de energía",
+  "Open Wireless Crafting Grid": "Abrir rejilla de fabricación inalámbrica",
+  "Open energy usage": "Consumo de energía para abrir",
+  "Recipe transfer energy usage": "Consumo de energía para transferir recetas",
+  "Refined Storage - Quartz Arsenal": "Configuración de Refined Storage - Quartz Arsenal",
+  "Refined Storage - Quartz Arsenal Configuration": "Configuración de Refined Storage - Quartz Arsenal",
+  "The energy capacity of the Wireless Crafting Grid.": "La capacidad de energía de la Rejilla de Fabricación Inalámbrica.",
+  "The energy usage of autocrafting a resource with the Wireless Crafting Grid.": "El consumo de energía para fabricar automáticamente un recurso con la Rejilla de Fabricación Inalámbrica.",
+  "The energy usage of clearing the crafting matrix in the Wireless Crafting Grid.": "El consumo de energía para limpiar la matriz de la Rejilla de Fabricación Inalámbrica.",
+  "The energy usage of crafting an item in the Wireless Crafting Grid.": "El consumo de energía para fabricar un objeto en la Rejilla de Fabricación Inalámbrica.",
+  "The energy usage of opening the Wireless Crafting Grid.": "El consumo de energía para abrir la Rejilla de Fabricación Inalámbrica.",
+  "The energy usage of transferring a recipe in the Wireless Crafting Grid.": "El consumo de energía para transferir una receta en la Rejilla de Fabricación Inalámbrica.",
+  "Wireless Crafting Grid": "Rejilla de fabricación inalámbrica"
+ }
+}

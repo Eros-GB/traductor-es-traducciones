@@ -1,0 +1,33 @@
+{
+ "revisadas": {},
+ "ia": {
+  "All The Arcanist Gear": "Todo el equipo de arcanista",
+  "Allthemodium Arcanist Boots": "Botas de arcanista de allthemodium",
+  "Allthemodium Arcanist Hat": "Sombrero de arcanista de allthemodium",
+  "Allthemodium Arcanist Leggings": "Pantalones de arcanista de allthemodium",
+  "Allthemodium Arcanist Robes": "Túnica de arcanista de allthemodium",
+  "Allthemodium Spell Book": "Libro de hechizos de allthemodium",
+  "Breaking this block requires a more powerful spell book.": "Para romper este bloque necesitás un Libro de Hechizos más potente.",
+  "Breaking this block requires more amplification.": "Para romper este bloque necesitás más amplificación.",
+  "Creative Spell Book": "Grimorio del modo creativo",
+  "Flight": "Vuelo",
+  "Grants True Sight, allowing you to see more of your surroundings. Tier 1 grants Nightvision, Tier 2 grants immunity to Blindness, Tier 3 grants immunity to Darkness, Tier 4 grants lava vision.": "Te otorga Visión verdadera, permitiéndote ver más de tu entorno. El nivel 1 te da visión nocturna, el nivel 2 te da inmunidad a la Ceguera, el nivel 3 te da inmunidad a la Oscuridad y el nivel 4 te da visión en la lava.",
+  "Grants an extra heart for each level.": "Te otorga un corazón extra por cada nivel.",
+  "Grants creative flight. Must be equipped in a slot of at least level 4.": "Te otorga vuelo creativo. Tenés que equiparlo en un espacio de al menos nivel 4.",
+  "Grants spectral sight, allowing you to see creatures through walls. Gives sight in a radius of 8 blocks per level.": "Te otorga visión espectral, permitiéndote ver criaturas a través de las paredes. Te da visión en un radio de 8 bloques por nivel.",
+  "Spectral Sight": "Visión espectral",
+  "Thread of %s": "Hilo de %s",
+  "True Sight": "Visión verdadera",
+  "Unobtainium Arcanist Boots": "Botas de arcanista de unobtainium",
+  "Unobtainium Arcanist Hat": "Sombrero de arcanista de unobtainium",
+  "Unobtainium Arcanist Leggings": "Pantalones de arcanista de unobtainium",
+  "Unobtainium Arcanist Robes": "Túnica de arcanista de unobtainium",
+  "Unobtainium Spell Book": "Libro de hechizos de unobtainium",
+  "Vibranium Arcanist Boots": "Botas de arcanista de vibranium",
+  "Vibranium Arcanist Hat": "Sombrero de arcanista de vibranium",
+  "Vibranium Arcanist Leggings": "Pantalones de arcanista de vibranium",
+  "Vibranium Arcanist Robes": "Túnica de arcanista de vibranium",
+  "Vibranium Spell Book": "Libro de hechizos de vibranium",
+  "Vitality": "Vitalidad"
+ }
+}
