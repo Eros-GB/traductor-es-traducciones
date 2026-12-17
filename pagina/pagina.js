@@ -1,4 +1,4 @@
-import { $, PAIS, cargarDatos, crear, lindo, num, plural } from "./comun.js";
+import { $, PAIS, cargarDatos, crear, lindo, linkPedir, num, plural } from "./comun.js";
 
 const LIBRO = { patchouli: "Patchouli", mantle: "Tinkers’", guideme: "GuideME", citadel: "Citadel", manual: "Immersive Engineering" };
 const PASO = 60;
@@ -90,6 +90,11 @@ function pintarMods() {
     const li = crear("li", "vacio");
     li.append(crear("b", "", texto && !persona && !v ? `Nadie trajo «${texto}» todavía` : "No hay mods con esos filtros"),
       texto && !persona && !v ? "Si lo traducís y lo compartís, queda a tu nombre. Fijate también si el nombre interno del mod es otro." : "Probá con otro país o sacá el filtro de la persona.");
+    if (texto && !persona) {
+      const a = crear("a", "boton", `Pedir «${texto}»`);
+      a.href = linkPedir(texto, v);
+      li.append(a);
+    }
     ul.append(li);
   }
   $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}` : ""}`;
@@ -134,6 +139,38 @@ function preparar(d) {
   pintarMods();
 }
 
+async function pintarPedidos() {
+  const ul = $("lista-pedidos"), aviso = (titulo, texto) => {
+    const li = crear("li", "vacio");
+    li.append(crear("b", "", titulo), texto);
+    ul.replaceChildren(li);
+  };
+  let pedidos;
+  try {
+    const r = await fetch("https://api.github.com/repos/luchomart/traductor-es-traducciones/issues?labels=pedido&state=open&sort=reactions-%2B1&direction=desc&per_page=15");
+    if (!r.ok) throw new Error(r.status);
+    pedidos = (await r.json()).filter(p => !p.pull_request);
+  } catch (e) {
+    console.warn(e);
+    return aviso("No se pudo cargar la lista", "GitHub no contestó. Probá en un rato.");
+  }
+  if (!pedidos.length) return aviso("No hay pedidos abiertos", "Si te falta un mod, pedilo y aparece acá para que otros lo voten.");
+  ul.replaceChildren(...pedidos.map(p => {
+    const li = crear("li", "pedido"), datos = crear("div"), a = crear("a", "boton", "Votar"), votos = p.reactions?.["+1"] || 0;
+    const mod = p.title.replace(/^pedido:\s*/i, "").slice(0, 80) || `Pedido ${p.number}`;
+    const pais = p.body?.match(/### Español de\s+(\S+)/)?.[1], version = p.body?.match(/### Versión de Minecraft\s+(.+)/)?.[1];
+    datos.append(crear("span", "nombre", mod), crear("span", "detalle",
+      [Object.values(PAIS).includes(pais) && pais, version && !version.startsWith("_No") && version.slice(0, 40)].filter(Boolean).join(" · ")));
+    const cantidad = crear("span", "cantidad");
+    cantidad.append(crear("b", "", num(votos)), votos === 1 ? " voto" : " votos");
+    a.href = `https://github.com/luchomart/traductor-es-traducciones/issues/${Number(p.number)}`;
+    a.setAttribute("aria-label", `Votar ${mod}`);
+    li.append(cantidad, datos, a);
+    return li;
+  }));
+}
+
+pintarPedidos();
 cargarDatos().then(preparar).catch(e => {
   console.error(e);
   $("resumen").textContent = "No se pudieron cargar las traducciones. Recargá la página en un rato.";

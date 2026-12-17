@@ -25,7 +25,7 @@ ol, ul { margin: 0; padding: 0; }
 header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.25rem; }
 .marca { display: flex; align-items: center; gap: .6rem; color: var(--dorado); font-size: 1.75rem; text-decoration: none; }
 .marca img { image-rendering: pixelated; }
-nav { display: flex; gap: .25rem; margin-inline: -.6rem; }
+nav { display: flex; flex-wrap: wrap; gap: 0 .25rem; margin-inline: -.6rem; }
 nav a { color: var(--texto); text-decoration: none; padding: .6rem; }
 nav a:hover { color: var(--dorado); }
 
@@ -108,6 +108,14 @@ input::placeholder { color: #9a9ca4; opacity: 1; }
 .fila span { text-align: right; font-variant-numeric: tabular-nums; }
 .fila .detalle { text-align: left; grid-column: 1; }
 
+.fila .pedir { grid-column: 2 / -1; justify-self: end; padding-block: .35rem; }
+
+/* Pedidos */
+.pedido { display: grid; grid-template-columns: 5rem minmax(0, 1fr) auto; gap: 1.1rem; align-items: center; padding: .75rem 1.1rem; }
+.pedido .cantidad { display: grid; justify-items: end; color: var(--suave); font-size: .9rem; }
+.pedido .cantidad b { color: var(--dorado); }
+.vacio .boton { margin-top: 1rem; overflow-wrap: anywhere; }
+
 /* Sumate */
 .columnas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem 3.5rem; margin-top: 1.25rem; }
 .pasos, .reglas { padding-left: 1.3rem; display: grid; gap: .6rem; }
@@ -124,6 +132,10 @@ footer { margin-top: clamp(4rem, 9vw, 6rem); padding-block: 1.5rem 2.5rem; borde
   #tabla li:first-child .nombre { font-size: 1.15rem; }
   #tabla li:first-child .puesto, #tabla li:first-child .cantidad b { font-size: 2.4rem; }
   .mod { grid-template-columns: 1fr; padding-inline: .8rem; }
+  .pedido { grid-template-columns: 2.8rem minmax(0, 1fr) auto; gap: .8rem; padding-inline: .8rem; }
+  .pedido .boton { padding-inline: .8rem; }
+  nav { gap: 0; margin-inline: -.45rem; }
+  nav a { padding-inline: .45rem; }
   .fila { grid-template-columns: minmax(0, 1fr) 3rem 4.5rem; gap: .2rem .7rem; padding-inline: .8rem; }
   .marcador .boton { width: 100%; }
   .variantes li { grid-template-columns: 5rem 5.6rem minmax(0, 1fr); gap: .5rem; }

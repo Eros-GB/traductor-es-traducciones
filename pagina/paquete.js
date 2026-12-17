@@ -1,5 +1,5 @@
 import { VARIANTES, VERSIONES, adivinarVersion, empaquetar, leerJar, traducir } from "./armar.js";
-import { $, PAIS, cargarDatos, crear, lindo, num, plural } from "./comun.js";
+import { $, PAIS, cargarDatos, crear, lindo, linkPedir, num, plural } from "./comun.js";
 
 const REPO = "https://raw.githubusercontent.com/luchomart/traductor-es-traducciones/main/";
 const PASO = 40;
@@ -87,14 +87,14 @@ async function armar(antes = "") {
     $("estado").textContent = "Esos archivos no tienen textos para traducir. ¿Elegiste la carpeta «mods»?";
     return;
   }
-  armado = { ...r, pais };
+  armado = { ...r, pais, indice: await pedirIndice() };
   pintar();
 }
 
 const pct = x => Math.floor((x.propio + x.comunidad) / x.total * 100);
 
 function pintar() {
-  const { resumen, archivos, pais } = armado;
+  const { resumen, archivos, pais, indice } = armado;
   const t = resumen.reduce((s, x) => ({ total: s.total + x.total, propio: s.propio + x.propio, comunidad: s.comunidad + x.comunidad }), { total: 0, propio: 0, comunidad: 0 });
   $("pct").textContent = `${pct(t)} %`;
   $("frase").textContent = `en español: ${num(t.propio + t.comunidad)} de ${num(t.total)} textos, ${num(t.comunidad)} gracias a la comunidad`;
@@ -116,6 +116,14 @@ function pintar() {
     xp.append(barra);
     li.append(crear("b", "nombre", lindo(x.ns)), crear("span", "", `${pct(x)} %`), xp,
       crear("span", "detalle", faltan ? `${faltan === 1 ? "queda" : "quedan"} ${plural(faltan, "texto", "textos")} en inglés` : "completo"));
+    if (!indice.has(`${pais}/${x.ns}`) && faltan >= 10) { // nadie lo trajo en este español: se puede pedir
+      const a = crear("a", "pedir", "Pedirlo");
+      a.href = linkPedir(x.ns, pais);
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.setAttribute("aria-label", `Pedir la traducción de ${lindo(x.ns)}`);
+      li.append(a);
+    }
     return li;
   }));
   $("mas").hidden = todas || orden.length <= PASO;

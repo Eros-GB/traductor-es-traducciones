@@ -7,7 +7,7 @@
 <meta name="description" content="Qué mods de Minecraft ya tradujo la comunidad al español, y quiénes los tradujeron.">
 <meta property="og:title" content="La comunidad de Traductor ES">
 <meta property="og:description" content="Buscá si tu mod ya está en español y mirá quién va primero en el ranking.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self'; img-src 'self' https://github.com https://avatars.githubusercontent.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self' https://api.github.com; img-src 'self' https://github.com https://avatars.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="theme-color" content="#16171a">
 <link rel="icon" href="icono.svg" type="image/svg+xml">
 <link rel="preload" href="jersey-15.ttf" as="font" type="font/ttf" crossorigin>
@@ -17,7 +17,7 @@
 <body>
 <header class="ancho">
   <a class="marca" href="https://www.curseforge.com/minecraft/mc-mods/traductor-es-ai-spanish-translator"><img src="icono.svg" alt="" width="32" height="32">Traductor ES</a>
-  <nav aria-label="Secciones"><a href="#ranking">Ranking</a><a href="#mods">Mods</a><a href="paquete.html">Bajar</a><a href="#sumate">Sumate</a></nav>
+  <nav aria-label="Secciones"><a href="#ranking">Ranking</a><a href="#mods">Mods</a><a href="#pedidos">Pedidos</a><a href="paquete.html">Bajar</a><a href="#sumate">Sumate</a></nav>
 </header>
 
 <main class="ancho">
@@ -45,6 +45,15 @@
     <p class="estado"><span id="cuantos" role="status"></span> <button id="quitar" type="button" hidden></button></p>
     <ul id="lista" class="panel"></ul>
     <button id="mas" type="button" class="boton" hidden></button>
+  </section>
+
+  <section id="pedidos" aria-labelledby="t-pedidos">
+    <div class="titulo">
+      <h2 id="t-pedidos">Los más pedidos</h2>
+      <a class="boton" href="https://github.com/luchomart/traductor-es-traducciones/issues/new?template=pedir-mod.yml">Pedir un mod</a>
+    </div>
+    <ul id="lista-pedidos" class="panel"><li class="vacio">Buscando los pedidos…</li></ul>
+    <p class="nota">Para pedir y votar hace falta una cuenta de GitHub. Los traduce quien quiera de la comunidad, así que un pedido no tiene fecha. Si tenés uno de estos mods, traducilo y compartilo: queda a tu nombre.</p>
   </section>
 
   <section id="sumate" aria-labelledby="t-sumate">

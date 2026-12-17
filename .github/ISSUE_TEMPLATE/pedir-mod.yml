@@ -1,0 +1,35 @@
+name: Pedir la traducción de un mod
+description: Para un mod que nadie de la comunidad tradujo todavía.
+title: "Pedido: "
+labels: [pedido]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fijate antes si [ya está traducido](https://luchomart.github.io/traductor-es-traducciones/#mods) o si [ya lo pidieron](https://github.com/luchomart/traductor-es-traducciones/issues?q=is%3Aopen+label%3Apedido): en ese caso, votalo con 👍.
+        Lo traduce quien quiera de la comunidad, así que no hay una fecha. Cuando alguien lo comparta, te avisamos acá.
+  - type: input
+    id: mod
+    attributes:
+      label: Mod
+      description: El nombre, como aparece en CurseForge o Modrinth.
+      placeholder: Farmer's Delight
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link del mod
+      placeholder: https://modrinth.com/mod/farmers-delight
+  - type: dropdown
+    id: pais
+    attributes:
+      label: Español de
+      options: [Argentina, México, España, Chile, Uruguay, Venezuela, Ecuador]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Minecraft
+      placeholder: 1.20.1 con Forge

@@ -52,6 +52,10 @@ del repo del mod. Para mejorar una traducción a mano: editala y pasala de `ia` 
 En [Bajar mis mods en español](https://luchomart.github.io/traductor-es-traducciones/paquete.html) elegís tu carpeta `mods` y te bajás un paquete
 de recursos con estas traducciones. Se arma en tu navegador (los mods no se suben) y sirve para cualquier versión de Minecraft Java.
 
+## Pedir un mod
+[Pedilo acá](https://github.com/luchomart/traductor-es-traducciones/issues/new?template=pedir-mod.yml) o votá uno con 👍 en [la lista](https://luchomart.github.io/traductor-es-traducciones/#pedidos).
+Lo traduce quien quiera de la comunidad; cuando entra, un robot avisa en el pedido y lo cierra (`herramientas/pedidos.py`).
+
 ## La página y el ranking
 `pagina/` es la página; `herramientas/ranking.py` saca los datos del historial del repo y explica cómo se cuenta. Se publica sola con cada aporte.
 Si no querés aparecer, abrí un issue: tu usuario va a `herramientas/sin_ranking.txt`.

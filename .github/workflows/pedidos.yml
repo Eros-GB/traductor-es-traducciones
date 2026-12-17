@@ -1,0 +1,24 @@
+name: Contestar los pedidos
+# herramientas/pedidos.py: avisa y cierra los pedidos de mods que ya están traducidos.
+on:
+  issues:
+    types: [opened, labeled]
+  schedule:
+    - cron: "41 * * * *" # después del robot de los aportes
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+concurrency:
+  group: pedidos
+jobs:
+  contestar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 herramientas/pedidos.py --aplicar
+        env:
+          GH_TOKEN: ${{ github.token }}
