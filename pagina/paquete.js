@@ -3,8 +3,6 @@ import { $, PAIS, cargarDatos, crear, lindo, linkPedir, num, plural } from "./co
 
 const REPO = "https://raw.githubusercontent.com/luchomart/traductor-es-traducciones/main/";
 const PASO = 40;
-// Cómo se llama cada idioma en el menú de Minecraft.
-const EN_EL_JUEGO = { es_ar: "Español (Argentina)", es_mx: "Español (México)", es_es: "Español (España)", es_cl: "Español (Chile)", es_uy: "Español (Uruguay)", es_ve: "Español (Venezuela)", es_ec: "Español (Ecuador)" };
 let mods = new Map(), armado = null, pasada = 0, todas = false, rotos = [];
 
 // ---------- Lo que tradujo la comunidad ----------
@@ -101,7 +99,6 @@ function pintar() {
   $("barra").style.width = `${pct(t)}%`;
   $("bajar").disabled = !archivos.length;
   $("bajar").textContent = "Bajar el paquete";
-  $("idioma").textContent = EN_EL_JUEGO[pais];
   const avisos = [];
   if (!archivos.length) avisos.push("No hay nada para bajar: lo que está en español ya lo traen tus mods.");
   if (fallidos.size) avisos.push(`No se pudieron bajar ${plural(fallidos.size, "traducción", "traducciones")}: volvé a elegir tus mods en un rato para completarlas.`);
@@ -172,7 +169,6 @@ for (const [i, [nombre]] of VERSIONES.entries()) $("version").append(new Option(
 // El país del navegador; si no es de ninguno de estos (Colombia, Perú…), México es el más parecido.
 const region = `es_${(navigator.languages.find(l => /^es-[a-z]{2}$/i.test(l)) || "es-MX").slice(3).toLowerCase()}`;
 $("pais").value = VARIANTES.includes(region) ? region : "es_mx";
-$("idioma").textContent = EN_EL_JUEGO[$("pais").value];
 
 $("b-carpeta").addEventListener("click", () => $("carpeta").click());
 $("b-jars").addEventListener("click", () => $("jars").click());

@@ -100,7 +100,7 @@ const traducible = t => /\p{L}{2}/u.test(t);
 
 /**
  * bajar(variante, ns) → {revisadas, ia} de la comunidad, o null. Devuelve {resumen, archivos}: cuánto queda en español de cada mod
- * y los archivos del paquete. Orden: lo que trae el mod en tu español, en otro español, la comunidad, la comunidad de otro país.
+ * y los archivos del paquete, uno por cada español: así anda con el que tenga puesto el jugador. Orden: lo que trae el mod en tu español, en otro español, la comunidad, la comunidad de otro país.
  */
 export async function traducir(mods, variante, bajar) {
   const otras = VARIANTES.filter(v => v !== variante), resumen = [], archivos = [], usados = [];
@@ -116,7 +116,7 @@ export async function traducir(mods, variante, bajar) {
       if (!traducible(ingles)) continue;
       total++;
       const oficial = mod.idiomas.get(variante)?.get(clave);
-      if (oficial && oficial !== ingles) { propio++; continue; }
+      if (oficial && oficial !== ingles) { salida.set(clave, oficial); propio++; continue; }
       const deOtro = otras.map(v => mod.idiomas.get(v)?.get(clave)).find(t => t && t !== ingles);
       if (deOtro) { salida.set(clave, deOtro); propio++; continue; }
       const t = mia?.get(ingles) ?? (corto(ingles) ? ajenas.map(a => a?.get(ingles)).find(Boolean) : undefined);
@@ -125,11 +125,15 @@ export async function traducir(mods, variante, bajar) {
     if (!total) return;
     resumen.push({ ns, total, propio, comunidad });
     if (comunidad) usados.push(ns);
-    if (!salida.size) return;
-    const idioma = mod.mayusculas ? variante.slice(0, 3) + variante.slice(3).toUpperCase() : variante;
-    archivos.push([`assets/${ns}/lang/${idioma}.${mod.viejo ? "lang" : "json"}`, mod.viejo
-      ? [...salida].map(([k, v]) => `${k}=${v.replace(/\r?\n/g, "\\n")}`).join("\n") + "\n"
-      : JSON.stringify(Object.fromEntries(salida), null, 1)]);
+    for (const v of VARIANTES) {
+      // Lo que el mod ya trae en ese español no se pisa.
+      const suyo = mod.idiomas.get(v), van = [...salida].filter(([k]) => !suyo?.has(k) || suyo.get(k) === en.get(k));
+      if (!van.length) continue;
+      const idioma = mod.mayusculas ? v.slice(0, 3) + v.slice(3).toUpperCase() : v;
+      archivos.push([`assets/${ns}/lang/${idioma}.${mod.viejo ? "lang" : "json"}`, mod.viejo
+        ? van.map(([k, t]) => `${k}=${t.replace(/\r?\n/g, "\\n")}`).join("\n") + "\n"
+        : JSON.stringify(Object.fromEntries(van))]);
+    }
   };
   // De a 6, como el mod.
   const cola = [...mods];

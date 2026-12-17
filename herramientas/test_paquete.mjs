@@ -10,6 +10,7 @@ import { VERSIONES, adivinarVersion, empaquetar, leerJar, parsearJson, parsearLa
 
 const texto = async (zip, ruta) => (await leer((await abrir(zip)).get(ruta))).text();
 const nada = async () => null;
+const archivo = (r, ruta) => r.archivos.find(a => a[0] === ruta)?.[1];
 
 test("el zip se lee de vuelta, y Python también lo entiende", async () => {
   const zip = await escribir([["a/ñandú.txt", "¡hola!".repeat(999)], ["vacio.txt", ""]]);
@@ -49,22 +50,26 @@ const bajar = async (v, ns) => COMUNIDAD[`${v}/${ns}`] || null;
 test("traduce con la comunidad, respeta lo del mod y de otro país usa solo lo corto", async () => {
   const m = await mods({ "assets/prueba/lang/es_ar.json": '{"i.g": "Correa oficial"}' });
   const r = await traducir(m, "es_ar", bajar);
-  assert.deepEqual(JSON.parse(r.archivos[0][1]), { "i.a": "Engranaje (revisado)", "i.b": "Cable de cobre", "i.c": "Lata" });
-  assert.equal(r.archivos[0][0], "assets/prueba/lang/es_ar.json");
+  assert.deepEqual(JSON.parse(archivo(r, "assets/prueba/lang/es_ar.json")), { "i.a": "Engranaje (revisado)", "i.b": "Cable de cobre", "i.c": "Lata" });
+  // Con el juego en otro español también anda, y ahí va además lo que el mod traía solo para es_ar.
+  assert.equal(r.archivos.length, 7);
+  assert.deepEqual(JSON.parse(archivo(r, "assets/prueba/lang/es_mx.json")), { "i.a": "Engranaje (revisado)", "i.b": "Cable de cobre", "i.c": "Lata", "i.g": "Correa oficial" });
   assert.deepEqual(r.resumen, [{ ns: "prueba", total: 6, propio: 1, comunidad: 3 }]);
 });
 
 test("si el mod trae otro español, entra en el paquete", async () => {
   const m = await mods({ "assets/prueba/lang/es_es.json": '{"i.e": "Nadie lo hizo", "i.a": "Iron Gear"}' });
   const r = await traducir(m, "es_ar", nada);
-  assert.deepEqual(JSON.parse(r.archivos[0][1]), { "i.e": "Nadie lo hizo" }, "una copia del inglés no cuenta como traducción");
+  assert.deepEqual(JSON.parse(archivo(r, "assets/prueba/lang/es_ar.json")), { "i.e": "Nadie lo hizo" }, "una copia del inglés no cuenta como traducción");
+  assert.deepEqual(JSON.parse(archivo(r, "assets/prueba/lang/es_mx.json")), { "i.e": "Nadie lo hizo" });
+  assert.equal(archivo(r, "assets/prueba/lang/es_es.json"), undefined, "en es_es ya lo trae el mod");
 });
 
 test("versiones viejas: .lang, con mayúsculas si el mod las usa", async () => {
   const m = new Map();
   await leerJar(await escribir([["assets/viejo/lang/en_US.lang", "item.a.name=Iron Gear\n"]]), m);
   const r = await traducir(m, "es_mx", async v => v === "es_mx" ? { ia: { "Iron Gear": "Engranaje" } } : null);
-  assert.deepEqual(r.archivos, [["assets/viejo/lang/es_MX.lang", "item.a.name=Engranaje\n"]]);
+  assert.equal(archivo(r, "assets/viejo/lang/es_MX.lang"), "item.a.name=Engranaje\n");
 });
 
 test("mods metidos dentro de otro", async () => {
