@@ -1,0 +1,45 @@
+{
+ "formato": 1,
+ "versiones": {
+  "fabric-1.19.2": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "fabric-1.20.1": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "fabric-1.21.1": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "fabric-1.21.11": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "fabric-26.3": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "forge-1.19.2": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "forge-1.20.1": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "neoforge-1.21.1": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "neoforge-1.21.11": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  },
+  "neoforge-26.3": {
+   "version": "1.7.1",
+   "novedades": "Compartir más rápido y arreglos"
+  }
+ }
+}
