@@ -1,22 +1,11 @@
-"use strict";
-// Todo lo que viene de datos.json lo escribieron otros: se pone con textContent, nunca como HTML.
-const $ = id => document.getElementById(id);
-const num = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-const plural = (n, uno, varios) => `${num(n)} ${n === 1 ? uno : varios}`;
-const PAIS = { es_ar: "Argentina", es_mx: "México", es_es: "España", es_cl: "Chile", es_uy: "Uruguay", es_ve: "Venezuela", es_ec: "Ecuador" };
+import { $, PAIS, cargarDatos, crear, lindo, num, plural } from "./comun.js";
+
 const LIBRO = { patchouli: "Patchouli", mantle: "Tinkers’", guideme: "GuideME", citadel: "Citadel", manual: "Immersive Engineering" };
 const PASO = 60;
 let datos, mods, persona = "", visibles = PASO;
 
-function crear(tag, clase, texto) {
-  const e = document.createElement(tag);
-  if (clase) e.className = clase;
-  if (texto !== undefined) e.textContent = texto;
-  return e;
-}
 const sinTildes = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const compacto = s => sinTildes(s).replace(/[^a-z0-9]/g, "");
-const lindo = id => id.split(/[_.-]+/).filter(Boolean).map(p => p[0].toUpperCase() + p.slice(1)).join(" ");
 
 /** "ad_astra" → «Ad Astra»; "@patchouli__ae2__guide" → «Ae2: libro Guide». */
 function nombre(id) {
@@ -145,7 +134,7 @@ function preparar(d) {
   pintarMods();
 }
 
-fetch("datos.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(preparar).catch(e => {
+cargarDatos().then(preparar).catch(e => {
   console.error(e);
   $("resumen").textContent = "No se pudieron cargar las traducciones. Recargá la página en un rato.";
 });

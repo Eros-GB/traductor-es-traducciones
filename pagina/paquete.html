@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tus mods en español, sin instalar nada · Traductor ES</title>
+<meta name="description" content="Elegí tus mods de Minecraft y bajá un paquete de recursos en español hecho con las traducciones de la comunidad. Para cualquier versión y sin instalar ningún mod.">
+<meta property="og:title" content="Tus mods de Minecraft en español, sin instalar nada">
+<meta property="og:description" content="Elegí tus mods y bajá el paquete de recursos, con lo que ya tradujo la comunidad.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; connect-src 'self' https://raw.githubusercontent.com; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#16171a">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="preload" href="jersey-15.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script src="paquete.js" type="module"></script>
+</head>
+<body>
+<header class="ancho">
+  <a class="marca" href="./"><img src="icono.svg" alt="" width="32" height="32">Traductor ES</a>
+  <nav aria-label="Secciones"><a href="./#ranking">Ranking</a><a href="./#mods">Mods</a><a href="paquete.html" aria-current="page">Bajar</a></nav>
+</header>
+
+<main class="ancho">
+  <section class="intro">
+    <h1>Tus mods en español, sin instalar nada</h1>
+    <p class="bajada">Elegí los mods que usás y te armamos un paquete de recursos con lo que ya tradujo la comunidad. Sirve para cualquier versión de Minecraft Java, con Forge, Fabric, NeoForge o Quilt.</p>
+  </section>
+
+  <section aria-label="Elegir los mods">
+    <div id="soltar" class="soltar">
+      <h2>Soltá acá tu carpeta mods</h2>
+      <div class="botones">
+        <button id="b-carpeta" type="button" class="boton dorado">Elegir la carpeta mods</button>
+        <button id="b-jars" type="button" class="boton">Elegir archivos .jar</button>
+      </div>
+      <p>Tus mods no se suben a ningún lado: los lee tu navegador, en tu PC.</p>
+      <input id="carpeta" type="file" webkitdirectory hidden>
+      <input id="jars" type="file" accept=".jar,.zip" multiple hidden>
+    </div>
+    <p id="estado" class="estado" role="status"></p>
+
+    <div id="resultado" hidden>
+      <div class="opciones">
+        <label class="campo">Español de <select id="pais"></select></label>
+        <label class="campo">Minecraft <select id="version"></select></label>
+      </div>
+      <div class="panel marcador">
+        <div><strong id="pct"></strong><span id="frase"></span></div>
+        <button id="bajar" type="button" class="boton dorado">Bajar el paquete</button>
+        <div class="xp"><i id="barra"></i></div>
+      </div>
+      <p id="aviso"></p>
+      <div id="detalle">
+        <h2>Mod por mod</h2>
+        <ul id="filas" class="panel"></ul>
+        <button id="mas" type="button" class="boton" hidden>Mostrar todos</button>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-instalar">
+    <h2 id="t-instalar">Cómo se instala</h2>
+    <div class="columnas">
+      <ol class="pasos">
+        <li>En Minecraft, entrá a <b>Opciones → Paquetes de recursos</b> y tocá <b>Abrir carpeta de paquetes</b>.</li>
+        <li>Poné ahí el <b>.zip</b> que bajaste, sin descomprimirlo.</li>
+        <li>Pasalo a la columna de los activos, <b>arriba de todo</b>, y tocá <b>Hecho</b>.</li>
+        <li>En <b>Opciones → Idioma</b>, elegí <b id="idioma">el mismo español que acá</b>.</li>
+      </ol>
+      <div>
+        <h3>Lo que tenés que saber</h3>
+        <ul class="reglas">
+          <li>Traduce objetos, menús y descripciones. Las misiones de FTB Quests y los libros de guía quedan en inglés.</li>
+          <li>Lo que nadie tradujo todavía también queda en inglés.</li>
+          <li>Si el juego dice que el paquete es de otra versión, aceptalo: los textos funcionan igual.</li>
+          <li>Si sumás mods, volvé a bajarlo.</li>
+        </ul>
+        <p>¿Querés también los libros, las misiones y lo que falta? Eso lo hace el mod <a href="https://www.curseforge.com/minecraft/mc-mods/traductor-es-ai-spanish-translator">Traductor ES</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="ancho">
+  <p>Traducciones con licencia <a href="https://github.com/luchomart/traductor-es-traducciones/blob/main/LICENSE">CC BY-NC-SA 4.0</a>, en <a href="https://github.com/luchomart/traductor-es-traducciones">GitHub</a>. Los textos originales son de los autores de cada mod. No es un producto oficial de Minecraft.</p>
+</footer>
+</body>
+</html>

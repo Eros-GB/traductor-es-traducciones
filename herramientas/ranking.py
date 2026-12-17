@@ -134,7 +134,7 @@ def main():
     d = datos()
     if len(sys.argv) > 1:
         sitio = Path(sys.argv[1]).resolve()
-        shutil.copytree(validar.RAIZ / "pagina", sitio, dirs_exist_ok=True)
+        shutil.copytree(validar.RAIZ / "pagina", sitio, dirs_exist_ok=True, ignore=shutil.ignore_patterns("package.json"))
         (sitio / "datos.json").write_text(json.dumps(d, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
         print(f"{sitio}: {d['total']} textos, {len(d['archivos'])} archivos, {len(d['historico'])} personas")
         return

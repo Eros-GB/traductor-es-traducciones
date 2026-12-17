@@ -48,6 +48,10 @@ solo agregan textos, con el formato y los marcadores correctos, sin links nuevos
 Para muchos modpacks a la vez está [`tools/compartir.py`](https://github.com/luchomart/traductor-es/blob/main/tools/compartir.py)
 del repo del mod. Para mejorar una traducción a mano: editala y pasala de `ia` a `revisadas`.
 
+## Usarlas sin instalar el mod
+En [Bajar mis mods en español](https://luchomart.github.io/traductor-es-traducciones/paquete.html) elegís tu carpeta `mods` y te bajás un paquete
+de recursos con estas traducciones. Se arma en tu navegador (los mods no se suben) y sirve para cualquier versión de Minecraft Java.
+
 ## La página y el ranking
 `pagina/` es la página; `herramientas/ranking.py` saca los datos del historial del repo y explica cómo se cuenta. Se publica sola con cada aporte.
 Si no querés aparecer, abrí un issue: tu usuario va a `herramientas/sin_ranking.txt`.
