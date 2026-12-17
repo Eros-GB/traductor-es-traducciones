@@ -17,8 +17,12 @@ export function crear(tag, clase, texto) {
   return e;
 }
 export const lindo = id => id.split(/[_.-]+/).filter(Boolean).map(p => p[0].toUpperCase() + p.slice(1)).join(" ");
+let nombres = {};
+/** El nombre real del mod si se sabe (nombres.json, lo arma herramientas/nombres.py); si no, el id prolijo. */
+export const nombreMod = id => Object.hasOwn(nombres, id) ? nombres[id] : lindo(id.replaceAll("__", " "));
 export async function cargarDatos() {
-  const r = await fetch("datos.json");
+  const [r] = await Promise.all([fetch("datos.json"),
+    fetch("nombres.json").then(n => n.json()).then(n => { nombres = n; }).catch(e => console.warn(e))]); // sin nombres la página anda igual
   if (!r.ok) throw new Error(`datos.json: ${r.status}`);
   return r.json();
 }

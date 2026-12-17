@@ -8,7 +8,8 @@ Arma los datos de la página de la comunidad (pagina/): quién trajo qué, sacad
 Cómo se cuenta:
 - Cada texto es de quien lo sumó primero y mientras siga en el repo: si un aporte se deshace, deja de contar.
 - Un mod (en una variante) cuenta para quien lo trajo primero, y para quien le haya sumado 10 textos o más.
-- Gana quien tiene más mods; si empatan, quien sumó más textos.
+- El mismo mod en dos variantes son dos traducciones ("mods" en las filas) y un solo mod ("distintos").
+- Gana quien tiene más traducciones; si empatan, quien sumó más textos.
 - En un mes cuenta lo que entró a main ese mes.
 Quien no quiera aparecer va en herramientas/sin_ranking.txt (un usuario por renglón).
 """
@@ -92,8 +93,8 @@ def historial():
 
 
 def tabla(textos, pioneros, mes=None) -> list:
-    """[{u, mods, textos}] ordenada. mes = "2026-12" para contar solo lo de ese mes."""
-    mods, total = Counter(), Counter()
+    """[{u, mods, distintos, textos}] ordenada. mes = "2026-12" para contar solo lo de ese mes."""
+    mods, distintos, total = Counter(), defaultdict(set), Counter()
     for ruta, t in textos.items():
         n = Counter(q for q, m in t.values() if mes in (None, m))
         total.update(n)
@@ -101,7 +102,8 @@ def tabla(textos, pioneros, mes=None) -> list:
         for quien, cuantos in n.items():
             if cuantos >= MINIMO or (quien == pionero and mes in (None, fecha[:7])):
                 mods[quien] += 1
-    filas = [{"u": q, "mods": mods[q], "textos": total[q]} for q in total if q]
+                distintos[quien].add(ruta[6:])
+    filas = [{"u": q, "mods": mods[q], "distintos": len(distintos[q]), "textos": total[q]} for q in total if q]
     return sorted(filas, key=lambda f: (-f["mods"], -f["textos"], f["u"].lower()))
 
 
@@ -139,7 +141,7 @@ def main():
         print(f"{sitio}: {d['total']} textos, {len(d['archivos'])} archivos, {len(d['historico'])} personas")
         return
     for i, f in enumerate(d["historico"], 1):
-        print(f"{i:3} {f['u']:25} {f['mods']:6} mods {f['textos']:8} textos")
+        print(f"{i:3} {f['u']:25} {f['mods']:6} traducciones {f['distintos']:6} mods {f['textos']:8} textos")
 
 
 if __name__ == "__main__":

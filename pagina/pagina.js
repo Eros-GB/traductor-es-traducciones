@@ -1,4 +1,4 @@
-import { $, PAIS, cargarDatos, crear, lindo, linkPedir, num, plural } from "./comun.js";
+import { $, PAIS, cargarDatos, crear, lindo, linkPedir, nombreMod, num, plural } from "./comun.js";
 
 const LIBRO = { patchouli: "Patchouli", mantle: "Tinkers’", guideme: "GuideME", citadel: "Citadel", manual: "Immersive Engineering" };
 const PASO = 60;
@@ -7,11 +7,11 @@ let datos, mods, persona = "", visibles = PASO;
 const sinTildes = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const compacto = s => sinTildes(s).replace(/[^a-z0-9]/g, "");
 
-/** "ad_astra" → «Ad Astra»; "@patchouli__ae2__guide" → «Ae2: libro Guide». */
+/** "ad_astra" → «Ad Astra»; "@patchouli__ae2__guide" → «Applied Energistics 2: libro Guide». */
 function nombre(id) {
-  if (id[0] !== "@") return lindo(id.replaceAll("__", " "));
+  if (id[0] !== "@") return nombreMod(id);
   const [tipo, mod, ...libro] = id.slice(1).split("__");
-  return `${lindo(mod || tipo)}: ${libro.length ? lindo(libro.join(" ")) : "libro"} (guía de ${LIBRO[tipo] || lindo(tipo)})`;
+  return `${mod ? nombreMod(mod) : lindo(tipo)}: ${libro.length ? lindo(libro.join(" ")) : "libro"} (guía de ${LIBRO[tipo] || lindo(tipo)})`;
 }
 function nombreMes(m) {
   const [a, n] = m.split("-").map(Number);
@@ -39,9 +39,9 @@ function pintarRanking() {
     img.addEventListener("error", () => { img.src = "icono.svg"; }, { once: true });
     const quien = crear("span", "quien");
     quien.append(crear("span", "nombre", f.u), crear("span", "detalle",
-      `${plural(f.textos, "texto", "textos")} · ${(datos.variantes[f.u] || []).map(v => PAIS[v] || v).join(", ")}`));
+      `${plural(f.distintos, "mod", "mods")} · ${plural(f.textos, "texto", "textos")} · ${(datos.variantes[f.u] || []).map(v => PAIS[v] || v).join(", ")}`));
     const cantidad = crear("span", "cantidad");
-    cantidad.append(crear("b", "", num(f.mods)), f.mods === 1 ? " mod" : " mods");
+    cantidad.append(crear("b", "", num(f.mods)), f.mods === 1 ? " traducción" : " traducciones");
     const xp = crear("span", "xp"), barra = crear("i");
     barra.style.width = `${Math.max(1, f.mods / Math.max(1, filas[0].mods) * 100)}%`;
     xp.append(barra);
@@ -71,7 +71,10 @@ function pintarMods() {
     if (vs.length) hallados.push({ m, vs });
   }
   // Primero lo que empieza igual que lo buscado: «create» antes que «createaddition».
-  if (q) hallados.sort((a, b) => (compacto(b.m.id) === q) - (compacto(a.m.id) === q) || b.m.busca.startsWith(q) - a.m.busca.startsWith(q));
+  if (q) {
+    const parecido = m => m.exacto.includes(q) ? 2 : m.exacto.some(x => x.startsWith(q)) ? 1 : 0;
+    hallados.sort((a, b) => parecido(b.m) - parecido(a.m));
+  }
   const ul = $("lista");
   ul.replaceChildren();
   for (const { m, vs } of hallados.slice(0, visibles)) {
@@ -88,8 +91,8 @@ function pintarMods() {
   }
   if (!hallados.length) {
     const li = crear("li", "vacio");
-    li.append(crear("b", "", texto && !persona && !v ? `Nadie trajo «${texto}» todavía` : "No hay mods con esos filtros"),
-      texto && !persona && !v ? "Si lo traducís y lo compartís, queda a tu nombre. Fijate también si el nombre interno del mod es otro." : "Probá con otro país o sacá el filtro de la persona.");
+    li.append(crear("b", "", texto && !persona && !v ? `No encontramos «${texto}»` : "No hay mods con esos filtros"),
+      texto && !persona && !v ? "Probá con menos palabras o con el nombre del archivo del mod, que a veces es otro. Si no está, pedilo, o traducilo y compartilo: queda a tu nombre." : "Probá con otro país o sacá el filtro de la persona.");
     if (texto && !persona) {
       const a = crear("a", "boton", `Pedir «${texto}»`);
       a.href = linkPedir(texto, v);
@@ -97,7 +100,7 @@ function pintarMods() {
     }
     ul.append(li);
   }
-  $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}` : ""}`;
+  $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}${$("periodo").value ? ", desde el comienzo" : ""}` : ""}`;
   $("quitar").hidden = !persona;
   $("quitar").textContent = "Ver los de todos";
   const faltan = hallados.length - visibles;
@@ -109,7 +112,7 @@ function preparar(d) {
   datos = d;
   const porMod = new Map();
   for (const [id, v, n, quien, , cuentan] of d.archivos) {
-    if (!porMod.has(id)) porMod.set(id, { id, nombre: nombre(id), busca: compacto(id) + " " + compacto(nombre(id)), variantes: [] });
+    if (!porMod.has(id)) porMod.set(id, { id, nombre: nombre(id), busca: compacto(id) + " " + compacto(nombre(id)), exacto: [compacto(id), compacto(nombre(id))], variantes: [] });
     porMod.get(id).variantes.push({ v, n, quien, cuentan });
   }
   mods = [...porMod.values()].sort((a, b) => (a.id[0] === "@") - (b.id[0] === "@") || a.nombre.localeCompare(b.nombre, "es"));
@@ -124,7 +127,7 @@ function preparar(d) {
   for (const v of usadas) $("variante").append(new Option(PAIS[v] || v, v));
 
   const deNuevo = () => { visibles = PASO; pintarMods(); };
-  $("periodo").addEventListener("change", pintarRanking);
+  $("periodo").addEventListener("change", () => { pintarRanking(); pintarMods(); });
   $("buscar").addEventListener("input", deNuevo);
   $("variante").addEventListener("change", deNuevo);
   $("quitar").addEventListener("click", () => { elegir(""); $("buscar").focus(); });

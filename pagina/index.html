@@ -34,17 +34,17 @@
 
   <section id="ranking" aria-labelledby="t-ranking">
     <div class="titulo">
-      <h2 id="t-ranking">Quién tradujo más mods</h2>
+      <h2 id="t-ranking">Quién tradujo más</h2>
       <label class="campo">Período <select id="periodo"></select></label>
     </div>
     <ol id="tabla" class="panel"></ol>
-    <p class="nota" id="regla">Gana quien tiene más mods. Si empatan, quien sumó más textos. Tocá una persona para ver sus mods.</p>
+    <p class="nota" id="regla">Un mod traducido para dos países son dos traducciones. Si empatan, gana quien sumó más textos. Tocá una persona para ver sus mods.</p>
   </section>
 
   <section id="mods" aria-labelledby="t-mods">
     <h2 id="t-mods">¿Está tu mod?</h2>
     <div class="filtros">
-      <label class="campo crece">Buscar <input id="buscar" type="search" autocomplete="off" spellcheck="false" placeholder="create, ae2, farmers delight…"></label>
+      <label class="campo crece">Buscar <input id="buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Create, Farmer’s Delight, JEI…"></label>
       <label class="campo">Español de <select id="variante"><option value="">cualquier país</option></select></label>
     </div>
     <p class="estado"><span id="cuantos" role="status"></span> <button id="quitar" type="button" hidden></button></p>
@@ -76,7 +76,7 @@
         <h3>Cómo se cuenta</h3>
         <ul class="reglas">
           <li>Un mod cuenta si lo trajiste primero o si le sumaste 10 textos o más.</li>
-          <li>El mismo mod en otro español (es_mx, es_ar…) cuenta aparte.</li>
+          <li>El mismo mod en otro español (México, Argentina…) es otra traducción.</li>
           <li>Lo que ya estaba en la comunidad no suma.</li>
           <li>Lo de cada mes es lo que se aceptó ese mes.</li>
         </ul>

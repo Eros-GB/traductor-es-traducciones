@@ -130,7 +130,10 @@ footer { margin-top: clamp(4rem, 9vw, 6rem); padding-block: 1.5rem 2.5rem; borde
 @media (max-width: 40rem) {
   .persona { grid-template-columns: 1.7rem 2.5rem minmax(0, 1fr) auto; gap: .1rem .7rem; padding-inline: .8rem; }
   .persona img { width: 2.5rem; height: 2.5rem; }
-  .cantidad { display: grid; font-size: .9rem; }
+  .quien { display: contents; }
+  .persona .puesto, .persona img { grid-row: 1 / 3; }
+  .persona .detalle { grid-column: 3 / -1; grid-row: 2; }
+  .persona .cantidad { grid-column: 4; grid-row: 1; display: grid; font-size: .8rem; }
   #tabla li:first-child .nombre { font-size: 1.15rem; }
   #tabla li:first-child .puesto, #tabla li:first-child .cantidad b { font-size: 2.4rem; }
   .mod { grid-template-columns: 1fr; padding-inline: .8rem; }

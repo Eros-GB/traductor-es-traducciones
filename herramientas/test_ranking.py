@@ -50,6 +50,12 @@ class Ranking(Repo):
         self.git("commit", "-qm", "deshacer")
         self.assertIsNone(self.fila(ranking.datos()["historico"], "Ana"))
 
+    def test_el_mismo_mod_en_dos_paises(self):
+        self.entra("es_ar/a.json", T(3, "a"), "Aporte #1 de Ana: 3")
+        self.entra("es_mx/a.json", T(3, "a"), "Aporte #2 de Ana: 3")
+        ana = ranking.datos()["historico"][0]
+        self.assertEqual((2, 1), (ana["mods"], ana["distintos"]))
+
     def test_quien_no_quiere_aparecer(self):
         self.escribir("herramientas/sin_ranking.txt", "# nota\nana\n")
         self.entra("es_ar/a.json", T(3, "a"), "Aporte #1 de Ana: 3")

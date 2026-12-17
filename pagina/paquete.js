@@ -1,5 +1,5 @@
 import { VARIANTES, VERSIONES, adivinarVersion, empaquetar, leerJar, traducir } from "./armar.js";
-import { $, PAIS, cargarDatos, crear, lindo, linkPedir, num, plural } from "./comun.js";
+import { $, PAIS, cargarDatos, crear, linkPedir, nombreMod, num, plural } from "./comun.js";
 
 const REPO = "https://raw.githubusercontent.com/luchomart/traductor-es-traducciones/main/";
 const PASO = 40;
@@ -111,14 +111,14 @@ function pintar() {
     const li = crear("li", "fila"), xp = crear("div", "xp"), barra = crear("i"), faltan = x.total - x.propio - x.comunidad;
     barra.style.width = `${pct(x)}%`;
     xp.append(barra);
-    li.append(crear("b", "nombre", lindo(x.ns)), crear("span", "", `${pct(x)} %`), xp,
+    li.append(crear("b", "nombre", nombreMod(x.ns)), crear("span", "", `${pct(x)} %`), xp,
       crear("span", "detalle", faltan ? `${faltan === 1 ? "queda" : "quedan"} ${plural(faltan, "texto", "textos")} en inglés` : "completo"));
     if (!indice.has(`${pais}/${x.ns}`) && faltan >= 10) { // nadie lo trajo en este español: se puede pedir
       const a = crear("a", "pedir", "Pedirlo");
       a.href = linkPedir(x.ns, pais);
       a.target = "_blank";
       a.rel = "noopener";
-      a.setAttribute("aria-label", `Pedir la traducción de ${lindo(x.ns)}`);
+      a.setAttribute("aria-label", `Pedir la traducción de ${nombreMod(x.ns)}`);
       li.append(a);
     }
     return li;

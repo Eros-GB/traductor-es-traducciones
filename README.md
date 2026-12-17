@@ -57,7 +57,8 @@ de recursos con estas traducciones. Se arma en tu navegador (los mods no se sube
 Lo traduce quien quiera de la comunidad; cuando entra, un robot avisa en el pedido y lo cierra (`herramientas/pedidos.py`).
 
 ## La página y el ranking
-`pagina/` es la página; `herramientas/ranking.py` saca los datos del historial del repo y explica cómo se cuenta. Se publica sola con cada aporte.
+`pagina/` es la página; `herramientas/ranking.py` saca los datos del historial del repo y explica cómo se cuenta. `pagina/nombres.json` tiene el nombre real de cada mod
+(`herramientas/nombres.py`; también se puede corregir a mano). Se publica sola con cada aporte.
 Si no querés aparecer, abrí un issue: tu usuario va a `herramientas/sin_ranking.txt`.
 
 ## Licencia
