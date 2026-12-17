@@ -15,6 +15,9 @@
   "Four new crops may be found in the wild, across many climates... or maybe in a chest somewhere.": "Cuatro nuevos cultivos pueden encontrarse en la naturaleza, en muchos climas... o quizás en un cofre en algún lugar.",
   "Glow Berry Custard": "Natilla de baya luminosa",
   "Hang some rope above a tomato crop to make it grow taller": "Colocá cuerda sobre un cultivo de tomate para que crezca más alto",
+  "If enabled, Pumpkin Pie will require the user to sneak to place it down as a block.": "Si está habilitado, la tarta de zapallo requerirá que el usuario mantenga presionada la tecla de sigilo para colocarla como un bloque.",
+  "If enabled, storage crates (3x3) for vanilla crops (similar to Quark and Thermal Cultivation) will become craftable.": "Si está habilitado, se podrán fabricar cajas de almacenamiento (3x3) para cultivos de vainilla (similares a Quark y Thermal Cultivation).",
+  "If enabled, tomato crops will be able to climb any rope tagged as farmersdelight:ropes. If disabled, this will be restricted to this mod's rope only.\n\n§lBeware: this will convert these blocks into the block specified in defaultTomatoVineRope.§r": "Si está habilitado, los cultivos de tomate podrán trepar por cualquier cuerda etiquetada como farmersdelight:ropes. Si está desactivado, esto se restringirá a la cuerda de este mod.\n\n§l¡Cuidado!: esto convertirá estos bloques en el bloque especificado en defaultTomatoVineRope.§r",
   "Kelp Roll": "Rollo de alga",
   "Kelp Roll Slice": "Rodaja de rollo de alga",
   "Mangrove Cabinet": "Armario de manglar",
@@ -32,6 +35,8 @@
   "Sizzling Hot!": "¡Súper Caliente!",
   "Skillets let you cook on the go. Stand near heat, then hold food in your other hand!": "Las sartenes te permiten cocinar mientras te movés. Acércate a una fuente de calor y luego sostené comida en tu otra mano!",
   "Tall-mato": "Tomate Gigante",
-  "Throw a Rotten Tomato at one of these pesky raiders!": "¡Lanzá un Tomate Podrido a uno de estos molestos bandidos!"
+  "Throw a Rotten Tomato at one of these pesky raiders!": "¡Lanzá un Tomate Podrido a uno de estos molestos bandidos!",
+  "Tomato crops hanging on rope will force-place a Rope block when broken. Due to technical limitations, this affects things such as commands, making them fail to 'setblock' this block on the first attempt.\n\nDisable this if this block is preventing you from editing a region in creative or with commands. For normal gameplay, I recommend leaving this enabled.": "Los cultivos de tomate que cuelgan de la cuerda forzarán la colocación de un bloque de cuerda cuando se rompan. Debido a limitaciones técnicas, esto afecta a las funciones, impidiendo que 'setblock' este bloque en el primer intento.\n\nDesactiva esto si este bloque te impide editar una región en modo creativo o con comandos. Para el juego normal, te recomiendo dejar esto activado.",
+  "Which rope should Tomato Vines leave behind when broken?": "¿Qué cuerda deberían dejar las enredaderas de tomate cuando se rompen?"
  }
 }

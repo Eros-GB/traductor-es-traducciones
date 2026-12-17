@@ -3,6 +3,9 @@
  "ia": {
   "Confirm": "Confirmar",
   "Next": "Siguiente",
-  "Previous": "Anterior"
+  "Previous": "Anterior",
+  "Right-click a compatible storage or craft with one": "Hacé clic derecho en un almacenamiento compatible o crea uno",
+  "Right-click or craft with an unlinked compatible storage to add it": "Hacé clic derecho o crea con un almacenamiento compatible que no esté enlazado para agregarlo",
+  "Storage is incompatible with this linked storage group": "El almacenamiento es incompatible con este grupo de almacenamiento enlazado"
  }
 }

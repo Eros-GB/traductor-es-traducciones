@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adjust Boundary": "Ajustar límite",
+  "Close Screen": "Cerrar pantalla",
+  "Confirm Capture": "Confirmar captura",
+  "Ctrl + Scroll to adjust the boundary": "Ctrl + Pergamino para ajustar el límite",
+  "Ctrl + Scroll to grow or shrink the bounding": "Ctrl + Pergamino para agrandar o reducir el límite",
+  "Ctrl + Scroll to mirror the structure.": "Ctrl + Pergamino para reflejar la estructura.",
+  "Ctrl + Scroll to move in the direction you are facing.": "Ctrl + Pergamino para moverte en la dirección en la que estás mirando.",
+  "Ctrl + Scroll to move up and down.": "Ctrl + Pergamino para moverte hacia arriba y hacia abajo.",
+  "Ctrl + Scroll to rotate the structure 90 degrees.": "Presioná Ctrl + Scroll para rotar la estructura 90 grados.",
+  "Delete Visual": "Eliminar visualización",
+  "Deletes the visual and closes the GUI.": "Elimina la visualización y cierra la interfaz gráfica.",
+  "Dismisses the management tool and keeps the visual in the world.": "Cierra la herramienta de gestión y mantiene la visualización en el mundo.",
+  "Hold %s to focus": "Mantén %s para enfocar",
+  "Mirror": "Reflejar",
+  "Move Horizontal": "Mover horizontalmente",
+  "Move Vertical": "Mover verticalmente",
+  "Place": "Colocar",
+  "Places the structure in the world. (Creative Only)": "Coloca la estructura en el mundo. (Solo en modo Creativo)",
+  "Print": "Imprimir",
+  "Right Click to set a corner of the bounding box.": "Hacé clic derecho para definir una esquina del cuadro delimitador.",
+  "Right-click to place. Ctrl + Scroll to adjust the maximum placement distance.": "Haz clic derecho para colocar. Ctrl + Pergamino para ajustar la distancia máxima de colocación.",
+  "Rotate": "Rotar",
+  "Scroll to cycle": "Usá Scroll para cambiar de opción.",
+  "box while looking at it.": "mientras la estás mirando."
+ }
+}

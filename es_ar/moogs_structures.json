@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s: turned off by %s": "%s: desactivado por %s",
+  "Changes apply to new chunks once you quit to title and re-enter the world.": "Los cambios se aplicarán a los nuevos chunks una vez que salgas al menú principal y vuelvas a entrar al mundo.",
+  "How common every structure here is. 2x means about twice as many.": "Con qué frecuencia aparecen todas las estructuras aquí. 2x significa aproximadamente el doble.",
+  "How common this mod's structures are.": "Con qué frecuencia aparecen las estructuras de este mod.",
+  "Moog's Structure Lib's config screen requires Cloth Config API. Install it to configure in game.": "La pantalla de configuración de Moog's Structure Lib requiere Cloth Config API. Instalalo para poder configurarlo dentro del juego.",
+  "No preview for this mod.": "No hay vista previa para este mod."
+ }
+}

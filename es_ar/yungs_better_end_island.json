@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Dita se a plataforma de obsidiana padrão deve ser gerada no End no lugar da plataforma nova": "Indica si la plataforma de obsidiana estándar debe ser generada en el End en lugar de la plataforma nueva",
+  "Dita se a torre central deve ser gerada no End quando o mundo é inicialmente gerado": "Indica si la torre central debe ser generada en el End cuando el mundo es generado inicialmente",
+  "Dita se a torre central deve ser gerada novamente no End quando o Dragão de Ender é reinvocado": "Indica si la torre central debe ser generada nuevamente en el End cuando el Dragón del End es reinvocado",
+  "Dita se as Passagens do End do jogo padrão devem ser geradas no End no lugar das passagens novas": "Indica si las pasarelas del End del juego estándar deben ser generadas en el End en lugar de las pasarelas nuevas",
+  "Dita se o Dragão de Ender produz um ovo toda vez que é derrotado": "Indica si el Dragón del End produce un huevo cada vez que es derrotado",
+  "Dita se o som de sino deve ser tocado antes do Dragão de Ender ser gerado pela primeira vez e durante reinvocações": "Indica si el sonido del sino debe reproducirse antes de que el Dragón del End sea generado por primera vez y durante las reinvocaciones",
+  "Dragão Reinvocado Produz Ovo": "Dragón reinvocado produce huevo",
+  "Gerar Passagens do End Padrão": "Generar pasarelas del End estándar",
+  "Gerar Plataforma de Obsidiana Padrão": "Generar plataforma de obsidiana estándar",
+  "Gerar a Torre Central Inicialmente": "Generar la torre central inicialmente",
+  "Regerar a Torre Central ao Reinvocar": "Regenerar la torre central al reinvocar",
+  "Tocar Som de Sino": "Tocar sonido de sino",
+  "YUNG's Better End Island": "YUNG's Better End Island"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Check Y": "Verificar eje y",
+  "Radius": "Radio",
+  "Set to true if you want dropped items to also check above and below them, set to false if not (\"false\" is vanilla behavior).": "Establecé a \"true\" si querés que los objetos que caen también verifiquen los bloques de arriba y abajo, establecé a \"false\" si no querés (\"false\" es el comportamiento estándar).",
+  "The radius (in blocks) that dropped items should check around them for other dropped items to combine with (\"0.5\" is vanilla behavior).": "El radio (en bloques) que los objetos que caen deben verificar alrededor de ellos para buscar otros objetos caídos con los que combinarse (\"0.5\" es el comportamiento estándar)."
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s templates failed to export. Please see the console for errors!": "Fallo al exportar %1$s plantillas. ¡Consultá la consola para ver los errores!",
+  "Exported %1$s templates, %2$s templates failed to export. Please see the console for errors!": "Se exportaron %1$s plantillas, falló la exportación de %2$s plantillas. ¡Consultá la consola para ver los errores!",
+  "Formations development mode has been set to: %s": "El modo de desarrollo de Formations se ha establecido en: %s"
+ }
+}

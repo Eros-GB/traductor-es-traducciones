@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "ME Vacuum Interface": "Interfaz de vacío ME",
+  "ME Vacuum Interface automatically collects dropped items within its working area and inserts them directly into the connected ME network. Items that the network cannot accept remain in the world.": "La Interfaz de vacío ME recolecta automáticamente los objetos que se caen dentro de su área de alcance e los inserta directamente en la red ME conectada. Los objetos que la red no puede aceptar permanecen en el mundo.",
+  "The Show Working Area button displays the configured area in the world.": "El botón 'Mostrar área de alcance' muestra el área configurada en el mundo.",
+  "The default working area is 5 x 5 x 5 blocks and is centered on the interface. Use the Area Config button to adjust its size and offset on each axis. Each dimension can be up to 10 blocks, and the area can be offset by up to 16 blocks.": "El área de alcance predeterminado es de 5 x 5 x 5 bloques y está centrado en la interfaz. Usá el botón 'Área de Configuración' para ajustar su tamaño y desplazamiento en cada eje. Cada dimensión puede tener hasta 10 bloques, y el área puede ser desplazada hasta 16 bloques.",
+  "Working Area": "Área de alcance"
+ }
+}

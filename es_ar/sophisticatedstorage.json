@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s / %s xp levels": "%s / %s niveles de experiencia",
+  "Capacity (mB)": "Capacidad (mB)",
+  "Capacity: %s mB": "Capacidad: %s mB",
+  "Collect Fluid": "Recolectar fluido",
+  "Copper Tank": "Tanque de cobre",
+  "Diamond Tank": "Tanque de diamante",
+  "Dispense Fluid": "Distribuir fluido",
+  "Empty": "Vacío",
+  "Generic Wood Storage Mod IDs": "IDs de mods de almacenamiento de madera genéricos",
+  "Gold Tank": "Tanque de oro",
+  "Iron Tank": "Tanque de hierro",
+  "Linked storage": "Almacenamiento enlazado",
+  "Linked storage cannot be packed": "No se puede empaquetar el almacenamiento enlazado",
+  "Main linked storage": "Almacenamiento enlazado principal",
+  "Mode: %s": "Modo: %s",
+  "Netherite Tank": "Tanque de netherite",
+  "Only Main linked storage can have its tier upgraded": "Solo el almacenamiento enlazado principal puede tener su nivel mejorado",
+  "Packed storage cannot be linked": "No se puede enlazar el almacenamiento empaquetado",
+  "Place Tank": "Colocar tanque",
+  "Tank": "Tanque",
+  "Use Generic Wood Storage Mod IDs as Allow List": "Usar IDs de mods de almacenamiento de madera genéricos como lista de permitidos",
+  "Wood Tank": "Tanque de madera"
+ }
+}

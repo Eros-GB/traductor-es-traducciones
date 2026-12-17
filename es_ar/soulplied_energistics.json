@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "*Can be used in AE2 Interface to request souls*": "*Podés usar esto en la Interfaz de AE2 para solicitar almas*",
+  "*Souls can be accessed using an AE2 Storage Bus on the top side*": "*Las almas se pueden acceder usando un Bus de Almacenamiento de AE2 en el lado superior*",
+  "Souls": "Almas",
+  "Warden Souls": "Almas de warden"
+ }
+}

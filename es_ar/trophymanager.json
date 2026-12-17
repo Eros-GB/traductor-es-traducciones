@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Trophy": "Trofeo de %s",
+  "Any item can go here": "Aquí puede ir cualquier objeto",
+  "Apply": "Aplicar",
+  "Flying": "Vuelo",
+  "Item Trophy": "Trofeo de objeto",
+  "Pose: %s": "Pose: %s",
+  "Scale: %s": "Escala: %s",
+  "Sitting": "Sentado",
+  "Size: %s": "Tamaño: %s",
+  "Standing": "De pie",
+  "Trophy": "Trofeo",
+  "Y Offset: %s": "Desplazamiento en Y: %s"
+ }
+}

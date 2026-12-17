@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Blocked shrinking of entity due to deny tag": "El encogimiento de esta entidad está bloqueado debido a una etiqueta.",
+  "Contains : %s": "Contiene: %s",
+  "Contains : %s (%s)": "Contiene: %s (%s)",
+  "Glass Bottle": "Botella",
+  "Not enough power": "No hay suficiente poder.",
+  "Personal Shrinking Device": "Dispositivo de reducción personal",
+  "Right-click on a shrunken entity with a glass bottle to capture": "Hacé clic derecho en una entidad reducida con una botella para capturarla",
+  "Shrink": "Encogimiento",
+  "Shrink Attribute Missing": "Atributo de encogimiento faltante.",
+  "Toggle Shrink": "Activar/desactivar encogimiento",
+  "Unable to open while already shrunk": "No podés abrir esto mientras está encogido."
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Alpha": "Alfa",
+  "Calculate AABB": "Calcular AABB",
+  "Collision Particles Chance": "Probabilidad de partículas de colisión",
+  "Color Blending Frequency": "Frecuencia de mezcla de Color",
+  "Enabled": "Activado",
+  "Full Biome Lookup": "Búsqueda completa de biomas",
+  "Lifespan": "Duración",
+  "Outer Range": "Rango exterior",
+  "Particle Count": "Cantidad de partículas",
+  "Particle Count in Thunderstorm": "Cantidad de partículas en tormenta eléctrica",
+  "Rain Settings": "Configuración de lluvia",
+  "Range": "Alcance",
+  "Scale": "Escala",
+  "Snow Settings": "Configuración de nieve",
+  "Turbulence": "Turbulencia"
+ }
+}

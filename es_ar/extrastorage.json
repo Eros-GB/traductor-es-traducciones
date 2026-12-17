@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "1048576b Fluid Storage Block": "Bloque de memoria de fluidos de 1048576b",
+  "1048576b Fluid Storage Disk": "Disco duro de fluidos de 1048576b",
+  "1048576b Fluid Storage Part": "Parte de memoria de fluidos de 1048576b",
+  "16384b Fluid Storage Block": "Bloque de memoria de fluidos de 16384b",
+  "16384b Fluid Storage Disk": "Disco duro de fluidos de 16384b",
+  "16384b Fluid Storage Part": "Parte de memoria de fluidos de 16384b",
+  "262144b Fluid Storage Block": "Bloque de memoria de fluidos de 262144b",
+  "262144b Fluid Storage Disk": "Disco duro de fluidos de 262144b",
+  "262144b Fluid Storage Part": "Parte de memoria de fluidos de 262144b",
+  "65536b Fluid Storage Block": "Bloque de memoria de fluidos de 65536b",
+  "65536b Fluid Storage Disk": "Disco duro de fluidos de 65536b",
+  "65536b Fluid Storage Part": "Parte de memoria de fluidos de 65536b",
+  "Diamond Autocrafter": "Autofabricador de diamante",
+  "Enable custom visualization for Advanced Crafter": "Habilitar visualización personalizada para el Fabricador avanzado",
+  "Gold Autocrafter": "Autofabricador de oro",
+  "Iron Autocrafter": "Autofabricador de hierro",
+  "Netherite Autocrafter": "Autofabricador de netherita"
+ }
+}

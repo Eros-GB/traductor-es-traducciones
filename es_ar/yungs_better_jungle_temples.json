@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Compatibilidade com Mods": "Compatibilidad con Mods",
+  "Configurações Gerais": "Configuración general",
+  "Configurações de Compatibilidade com Mods": "Configuraciones de Compatibilidad con Mods",
+  "Desabilitar Templos da Selva Padrão": "Deshabilitar Templos de la Jungla Predeterminados",
+  "Dita se Templos da Selva do jogo padrão devem ser desabilitados.": "Indica si los Templos de la Jungla del juego predeterminado deben deshabilitarse.",
+  "Dita se dardos de veneno do PYP devem ser gerados nos novos templos da selva.": "Las flechas con efecto de veneno de Pick Your Poison deben generarse en los nuevos templos de la jungla.",
+  "Geral": "General",
+  "Habilitar Compatibilidade com Pick Your Poison": "Habilitar Compatibilidad con Pick Your Poison",
+  "Utilize /locate structure betterjungletemples:jungle_temple em vez disso!": "Usá /locate structure betterjungletemples:jungle_temple en lugar de esto.",
+  "YUNG's Better Jungle Temples": "YUNG's Better Jungle Temples"
+ }
+}

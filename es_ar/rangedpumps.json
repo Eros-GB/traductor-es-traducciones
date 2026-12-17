@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%d mB of %s - %d / %d FE": "%d mB de %s - %d / %d FE",
+  "Done.": "Completado.",
+  "Empty - %d / %d FE": "Vacío - %d / %d FE",
+  "Insufficient energy.": "Energía insuficiente.",
+  "Internal tank is full.": "El tanque interno está lleno.",
+  "Not working due to redstone signal.": "No funciona debido a la señal de redstone.",
+  "Pump": "Bomba",
+  "Ranged Pumps": "Bombas de largo alcance",
+  "Scanning at %d, %d, %d (range: %d of %d).": "Escaneando en %d, %d, %d (alcance: %d de %d)."
+ }
+}

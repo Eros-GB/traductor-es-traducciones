@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Test Category": "Categoría de prueba",
+  "Test Entry": "Entrada de prueba",
+  "This is a test category for testing!": "Esta es una categoría de prueba para realizar pruebas.",
+  "This is a test entry, but it should show up!": "Esta es una entrada de prueba, pero debería aparecer."
+ }
+}

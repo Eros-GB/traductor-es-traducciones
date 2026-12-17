@@ -1,6 +1,34 @@
 {
  "revisadas": {},
  "ia": {
-  "/lootr barrel | barrel <loot-table> | chest | chest <loot-table> | cart | cart <loot-table> | shulker | shulker <loot-table> | convert | custom <id> | refresh | decay": "/lootr barril | barril <loot-table> | cofre | cofre <loot-table> | carrito | carrito <loot-table> | shulker | shulker <loot-table> | convertir | personalizado <id> | actualizar | deterioro"
+  "%s seconds remaining.": "Quedan %s segundos.",
+  "/lootr barrel | barrel <loot-table> | chest | chest <loot-table> | cart | cart <loot-table> | shulker | shulker <loot-table> | convert | custom <id> | refresh | decay": "/lootr barril | barril <loot-table> | cofre | cofre <loot-table> | carrito | carrito <loot-table> | shulker | shulker <loot-table> | convertir | personalizado <id> | actualizar | deterioro",
+  "/lootr cart | cart <loot-table> | %s | custom-chest | custom-area <x> <y> <z> <x> <y> <z> | refresh | decay | open_as <player> | open_as_uuid <uuid> | id | openers | clear <player> | cclear <entity matcher>": "/lootr cart | carrito <loot-table> | %s | cofre-personalizado | área-personalizada <x> <y> <z> <x> <y> <z> | actualizar | descomponer | abrir_como <player> | abrir_como_uuid <uuid> | id | abridores | limpiar <player> | limpiar_entidad <matcher de entidad>",
+  "All Blocks that Convert to Lootr Containers": "Todos los bloques que se convierten en Contenedores de Lootr",
+  "Blocks That Bypass Spawn Protection Interaction Disabling": "Bloques que omiten la desactivación de la interacción de protección de aparición",
+  "Blocks That Do Not Prevent Opening Chests": "Bloques que no impiden abrir cofres",
+  "Blocks that Convert to Suspicious Lootr Gravels": "Bloques que se convierten en grava de Suspicious Lootr",
+  "Blocks that Convert to Suspicious Lootr Sands": "Bloques que se convierten en arena de Suspicious Lootr",
+  "Blocks that Convert to Trapped Lootr Chests": "Bloques que se convierten en cofres trampa de Lootr",
+  "Blocks that are blocked from being converted to Lootr Containers": "Bloques que están bloqueados de convertirse en Contenedores de Lootr.",
+  "Breaking this block will prevent others from obtaining loot! Only break if really needed.": "Romper este bloque evitará que otros obtengan botín. Rompé solo si es realmente necesario.",
+  "Brush all types of suspicious Lootr blocks!": "Usá el cepillo en todos los tipos de bloques sospechosos de Lootr.",
+  "Convert Elytra Item Frames into Lootr Item Frames": "Convertir marcos de objetos Elytra en marcos de objetos de Lootr.",
+  "Destroying this entity will prevent others from obtaining loot! Only destroy if really needed.": "¡Destruir esta entidad evitará que otros obtengan botín! Destruí solo si es realmente necesario.",
+  "Entities that Convert to Lootr Containers": "Entidades que se convierten en contenedores de Lootr",
+  "Entities that Do Not Convert to Lootr Containers": "Entidades que no se convierten en contenedores de Lootr",
+  "Error with mod [%s], not Lootr! The loot table for this container [%s] does not exist or could not be loaded. Please report this to the mod author, not to Lootr.": "Error con el mod [%s], ¡no Lootr! La tabla de botín para este contenedor [%s] no existe o no se pudo cargar. Informá esto al autor del mod, no a Lootr.",
+  "It belongs in a museum! Bring instanced loot to your world.": "¡Esto pertenece a un museo! Llevá objetos instanciados a tu mundo.",
+  "Items cannot be inserted into Item Frames with Loot.": "No se pueden insertar objetos en marcos de objetos con Loot.",
+  "Loot all of Lootr's archaeological blocks!": "¡Obtené todos los bloques arqueológicos de Lootr!",
+  "Lootr blocks and entities cannot be broken or destroyed.": "Los bloques y entidades de Lootr no se pueden romper ni destruir.",
+  "Minecarts that can convert to Lootr carts": "Minecarts que pueden convertirse en carros de Lootr",
+  "Skip Logging LootTable-less Block Entities during Generation": "Omitir el registro de entidades de bloque sin tabla de botín durante la generación.",
+  "Summoned a Lootr %s at %s using the loot table %s.": "Se invocó un Lootr %s en %s usando la tabla de botín %s.",
+  "The container you just opened has been converted into a Lootr container!": "¡El contenedor que acabás de abrir se ha convertido en un contenedor de Lootr!",
+  "To break the block anyway, sneak while breaking.": "Para romper el bloque de todos modos, agáchate mientras rompes.",
+  "To destroy this entity anyway, sneak while attacking.": "Para destruir esta entidad de todos modos, agáchate mientras atacas.",
+  "Trigger Lootr's emergency conversion contingency on an eligible chest!": "Activá la contingencia de conversión de emergencia de Lootr en un cofre compatible.",
+  "While in creative mode, you must sneak to break or destroy Lootr blocks and entities.": "En modo creativo, tenés que agacharte para romper o destruir bloques y entidades de Lootr."
  }
 }

@@ -2,9 +2,15 @@
  "revisadas": {},
  "ia": {
   "Abandoned Temple Explorer Map": "Mapa de explorador de templo abandonado",
+  "Attacking enemies builds up speed, however, high levels of speed are discharged in a violent explosion, damaging both victim and attacker.": "Atacar enemigos acumula velocidad, pero los niveles altos de velocidad se descargan en una explosión violenta, dañando tanto a la víctima como al atacante.",
   "Bandit Village Explorer Map": "Mapa de explorador de aldea de bandidos",
+  "Bestows a chance to regenerate health when attacking enemies, however, spiders may sprout from their body. Damaging an arthropod will reflect damage to the wielder.": "Otorga una chance de regenerar salud al atacar enemigos, pero pueden brotar arañas de su cuerpo. Dañar a un artrópodo reflejará daño al portador.",
   "Ceryneian Hind Explorer Map": "Mapa de explorador de cierva de cerinea",
+  "Charges arrows with electrical energy, which allows them to fly in a straight line and deliver an explosion.": "Carga flechas con energía eléctrica, lo que les permite volar en línea recta y provocar una explosión.",
   "Coliseum Explorer Map": "Mapa de explorador de coliseo",
+  "Confers a chance to inflict greater slowness when damaging enemies, and summons fangs that attack all monsters around them.": "Otorga una chance de infligir mayor Lentitud al dañar enemigos, y convoca colmillos que atacan a todos los monstruos a su alrededor.",
+  "Confers a chance to negate all incoming poisonous and withering effects, releasing a burst of energy that damages nearby enemies.": "Otorga una chance de negar todos los efectos venenosos y de marchitamiento entrantes, liberando una ráfaga de energía que daña a los enemigos cercanos.",
+  "Find an Illager Corsair or an Illager Galley": "Encontrá un corsario Illager o una galera Illager",
   "Fishing Hut Explorer Map": "Mapa de explorador de cabaña de pescador",
   "Foundry Explorer Map": "Mapa de explorador de fundición",
   "Heavenly Challenger Explorer Map": "Mapa de explorador de desafiante celestial",
@@ -29,6 +35,7 @@
   "Small Prairie House Explorer Map": "Mapa de explorador de casa de pradera pequeña",
   "Typhon Explorer Map": "Mapa de explorador de Typhon",
   "Undead Pirate Ship Explorer Map": "Mapa de explorador de barco pirata no muerto",
+  "What Happens in Las Vegas...": "Qué pasa en Las Vegas...",
   "Wishing Well Explorer Map": "Mapa de explorador de pozo de los deseos"
  }
 }

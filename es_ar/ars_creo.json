@@ -3,7 +3,20 @@
  "ia": {
   "Ars Creo": "Ars Creo",
   "Ars Creo enables special contraption behaviors for blocks from Ars Nouveau, including Spell Turrets and Source Jars. Basic Spell Turret - Fires a spell on contraption when interacted. Timer Turret - Fires a spell on its interval. Enchanted Spell Turret - Fires a spell every new block visited. Source Jar - Can be consumed by turrets on a contraption.": "Ars Creo habilita comportamientos especiales de artefactos animados para bloques de Ars Nouveau, incluyendo Torretas de Hechizos y Frascos de Fuente. Torretas básicas: dispara un hechizo al artefacto animado cuando interactuás con él. Torreta con temporizador: dispara un hechizo en su intervalo. Torreta de Hechizos: dispara un hechizo cada vez que visita un bloque nuevo. Frasco de Fuente: puede ser consumido por torretas en un artefacto animado.",
+  "Ars Creo: Display Link": "Ars Creo: Enlace de pantalla",
+  "Ars Creo: Fluid Tank": "Ars Creo: Depósito de fluidos",
   "Generates rotational force for Create. Placing a gold block in front of the wheel will increase the RPM.": "Genera fuerza rotacional para Create. Si colocás un Oro Falso frente a la Rueda, aumentarás las RPM.",
-  "Starbuncle Wheel": "Rueda de starbunco"
+  "No Spell set.": "No hay ningún hechizo configurado.",
+  "Not enough space ": "No hay suficiente espacio ",
+  "Potions can be stored into and transferred between a Create fluid tank using pipes and a tank.": "Las pociones se pueden almacenar y transferir entre un depósito de fluidos de Create usando tuberías y un tanque.",
+  "Source Amount": "Cantidad de fuente",
+  "Source: %s": "Fuente: %s",
+  "Spell": "Hechizo",
+  "Spell Turret": "Torreta de hechizos",
+  "Spell: %s": "Hechizo: %s",
+  "Starbuncle Wheel": "Rueda de starbunco",
+  "The display link can be attached to a Source Jar to display the amount of source in a jar, or to a spell turret to display the current spell onto a Display Board.": "El enlace de pantalla se puede conectar a un Tarro de Fuente para mostrar la cantidad de fuente que contiene, o a una torreta de hechizos para mostrar el hechizo actual en una Pantalla de visualización.",
+  "for source status": "para el estado de la fuente",
+  "for turret status": "para el estado de la torreta"
  }
 }

@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Add-on: ExpandedAE": "Complemento: ExpandedAE",
+  "All recipes": "Todas las recetas",
+  "An add-on to  <l1>*Applied Energistics 2*</l1> further expanding the mod and adding qol features from older ae2 versions you might miss.": "Un complemento de <l1>*Applied Energistics 2*</l1> que expande aún más el mod y agrega funciones de calidad de vida de versiones anteriores de AE2 que quizás extrañes.",
+  "AppliedE": "AppliedE",
+  "Auto Complete Card: This card is an upgrade for Pattern Providers, it automatically cancels the craft once it has pushed the pattern. _Note: Will break with crafting patterns, so be careful_": "Tarjeta de completado automático: Esta tarjeta es una mejora para los proveedores de patrones, cancela automáticamente el crafteo una vez que envía el patrón. _Nota: Va a fallar con patrones de crafteo, así que tené cuidado_",
+  "Currently, the mod only adds the two upgrade cards listed below": "Actualmente, el mod solo agrega las dos tarjetas de mejora listadas a continuación",
+  "Default: This is the default blocking mode by ae2, it will push the pattern  if the connected storage does not contain any of the pattern inputs in this Pattern Provider, if the storage contains  anything that is not a pattern input, the blocking mode will skip it and still push the pattern. ": "Predeterminado: Este es el modo de bloqueo predeterminado de AE2. Empujará el patrón si el almacenamiento conectado no contiene ninguno de los patrones de entrada en este Proveedor de Patrones. Si el almacenamiento contiene algo que no es un patrón de entrada, el modo de bloqueo lo omitirá y seguirá empujando el patrón. ",
+  "Expanded Encoding Terminal": "Terminal de codificación expandido",
+  "Expanded Pattern Provider": "Proveedor de patrón expandido",
+  "Expanded Pattern Providers": "Proveedores de patrones expandidos",
+  "Extra Blocking modes: This adds two extra blocking modes to all Pattern Providers": "Modos de bloqueo adicionales: Esto agrega dos modos de bloqueo adicionales a todos los Proveedores de patrones",
+  "Full: This blocking mode will not push the pattern if the connected storage contains anything. ": "Completo: Este modo de bloqueo no empujará el patrón si el almacenamiento conectado contiene algo. ",
+  "In-terminal multiplication buttons ": "Botones de multiplicación dentro del terminal",
+  "Pattern Multiplication in Pattern Providers: This adds a button to the Pattern Provider which allows you to either multiply or divide all the contained Patterns ": "Multiplicación de patrones en Proveedores de patrones: Esto agrega un botón al Proveedor de patrones que te permite multiplicar o dividir todos los patrones contenidos",
+  "Pattern Refiller Card: This card is an upgrade for the <t1>  and the <t2> that will automatically refill the blank pattern slot in the Expanded Encoding Terminal": "Tarjeta de reabastecimiento de patrones: Esta tarjeta es una mejora para el <t1> y el <t2> que reabastecerá automáticamente el espacio para patrones en blanco en el Terminal de codificación expandido",
+  "QoL Features": "Funciones de calidad de vida",
+  "Shift clicking when encoding a pattern moves it to your inventory": "Hacer clic con la tecla Shift al codificar un patrón lo mueve a tu inventario",
+  "Smart: Allows the Pattern Provider to push the same pattern if the target storage only contains the inputs from this specific pattern ": "Inteligente: Permite que el Proveedor de Patrones empuje el mismo patrón si el almacenamiento de destino solo contiene las entradas de este patrón específico.",
+  "The Expanded Pattern Encoding Terminal is an upgrade to the original terminal adding the following features": "El Terminal de codificación expandido es una mejora del terminal original que agrega las siguientes funciones",
+  "The Expanded Pattern Provider is a bigger Pattern Provider that comes in both full block and part versions,": "El Proveedor de patrones expandido es un Proveedor de patrones más grande que viene en versiones de bloque completo y de parte",
+  "The mod adds all the QoL features listed below": "El mod agrega todas las funciones de calidad de vida listadas a continuación",
+  "Upgrade Cards": "Tarjetas de mejora.",
+  "_Note: The card only tries to refill patterns each time the encode button is clicked, this was the most resource efficient solution_": "_Nota: La tarjeta solo intenta rellenar los patrones cada vez que hacés clic en el botón de codificar, esta fue la solución más eficiente en cuanto a recursos_",
+  "it can contain up to 72 Patterns.  ": "Puede contener hasta 72 patrones."
+ }
+}

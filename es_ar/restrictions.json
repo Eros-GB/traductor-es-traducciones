@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "<Press Shift>": "<Presioná Shift>",
+  "Attractor": "Atractor",
+  "Glass Boots": "Botas de vidrio",
+  "If you were these boots the Attractor, Pusher and One Way will have no effect on you": "Si estuvieras con estas botas, el Atractor, el Empujador y el Unidireccional no tendrán efecto sobre vos.",
+  "One Way": "Unidireccional",
+  "One Way Wall": "Pared unidireccional",
+  "Pusher": "Empujador",
+  "Restrictions": "Restricciones",
+  "This block attracts entities, items, mobs, players, ... from a distance equal to the redstone signal strength it receives": "Este bloque atrae entidades, objetos, mobs, jugadores, ... desde una distancia igual a la fuerza de la señal de redstone que recibe.",
+  "This block only allows entities, items, mobs, players, ... to move in a certain direction": "Este bloque solo permite que las entidades, objetos, mobs, jugadores, ... se muevan en una dirección determinada.",
+  "This block pushes entities, items, mobs, players, ... from a distance equal to the redstone signal strength it receives": "Este bloque empuja entidades, objetos, mobs, jugadores, ... desde una distancia igual a la fuerza de la señal de redstone que recibe.",
+  "This forces entities, items, mobs, players, ... to move in a certain direction": "Esto obliga a las entidades, objetos, mobs, jugadores, ... a moverse en una dirección determinada."
+ }
+}

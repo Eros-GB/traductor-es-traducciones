@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A list of class:method strings (render methods) that the dark shader will not be applied to.\nEach string consists of the class and the method (or any substring) to block the dark shader.\nFor example, 'renderHunger' is sufficient to block 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (either will work)": "Una lista de hilos clase:método (métodos de renderizado) a los que no se les aplicará la apariencia oscura.\nCada hilo consiste en la clase y el método (o cualquier subcadena) para bloquear la apariencia oscura.\nPor ejemplo, 'renderHunger' es suficiente para bloquear 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood' (cualquiera de los dos sirve)",
+  "Button X Position": "Posición x del botón",
+  "Button Y Position": "Posición y del botón",
+  "Dark Mode Everywhere Client Config": "Configuración de cliente de Dark Mode Everywhere",
+  "Edit Inventory Position": "Editar posición del inventario",
+  "Edit Main Menu Position": "Editar posición del menú principal",
+  "Enabling this config will (every 5 seconds) dump which methods were used to render GUIs that the dark shader was applied to\nThe dump will consist of a list of class:method strings, e.g. 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood'\nUse this feature to help find the render method strings of GUIs you would like to blacklist.": "Al activar esta configuración se registrarán (cada 5 segundos) los métodos usados para renderizar las interfaces a las que se les aplicó la apariencia oscura.\nEl volcado consistirá en una lista de hilos clase:método, p. ej. 'net.minecraftforge.client.gui.overlay.ForgeGui:renderFood'\nUsá esta función para encontrar los hilos de métodos de renderizado de las interfaces que quieras agregar a la lista negra.",
+  "Inventory Button": "Botón de inventario",
+  "Main Menu Button": "Botón de menú principal",
+  "Method Shader Blacklist": "Lista negra de apariencias de métodos",
+  "Method Shader Dump": "Volcado de apariencias de métodos",
+  "Pixels away from the bottom of the GUI in the y axis": "Píxeles de distancia desde la parte inferior de la interfaz en el eje Y",
+  "Pixels away from the left of the GUI in the x axis": "Píxeles de distancia desde la izquierda de la interfaz en el eje X",
+  "Startup": "Inicio"
+ }
+}

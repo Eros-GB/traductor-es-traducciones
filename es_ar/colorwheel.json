@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Current shader pack contains broken shaders, expect graphical issues": "El paquete de apariencia actual contiene apariencias rotas, esperá problemas gráficos",
+  "Fallback mode is now enabled. Here be dragons !": "El modo alternativo ahora está activado. ¡Acá hay dragones!",
+  "Incompatible shader pack alert is disabled": "La alerta de paquete de apariencia incompatible está desactivada",
+  "Incompatible shader pack alert is enabled": "La alerta de paquete de apariencia incompatible está activada",
+  "Incompatible shader pack alert is now disabled": "La alerta de paquete de apariencia incompatible ahora está desactivada",
+  "Incompatible shader pack alert is now enabled": "La alerta de paquete de apariencia incompatible ahora está activada",
+  "Shader pack %1$s may not work correctly": "El paquete de apariencia %1$s puede no funcionar correctamente",
+  "Silence this alert": "Silenciar esta alerta",
+  "This shaderpack doesn't support the mod, you may experience visual glitches or other graphical issues.\nIf you encounter problems, consider contacting the shader pack developer.": "Este paquete de apariencia no es compatible con el mod, es posible que experimentes fallos visuales u otros problemas gráficos.\nSi encontrás problemas, considerá contactar al desarrollador del paquete de apariencia.",
+  "You should select %1$s in the Shader Packs menu instead": "Deberías seleccionar %1$s en el menú de paquetes de apariencia en su lugar"
+ }
+}

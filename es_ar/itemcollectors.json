@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced Item Collector": "Recolector avanzado de objetos",
+  "Basic Item Collector": "Recolector básico de objetos",
+  "Blacklist": "Lista negra",
+  "Can pick up items in an area around itself": "Puede recolectar objetos en un área alrededor de sí mismo.",
+  "Can pick up items in an area around itself, items can be filtered": "Puede recolectar objetos en un área alrededor de sí mismo. Los objetos pueden ser filtrados.",
+  "Decrease Range": "Disminuir rango",
+  "Filter": "Filtro",
+  "Ignore NBT": "Ignorar NBT",
+  "Increase Range": "Aumentar rango",
+  "Match NBT": "Coincidir NBT",
+  "Range (%1$dx%2$dx%3$d)": "Rango (%1$dx%2$dx%3$d)",
+  "Range Hidden": "Rango oculto",
+  "Range Shown": "Rango visible",
+  "Range: %s blocks": "Rango: %s bloques",
+  "Whitelist": "Lista blanca"
+ }
+}

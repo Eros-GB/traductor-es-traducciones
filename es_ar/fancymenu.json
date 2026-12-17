@@ -4,12 +4,14 @@
   "Close": "Cerrar",
   "Contains": "Contiene",
   "Down": "Abajo",
+  "FOR EACH ENTRY IN (%s)": "POR CADA ENTRADA EN (%s)",
   "Help": "Ayuda",
   "Left": "Izquierda",
   "Off": "Apagado",
   "On": "Encendido",
   "Right": "Derecha",
   "Save": "Guardar",
+  "Shift + Enter": "Shift + Enter",
   "Up": "Arriba"
  }
 }

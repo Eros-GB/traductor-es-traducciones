@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Air Passing through an Conduit's waters will create a Channeling Setup": "El aire que pasa a través del agua de un canalizador creará una configuración de conductividad",
+  "Air passing through an Conduit Cage will create a Channeling Setup": "El aire que pasa a través de una jaula de canalizador creará una configuración de conductividad",
+  "Awakened Conduit Cages can affect entities nearby": "Las jaulas de canalizador despertadas pueden afectar a las entidades cercanas",
+  "Awakened Conduits can be used for fan processing": "Los canalizadores despertados se pueden usar para el procesamiento con ventilador",
+  "Conduit Cage awakened with water will provide the Conduit Power effect": "La jaula de canalizador despertada con agua otorgará el efecto de poder canalizado",
+  "Conduit Cages can be used as more compact version of the conduit's prismarine ring": "Las jaulas de canalizador se pueden usar como una versión más compacta del anillo de prismarina del canalizador",
+  "Conduits Cages can also be used for fan processing": "Las jaulas de canalizadores también se pueden usar para el procesamiento con ventilador",
+  "Different fluids will provide different effects": "Diferentes fluidos proporcionarán diferentes efectos",
+  "Extra layers of water will dillute the Conduit's Power, thus creating a Washing Setup instead": "Las capas adicionales de agua diluirán el poder del canalizador, creando en su lugar una configuración de lavado",
+  "Fluids can be pumped into the conduit cage through its bottom face": "Se pueden bombear fluidos hacia la jaula de canalizador a través de su cara inferior",
+  "Items caught in the Channeling stream will be processed": "Los ítems atrapados en la corriente de conductividad serán procesados",
+  "Pumping a fluid into a conduit cage will awaken it": "Bombear un fluido en una jaula de canalizador la despertará",
+  "The mode slot allows you to select which entities will be affected": "La ranura de modo te permite seleccionar qué entidades se verán afectadas"
+ }
+}

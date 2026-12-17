@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Alcance (%1$dx%2$dx%3$d)": "Alcance (%1$dx%2$dx%3$d)",
+  "Alcance Exibido": "Alcance mostrado",
+  "Alcance Oculto": "Alcance Oculto",
+  "Alcance: %s blocos": "Alcance: %s bloques",
+  "Aumentar Alcance": "Aumentar Alcance",
+  "Coletor de Itens Avançado": "Colector de Ítems Avanzado",
+  "Coletor de Itens Básico": "Colector de Ítems Básico",
+  "Corresponder NBT": "Corresponder NBT",
+  "Diminuir Alcance": "Disminuir Alcance",
+  "Filtro": "Filtro",
+  "Ignorar NBT": "Ignorar NBT",
+  "Lista-branca": "Lista-branca",
+  "Lista-negra": "Lista-negra",
+  "Pode coletar itens em uma área ao seu redor": "Puede recolectar ítems en un área a tu alrededor",
+  "Pode coletar itens em uma área ao seu redor, itens podem ser filtrados": "Puede recolectar ítems en un área a tu alrededor, los ítems pueden ser filtrados"
+ }
+}

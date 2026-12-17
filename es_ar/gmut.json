@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Defy Gravity Always": "Ignorar la gravedad siempre",
+  "Enabled": "Activado",
+  "Fix FOV": "Corregir campo de visión",
+  "Gravitational Modulating Additional Unit": "Unidad adicional de modulación gravitacional",
+  "Mekanism - Gravitational Modulating Additional Unit": "Mekanism - Unidad adicional de modulación gravitacional",
+  "Mute Modulating Sound": "Silenciar el sonido de modulación",
+  "Require 'Gravitational Modulating Unit', Provides additional features": "Requiere 'Unidad de Modulación Gravitacional'. Proporciona funciones adicionales.",
+  "Stop Immediately": "Detenerse inmediatamente",
+  "Vertical Speed Modifier": "Modificador de velocidad Vertical",
+  "Vertical Speed Modifier Switch": "Interruptor de modificador de velocidad Vertical"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Purge all keybinds": "Borrar todos los atajos de teclado",
+  "Purge all keybinds in this category": "Borrar todos los atajos de teclado de esta categoría",
+  "Purge all non-vanilla keybinds": "Borrar todos los atajos de teclado que no son de vainilla",
+  "Reset all keybinds in this category": "Restablecer todos los atajos de teclado de esta categoría"
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%d conflitos potenciais encontrados. Verifique logs/conflicts.log para mais detalhes.": "Se encontraron %d conflictos potenciales. Revisá logs/conflicts.log para más detalles.",
+  "Falha de Rede do Polymorph: %s": "Falla de red de Polymorph: %s",
+  "Procurando conflitos de receitas...": "Buscando conflictos de recetas..."
+ }
+}

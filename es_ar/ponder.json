@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "At least one changed value will require you to relog to take full effect": "Al menos un valor cambiado requerirá que vuelvas a entrar al juego para que surta efecto completo",
+  "At least one changed value will require you to restart your game to take full effect": "Al menos un valor cambiado requerirá que reinicies el juego para que surta efecto completo",
+  "Changing this value will require a _relog_ to take full effect": "Cambiar este valor requerirá _volver a entrar_ para que surta efecto completo",
+  "Changing this value will require a _restart_ to take full effect": "Cambiar este valor requerirá un _reinicio_ para que surta efecto completo",
+  "Click here to discard all the changes you made": "Hacé clic acá para descartar todos los cambios que hiciste",
+  "Click here to reset all settings to their default value": "Hacé clic acá para restablecer todos los ajustes a su valor predeterminado",
+  "Ctrl + F to Search...": "Ctrl + F para buscar...",
+  "Gameplay settings can only be accessed from the in-game menu after joining a World or Server": "Los ajustes de juego solo se pueden acceder desde el menú dentro del juego después de entrar a un mundo o servidor",
+  "Leaving with %1$s unsaved %2$s for this config": "Saliendo con %1$s cambios sin guardar %2$s para esta configuración",
+  "Resetting all settings of the %s config. Are you sure?": "Restableciendo todos los ajustes de la configuración %s. ¿Estás seguro?",
+  "Temporarily set %1$s's Flying Speed to %2$s": "Se estableció temporalmente la Velocidad de Vuelo de %1$s a %2$s",
+  "This Mod does not have any configs registered or is not using Forge's config system": "Este mod no tiene configuraciones registradas o no está usando el sistema de configuración de Forge",
+  "You do not have enough permissions to edit the server config; you can still look at the current values here though": "No tenés permisos suficientes para editar la configuración del servidor; aunque podés ver los valores actuales acá",
+  "You have enough permissions to edit the server config; changes you make here will be synced with the server when you save them": "Tenés permisos suficientes para editar la configuración del servidor; los cambios que hagas acá se sincronizarán con el servidor cuando los guardes"
+ }
+}

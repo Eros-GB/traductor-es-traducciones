@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Troféu": "%s Trofeo",
+  "%s horas": "%s horas",
+  "%s minutos": "%s minutos",
+  "%s segundos": "%s segundos",
+  "1 hora": "1 hora",
+  "1 minuto": "1 minuto",
+  "1 segundo": "1 segundo",
+  "A chance de uma entidade largar um troféu quando for morta": "La probabilidad de que una entidad suelte un trofeo al morir",
+  "Ativar Efeitos de Troféu": "Activar Efectos de Trofeo",
+  "Ativar Recompensas de Avanço": "Activar Recompensas de Logro",
+  "Ativar Saques de Troféu": "Activar Saque de Trofeos",
+  "Chance de Troféu": "Chance de Trofeo",
+  "Configuração de Troféus": "Configuración de Trofeos",
+  "Próxima recompensa disponível em %s": "Próxima recompensa disponible en %s",
+  "Se troféus podem aplicar efeitos de poção quando clicados com o botão direito": "Si los trofeos pueden aplicar efectos de poción al hacer clic derecho",
+  "Se troféus podem largar itens quando clicados com o botão direito": "Si los trofeos pueden soltar ítems al hacer clic derecho",
+  "Se troféus podem ser concedidos quando avanços específicos são conquistados (Atualmente não utilizado)": "Si los trofeos pueden ser otorgados cuando se consiguen logros específicos (Actualmente no utilizado)",
+  "Trofers": "Trofers",
+  "Troféu": "Trofeo"
+ }
+}

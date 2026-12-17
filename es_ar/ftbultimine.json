@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "FTB Ultimine": "FTB Ultimine",
+  "FTB Ultimine Cooldown Ticks": "Ticks de enfriamiento de FTB Ultimine",
+  "FTB Ultimine Experience Cost": "Costo de experiencia de FTB Ultimine",
+  "FTB Ultimine Food Consumption": "Consumo de comida de FTB Ultimine",
+  "FTB Ultimine Max Blocks": "Máximo de bloques de FTB Ultimine",
+  "Hotbar Message on Shape Change": "Mensaje en la barra de acceso al cambiar la forma",
+  "If true, show a feedback message with the new shape on the hotbar when the Ultimining shape is changed": "Si es verdadero, muestra un mensaje de retroalimentación con la nueva forma en la barra de acceso cuando la forma de Ultimining cambia",
+  "If true, the equipped tool must be valid for the block being ultimined,\ni.e. it must be able to harvest dropped items\nSee also 'Require Tool to Ultimine'": "Si es verdadero, la herramienta equipada debe ser válida para el bloque que se está ultimando,\nes decir, debe poder recolectar los objetos que se dejan caer.\nVer también 'Requerir herramienta para Ultiminar'",
+  "Multiples of 0.25 are recommended for best font appearance": "Se recomiendan múltiplos de 0.25 para la mejor apariencia de la fuente",
+  "Overlay Scaling": "Escala de la superposición",
+  "Require Valid Tool to Ultimine": "Requerir herramienta válida para ultiminar"
+ }
+}

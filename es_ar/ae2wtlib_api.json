@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Missing Quantum Bridge Card": "Falta la tarjeta de puente cuántico",
+  "Missing Singularity": "Falta la singularidad",
+  "Network Not Powered": "La red no tiene energía",
+  "Quantum Bridge and Wireless Access Point are connected to Different Networks": "La Tarjeta de puente cuántico y el Punto de acceso inalámbrico están conectados a redes diferentes",
+  "Quantum Network Bridge not found. Is it in loaded chunks?": "No se encontró el Puente de red cuántica. ¿Está en chunks cargados?"
+ }
+}

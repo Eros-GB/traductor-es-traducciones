@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a button to the top right of the main menu screen to open a menu selection screen": "Agrega un botón en la esquina superior derecha de la pantalla del menú principal para abrir una pantalla de selección de menú",
+  "Client Settings": "Ajustes del cliente",
+  "Config options for menu settings": "Opciones de configuración para los ajustes del menú",
+  "Cumulus Client Configuration": "Configuración del cliente de Cumulus",
+  "Cumulus Configuration": "Configuración de Cumulus",
+  "Determines whether the Menu API is enabled or not": "Determina si la API de menús está habilitada o no",
+  "Menu": "Menú",
+  "Options": "Opciones",
+  "Please wait before toggling World preview": "Esperá antes de alternar la vista previa del mundo",
+  "Q": "Q",
+  "Quick Load": "Carga rápida",
+  "Server still saving": "El servidor sigue guardando",
+  "Sets the current active menu title screen": "Define el título de la pantalla del menú activa actual",
+  "Toggle World": "Alternar mundo",
+  "W": "W"
+ }
+}

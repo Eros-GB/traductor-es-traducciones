@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Burn time left: %ss": "Tiempo de combustión restante: %ss",
+  "Charging Gadgets": "Gadgets de carga",
+  "Charging Station": "Estación de recarga",
+  "Energy: %s/%s FE": "Energía: %s/%s FE",
+  "Fuel source empty": "Fuente de combustible vacía"
+ }
+}

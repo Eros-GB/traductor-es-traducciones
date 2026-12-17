@@ -1,0 +1,31 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s for more": "%s para ver más",
+  "%s to submit": "%s para enviar",
+  "Amount to Stock": "Cantidad a mantener en stock",
+  "Automatically keeps items and fluids in stock by requesting new crafts when needed. Has to be connected to an ME network and can be accessed from an ME Requester Terminal. Will lose its configuration when broken. Settings can be copied with a Memory Card.": "Mantiene automáticamente los objetos y fluidos en stock solicitando nuevas creaciones cuando es necesario. Debe estar conectado a una red ME y se puede acceder a él desde un Terminal de ME Requester. Pierde su configuración cuando se rompe. La configuración se puede copiar con una Tarjeta de Memoria.",
+  "Batch Size": "Tamaño del lote",
+  "Crafting": "Mesa de crafteo",
+  "Exporting": "Exportando",
+  "Idling": "En espera",
+  "Locked! Request in progress.": "Bloqueado! Solicitud en progreso.",
+  "ME Requ. Terminal": "Terminal de ME requester",
+  "ME Requester": "Solicitante ME",
+  "ME Requester Terminal": "Terminal de solicitante ME",
+  "Missing Ingredients": "Faltan ingredientes",
+  "Must be whole number!": "¡Debe ser un número entero!",
+  "No CPU": "Sin CPU",
+  "No ME Requesters found!": "No se encontraron ME Requesters.",
+  "Open Wireless Requester Terminal": "Abrir Terminal de solicitante inalámbrica",
+  "Request Status": "Estado de la solicitud",
+  "Submit Changes": "Enviar cambios",
+  "The Requester is idling when the requested amount is already reached or there is no crafting pattern for this item or fluid.": "El Requester está en espera cuando la cantidad solicitada ya se ha alcanzado o no hay un patrón de creación para este objeto o fluido.",
+  "The Requester is trying to export the crafting results to the system. If the Requester has this status for a long time, there is no available space for the export.": "El Requester está intentando exportar los resultados de la creación al sistema. Si el Requester tiene este estado durante mucho tiempo, no hay espacio disponible para la exportación.",
+  "The system can't find a suitable CPU for the craft. The process is continued when a CPU is found.": "El sistema no puede encontrar una CPU adecuada para la creación. El proceso continúa cuando se encuentra una CPU.",
+  "The system is currently crafting the requested item or fluid.": "El sistema está actualmente creando el objeto o fluido solicitado.",
+  "The system is missing ingredients to craft the requested item or fluid. The process is continued when the ingredients are available.": "El sistema no tiene los ingredientes necesarios para crear el objeto o fluido solicitado. El proceso continúa cuando los ingredientes estén disponibles.",
+  "Toggle Request": "Activar/desactivar solicitud",
+  "Wireless Requester Terminal": "Terminal de solicitante inalámbrica"
+ }
+}

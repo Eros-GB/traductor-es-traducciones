@@ -1,8 +1,15 @@
 {
  "revisadas": {},
  "ia": {
+  "# Capability settings": "# Configuración de capacidades",
+  "%s configuration": "Configuración de %s",
   "Energy": "Energía",
   "Fluid": "Fluido",
+  "Inventory state": "Estado del inventario",
+  "Item": "Objeto",
+  "Nameable world": "Mundo con nombre",
+  "Temperature": "Temperatura",
+  "Worker": "Trabajador",
   "Wrench": "Llave inglesa"
  }
 }

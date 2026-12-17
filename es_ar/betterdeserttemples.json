@@ -1,8 +1,13 @@
 {
  "revisadas": {},
  "ia": {
+  "An Ancient Tomb": "Una tumba antigua",
   "Apply Mining Fatigue": "Aplicar cansancio",
   "Disable Vanilla Pyramids": "Deshabilitar pirámides originales",
+  "Discover a Better Desert Temple": "Descubrí un templo del desierto mejorado",
+  "Eternal Slumber": "Sueño eterno",
+  "Slay the Pharaoh and free the Temple from his curse": "Derrotá al Faraón y liberá al templo de su maldición",
+  "Somewhere deep in the desert...": "En algún lugar profundo del desierto...",
   "Use /locate structure betterdeserttemples:desert_temple instead!": "¡Usá /locate structure betterdeserttemples:desert_temple en su lugar!",
   "Whether or not mining fatigue is applied to players in the temple": "Si se le aplica o no Cansancio a los jugadores en el templo",
   "Whether or not vanilla desert pyramids should be disabled.": "Si se deben deshabilitar o no las pirámides del desierto originales.",

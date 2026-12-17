@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Binder is bound to unknown dimension '%s'!": "¡El enlazador está atado a la dimensión desconocida '%s'!",
+  "Block bound!": "¡Bloque atado!",
+  "Block selected!": "¡Bloque seleccionado!",
+  "Block unbound!": "¡Bloque desatado!",
+  "Bound to %1$s at (%2$d, %3$d, %4$d)": "Atado a %1$s en (%2$d, %3$d, %4$d)",
+  "Bound to %1$s in the %5$s at (%2$d, %3$d, %4$d)": "Atado a %1$s en el %5$s en (%2$d, %3$d, %4$d)",
+  "Can be bound to blocks in the same dimension": "Podés atar a bloques en la misma dimensión",
+  "Can be bound to blocks in the same dimension up to %d blocks away": "Podés atar a bloques en la misma dimensión hasta %d bloques de distancia",
+  "Can be bound to blocks up to %d blocks away or to blocks in other dimensions": "Podés atar a bloques hasta %d bloques de distancia o a bloques en otras dimensiones",
+  "Can be bound to other blocks": "Podés atar a otros bloques",
+  "Can bind entangled blocks to other blocks": "Podés enlazar bloques entrelazados con otros bloques",
+  "Can't bind a block to itself!": "¡No podés atar un bloque a sí mismo!",
+  "Connection cleared!": "¡Conexión borrada!",
+  "Entangled Binder": "Enlazador entrelazado",
+  "Entangled Block": "Bloque entrelazado",
+  "Invalid block '%s'!": "Bloque inválido '%s'!",
+  "Linked to %1$s in the %5$s at (%2$d, %3$d, %4$d)": "Enlazado a %1$s en el %5$s en (%2$d, %3$d, %4$d)",
+  "Linked to a block in the %4$s at (%1$d, %2$d, %3$d)": "Enlazado a un bloque en el %4$s en (%1$d, %2$d, %3$d)",
+  "No block selected!": "¡No hay bloque seleccionado!",
+  "The targeted block is too far away!": "¡El bloque objetivo está demasiado lejos!",
+  "The targeted block must be in the same dimension!": "¡El bloque objetivo debe estar en la misma dimensión!",
+  "Unbound": "Sin vincular"
+ }
+}

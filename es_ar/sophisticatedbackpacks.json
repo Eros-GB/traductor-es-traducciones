@@ -1,13 +1,36 @@
 {
  "revisadas": {},
  "ia": {
+  "%s key": "%s llave",
+  "Adds a sleeping bag to your backpack\nLets you place it on the ground and sleep in it": "Agrega una bolsa de dormir a tu mochila.\nTe permite colocarla en el suelo y dormir en ella",
   "Advanced Jukebox Upgrade": "Mejora de tocadiscos avanzada",
+  "Do Not Place Sleeping Bag With Key": "No colocar bolsa de dormir con llave",
   "Infinity Upgrade (Admin)": "Mejora de infinidad (Admin)",
+  "Look at a nearby surface to place the backpack and sleeping bag.": "Mirá una superficie cercana para colocar la mochila y la bolsa de dormir.",
+  "Mixed wool gives the default color.": "Lanas mezcladas dan el color predeterminado.",
+  "No safe space for the backpack and sleeping bag was found.": "No se encontró un espacio seguro para la mochila y la bolsa de dormir.",
+  "Pick Up Sleeping Bag": "Recoger bolsa de dormir",
+  "Pick up the sleeping bag before removing its upgrade.": "Recoger la bolsa de dormir antes de quitar su mejora.",
+  "Place Sleeping Bag": "Colocar bolsa de dormir",
+  "Place Sleeping Bag With Key": "Colocar bolsa de dormir con llave",
+  "Sleeping": "Sueño",
+  "Sleeping Bag": "Bolsa de dormir",
+  "Sleeping Bag Preview": "Vista previa de la bolsa de dormir",
+  "Sleeping Upgrade": "Mejora de sueño",
+  "Sleeping Upgrade Settings": "Configuración de la mejora de sueño",
+  "Sleeping bags cannot be used in this dimension.": "Las bolsas de dormir no se pueden usar en esta dimensión.",
   "Smithing Upgrade": "Mejora de herrería",
+  "Someone is using this sleeping bag.": "Alguien está usando esta bolsa de dormir.",
   "Stack Downgrade Tier 1": "Degradación de pila nivel 1",
   "Stack Downgrade Tier 2": "Degradación de pila nivel 2",
   "Stack Downgrade Tier 3": "Degradación de pila nivel 3",
   "Stack Upgrade Omega Tier": "Mejora de pila nivel omega",
-  "Survival Infinity Upgrade": "Mejora de infinidad de supervivencia"
+  "Survival Infinity Upgrade": "Mejora de infinidad de supervivencia",
+  "Templates require a Backpack-primary linked storage group": "Los templates requieren un grupo de almacenamiento enlazado primario en la mochila",
+  "There is no safe space to sleep or wake here.": "No hay un espacio seguro para dormir o despertar aquí.",
+  "Three matching wool give that color.": "Tres lanas del mismo color dan ese color.",
+  "Use the backpack directly to place or pick up its sleeping bag.": "Usá la mochila directamente para colocar o recoger su bolsa de dormir.",
+  "Use the primary linked backpack to place or pick up its sleeping bag.": "Usá la mochila enlazada primaria para colocar o recoger su bolsa de dormir.",
+  "You can’t pick up the sleeping bag here.": "No podés recoger la bolsa de dormir aquí."
  }
 }

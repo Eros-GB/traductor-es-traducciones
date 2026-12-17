@@ -12,6 +12,7 @@
   "Ally": "Aliado",
   "Basic Team Properties": "Propiedades básicas del equipo",
   "Can't kick the owner!": "¡No podés expulsar al líder!",
+  "Cannot add new players, your party is full! Max size is %s member(s)": "No se pueden agregar nuevos jugadores, tu equipo está lleno! El tamaño máximo es de %s miembro(s)",
   "Color": "Color",
   "Create a Party": "Crear un equipo",
   "Create a Party team to invite members and progress together": "Creá un equipo para invitar a miembros y avanzar juntos.",
@@ -34,6 +35,9 @@
   "FTB Teams": "FTB Teams",
   "Forcibly disbanded party team '%s' (%s) !": "¡Equipo de grupo '%s' (%s) disuelto forzosamente!",
   "Free to Join": "Libre para unirse",
+  "If >0, limited party team lives apply:\n• When members die, a party life is lost\n• If a member dies when the party has no lives remaining, they are kicked from the party\n• If the party owner dies, a random member is promoted to owner (officers have priority)\n• Parties with no lives remaining cannot invite new members.": "Si es mayor que 0, se aplican vidas limitadas para el equipo: \n• Cuando los miembros mueren, se pierde una vida del equipo.\n• Si un miembro muere y el equipo no tiene vidas restantes, se le expulsa del equipo.\n• Si el dueño del equipo muere, un miembro aleatorio es promovido a dueño (los oficiales tienen prioridad).\n• Los equipos que no tienen vidas restantes no pueden invitar a nuevos miembros.",
+  "If >0, party teams can contain no more than this number of players.\nIf 0, there is no limit to team sizes.\nNote: if this setting is altered and teams larger than the new value already exist on the server, they will be allowed to continue at their current size, but not able to invite new members.": "Si es mayor que 0, el equipo puede contener como máximo este número de jugadores.\nSi es 0, no hay límite para el tamaño del equipo.\nNota: si este ajuste se modifica y ya existen equipos en el servidor que son más grandes que el nuevo valor, se les permitirá continuar con su tamaño actual, pero no podrán invitar a nuevos miembros.",
+  "If you die, you will be kicked from the party!": "Si morís, serás expulsado del equipo!",
   "In this modpack you can only create party from inventory 'My Team' button!": "En este modpack, solo podés crear un equipo desde el botón 'Mi Equipo' en tu inventario.",
   "Invite": "Invitar",
   "Invite Player(s)": "Invitar Jugador(es)",
@@ -61,6 +65,7 @@
   "Player %s is no longer an ally of your team!": "¡El jugador %s ya no es aliado de tu equipo!",
   "Player %s is now an ally of your team!": "¡El jugador %s es ahora un aliado de tu equipo!",
   "Player %s left your party!": "¡El jugador %s dejó tu grupo!",
+  "Player %s was kicked because they died and your party has no lives left!": "El jugador %s fue expulsado porque murió y tu equipo no tiene vidas restantes!",
   "Player '%s' is already in a party!": "¡El jugador '%s' ya está en un grupo!",
   "Player Team": "Equipo de jugador",
   "Private": "Privado",
@@ -84,6 +89,9 @@
   "You can't edit %s!": "¡No podés editar %s!",
   "You have declined the invitation": "Rechazaste la invitación",
   "You haven't created or joined a party!": "¡No creaste ni te uniste a un grupo!",
-  "You must transfer ownership of the team before you can leave!": "¡Debés transferir la propiedad del equipo antes de poder irte!"
+  "You must transfer ownership of the team before you can leave!": "¡Debés transferir la propiedad del equipo antes de poder irte!",
+  "Your party has lost a life! %s / %s lives remaining!": "Tu equipo ha perdido una vida! Quedan %s / %s vidas!",
+  "Your party has run out of lives! Can't invite new members!": "Tu equipo se ha quedado sin vidas! No se pueden invitar a nuevos miembros!",
+  "Your party was disbanded because you ran out of lives and players!": "Tu equipo fue disuelto porque te quedaste sin vidas y jugadores!"
  }
 }

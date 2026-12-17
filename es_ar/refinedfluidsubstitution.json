@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allows autocrafting to use stored fluids instead of filled buckets.": "Permite que la fabricación automática use fluidos almacenados en lugar de cubetas llenas.",
+  "Fluid Substitution Pattern": "Patrón de sustitución de fluidos",
+  "Refined Fluid Substitution": "Sustitución de fluidos refinada"
+ }
+}

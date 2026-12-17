@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allow accounts with multiplayer off": "Permitir cuentas con el modo multijugador desactivado",
+  "Allow banned accounts": "Permitir cuentas baneadas",
+  "Allow chat for accounts with chat off": "Permitir el chat para cuentas con el chat desactivado",
+  "Client settings": "Configuración del cliente",
+  "Hide \"Not Secure\" indicators": "Ocultar los indicadores de \"No seguro\"",
+  "Hide \"can't be verified\" toast": "Ocultar la tostada de \"no se puede verificar\"",
+  "Hide system message indicators": "Ocultar los indicadores de mensajes del sistema",
+  "Message for clients without Unrestricted": "Mensaje para clientes sin Unrestricted",
+  "Require Unrestricted on clients": "Requerir Unrestricted en los clientes",
+  "Send chat as system messages": "Enviar el chat como mensajes del sistema",
+  "Server settings": "Configuración del servidor",
+  "This server doesn't allow accounts that are banned from online play.": "Este servidor no permite cuentas que están baneadas de jugar online.",
+  "This server doesn't allow accounts with multiplayer turned off in their Microsoft account settings.": "Este servidor no permite cuentas con el modo multijugador desactivado en la configuración de tu cuenta de Microsoft.",
+  "This server doesn't run Unrestricted: your chat here is signed and can still be reported by other players.": "Este servidor no usa Unrestricted: tu chat aquí está firmado y aún puede ser reportado por otros jugadores.",
+  "Unrestricted": "Unrestricted",
+  "Unrestricted client settings": "Configuración del cliente de Unrestricted",
+  "Unrestricted server settings": "Configuración del servidor de Unrestricted",
+  "Warn on servers without Unrestricted": "Mostrar una advertencia en servidores sin Unrestricted"
+ }
+}

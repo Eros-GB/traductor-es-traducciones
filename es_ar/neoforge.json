@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Received a split packet that exceeds the maximum limits.": "Se recibió un paquete dividido que excede los límites máximos.",
+  "The maximum allowed size for reassembled packets, expressed in MB; larger packets will cause the client to be disconnected.": "El tamaño máximo permitido para los paquetes reensamblados, expresado en MB; los paquetes más grandes harán que el cliente se desconecte.",
+  "The maximum number of ad-hoc channels that can be registered for any given network connection.": "El número máximo de canales ad-hoc que se pueden registrar para cualquier conexión de red.",
+  "Too many ad-hoc channels registered.": "Demasiados canales ad-hoc registrados."
+ }
+}

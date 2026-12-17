@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  " and ": " y ",
+  "Can run %s recipes in batches.": "Podés ejecutar %s recetas en lotes.",
+  "Press [Shift] for info": "Presioná [Shift] para obtener información",
+  "Runs in batches of up to %d at %s the EU cost.": "Funciona en lotes de hasta %d, consumiendo %s de EU."
+ }
+}

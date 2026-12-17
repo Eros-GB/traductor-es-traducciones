@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "AE Infinity Booster": "AE Infinity Booster",
+  "AE Infinity Booster Configuration": "Configuración de AE Infinity Booster",
+  "AE Infinity Booster Settings": "Ajustes de AE Infinity Booster",
+  "Chunk Loading": "Carga de chunks",
+  "Dimension Card Drain": "Consumo de la tarjeta de rango dimensional",
+  "Does not provide chunk loading capabilities.": "No proporciona capacidades de carga de chunks.",
+  "Edit...": "Editar...",
+  "General": "General",
+  "General settings for AE Infinity Booster": "Ajustes generales para AE Infinity Booster",
+  "Infinity Card Drain": "Consumo de la tarjeta de infinidad",
+  "Keep a Wireless Access Point's chunk loaded while it holds a Dimension Card or Infinity Card": "Mantené cargado el chunk de un Punto de acceso inalámbrico mientras contenga una Tarjeta De Rango Dimensional o una Tarjeta de Infinidad",
+  "Keeps the access point's chunk loaded.": "Mantiene cargado el chunk del punto de acceso.",
+  "The amount of power the Dimension Card drains per tick": "La cantidad de Poder que consume la Tarjeta De Rango Dimensional por tick",
+  "The amount of power the Infinity Card drains per tick": "La cantidad de Poder que consume la Tarjeta de Infinidad por tick"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A markdown file was generated with erroring recipes: %s": "Se generó un archivo Markdown con recetas que presentan errores: %s",
+  "Click to open markdown": "Hacé clic para abrir el archivo Markdown",
+  "[KubeJS Tweaks] %s": "[KubeJS Tweaks] %s",
+  "[click here]": "[Hacé clic aquí]"
+ }
+}
