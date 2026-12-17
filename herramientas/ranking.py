@@ -92,17 +92,20 @@ def historial():
     return textos, pioneros
 
 
+def cuentan(aportes: dict, pionero: tuple, mes=None) -> dict:
+    """{persona: textos} de quienes cuentan un archivo: lo trajeron o le sumaron 10 textos o más (en ese mes, si se pide)."""
+    n = Counter(q for q, m in aportes.values() if q and mes in (None, m))
+    return {q: c for q, c in n.items() if c >= MINIMO or (q == pionero[0] and mes in (None, pionero[1][:7]))}
+
+
 def tabla(textos, pioneros, mes=None) -> list:
     """[{u, mods, distintos, textos}] ordenada. mes = "2026-12" para contar solo lo de ese mes."""
     mods, distintos, total = Counter(), defaultdict(set), Counter()
     for ruta, t in textos.items():
-        n = Counter(q for q, m in t.values() if mes in (None, m))
-        total.update(n)
-        pionero, fecha = pioneros[ruta]
-        for quien, cuantos in n.items():
-            if cuantos >= MINIMO or (quien == pionero and mes in (None, fecha[:7])):
-                mods[quien] += 1
-                distintos[quien].add(ruta[6:])
+        total.update(q for q, m in t.values() if mes in (None, m))
+        for quien in cuentan(t, pioneros[ruta], mes):
+            mods[quien] += 1
+            distintos[quien].add(ruta[6:])
     filas = [{"u": q, "mods": mods[q], "distintos": len(distintos[q]), "textos": total[q]} for q in total if q]
     return sorted(filas, key=lambda f: (-f["mods"], -f["textos"], f["u"].lower()))
 
@@ -117,11 +120,11 @@ def datos() -> dict:
     meses = sorted({m for d in textos.values() for _, m in d.values()}, reverse=True)
     archivos = []
     for ruta in sorted(textos):
-        aportes = Counter(q for q, _ in textos[ruta].values())
         pionero, fecha = pioneros[ruta]
-        # [mod, variante, textos, quién lo trajo, cuándo, quiénes cuentan ese mod]
-        cuentan = sorted(q for q, n in aportes.items() if q and (n >= MINIMO or q == pionero))
-        archivos.append([ruta[6:-5], ruta[:5], len(textos[ruta]), pionero, fecha, cuentan])
+        # [mod, variante, textos, quién lo trajo, cuándo, quiénes cuentan ese mod, {mes: quiénes lo cuentan ese mes}]
+        por_mes = {m: sorted(cuentan(textos[ruta], pioneros[ruta], m)) for m in sorted({m for _, m in textos[ruta].values()})}
+        archivos.append([ruta[6:-5], ruta[:5], len(textos[ruta]), pionero, fecha, sorted(cuentan(textos[ruta], pioneros[ruta])),
+                         {m: q for m, q in por_mes.items() if q}])
     variantes = defaultdict(Counter)
     for d, v in ((textos[r], r[:5]) for r in textos):
         for q, _ in d.values():

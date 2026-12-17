@@ -38,7 +38,10 @@
       <label class="campo">Período <select id="periodo"></select></label>
     </div>
     <ol id="tabla" class="panel"></ol>
+    <div class="pie">
     <p class="nota" id="regla">Un mod traducido para dos países son dos traducciones. Si empatan, gana quien sumó más textos. Tocá una persona para ver sus mods.</p>
+    <a class="boton" href="#sumate">Sumate al ranking</a>
+    </div>
   </section>
 
   <section id="mods" aria-labelledby="t-mods">
@@ -47,7 +50,7 @@
       <label class="campo crece">Buscar <input id="buscar" type="search" autocomplete="off" spellcheck="false" placeholder="Create, Farmer’s Delight, JEI…"></label>
       <label class="campo">Español de <select id="variante"><option value="">cualquier país</option></select></label>
     </div>
-    <p class="estado"><span id="cuantos" role="status"></span> <button id="quitar" type="button" hidden></button></p>
+    <p class="estado"><span id="cuantos" role="status"></span> <button id="quitar" type="button" hidden>Ver los de todos</button> <button id="copiar" type="button" aria-live="polite" hidden>Copiar link</button></p>
     <ul id="lista" class="panel"></ul>
     <button id="mas" type="button" class="boton" hidden></button>
   </section>

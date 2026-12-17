@@ -1,8 +1,8 @@
 import { $, PAIS, cargarDatos, crear, lindo, linkPedir, nombreMod, num, plural } from "./comun.js";
 
 const LIBRO = { patchouli: "Patchouli", mantle: "Tinkers’", guideme: "GuideME", citadel: "Citadel", manual: "Immersive Engineering" };
-const PASO = 60;
-let datos, mods, persona = "", visibles = PASO;
+const INICIO = 12, PASO = 60;
+let datos, mods, persona = "", visibles = INICIO;
 
 const sinTildes = s => s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const compacto = s => sinTildes(s).replace(/[^a-z0-9]/g, "");
@@ -48,6 +48,7 @@ function pintarRanking() {
     b.append(crear("span", "puesto", i + 1), img, quien, cantidad, xp);
     b.addEventListener("click", () => {
       elegir(f.u === persona ? "" : f.u);
+      history.pushState(null, "", direccion());
       if (persona) $("mods").scrollIntoView();
     });
     li.append(b);
@@ -55,19 +56,41 @@ function pintarRanking() {
   });
 }
 
+/** La dirección de lo que se ve: con una persona elegida se puede compartir y abre en su puesto. */
+function direccion() {
+  const q = new URLSearchParams();
+  if (persona) {
+    q.set("persona", persona);
+    if ($("periodo").value) q.set("mes", $("periodo").value);
+  }
+  return `${location.pathname}${persona ? `?${q}` : ""}#ranking`;
+}
+/** Pone el período y la persona que dice la dirección; sin persona, el mes actual si ya hay alguien. */
+function leerDireccion() {
+  const q = new URLSearchParams(location.search), pedida = (q.get("persona") || "").toLowerCase();
+  const fila = datos.historico.find(f => f.u.toLowerCase() === pedida), actual = mesActual();
+  const mes = fila ? q.get("mes") || "" : datos.meses[actual]?.length ? actual : "";
+  persona = fila ? fila.u : "";
+  $("periodo").value = datos.meses[mes] ? mes : "";
+}
+function mesActual() {
+  const hoy = new Date();
+  return `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}`;
+}
+
 function elegir(u) {
   persona = u;
-  visibles = PASO;
+  visibles = INICIO;
   for (const b of document.querySelectorAll(".persona")) b.setAttribute("aria-pressed", String(b.querySelector(".nombre").textContent === u));
   pintarMods();
 }
 
 function pintarMods() {
-  const texto = $("buscar").value.trim(), q = compacto(texto), v = $("variante").value;
+  const texto = $("buscar").value.trim(), q = compacto(texto), v = $("variante").value, mes = $("periodo").value;
   const hallados = [];
   for (const m of mods) {
     if (q && !m.busca.includes(q)) continue;
-    const vs = m.variantes.filter(x => (!v || x.v === v) && (!persona || x.cuentan.includes(persona)));
+    const vs = m.variantes.filter(x => (!v || x.v === v) && (!persona || (mes ? x.porMes[mes] || [] : x.cuentan).includes(persona)));
     if (vs.length) hallados.push({ m, vs });
   }
   // Primero lo que empieza igual que lo buscado: «create» antes que «createaddition».
@@ -100,9 +123,10 @@ function pintarMods() {
     }
     ul.append(li);
   }
-  $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}${$("periodo").value ? ", desde el comienzo" : ""}` : ""}`;
+  $("cuantos").textContent = `${plural(hallados.length, "mod o libro", "mods y libros")}${persona ? ` de ${persona}${mes ? ` en ${nombreMes(mes)}` : ""}` : ""}`;
   $("quitar").hidden = !persona;
-  $("quitar").textContent = "Ver los de todos";
+  $("copiar").hidden = !persona;
+  $("copiar").textContent = "Copiar link";
   const faltan = hallados.length - visibles;
   $("mas").hidden = faltan <= 0;
   $("mas").textContent = `Mostrar ${Math.min(PASO, faltan)} más`;
@@ -111,26 +135,51 @@ function pintarMods() {
 function preparar(d) {
   datos = d;
   const porMod = new Map();
-  for (const [id, v, n, quien, , cuentan] of d.archivos) {
+  for (const [id, v, n, quien, , cuentan, porMes] of d.archivos) {
     if (!porMod.has(id)) porMod.set(id, { id, nombre: nombre(id), busca: compacto(id) + " " + compacto(nombre(id)), exacto: [compacto(id), compacto(nombre(id))], variantes: [] });
-    porMod.get(id).variantes.push({ v, n, quien, cuentan });
+    porMod.get(id).variantes.push({ v, n, quien, cuentan, porMes });
   }
   mods = [...porMod.values()].sort((a, b) => (a.id[0] === "@") - (b.id[0] === "@") || a.nombre.localeCompare(b.nombre, "es"));
   const libros = mods.filter(m => m.id[0] === "@").length, r = $("resumen");
   r.replaceChildren(crear("b", "", `${num(mods.length - libros)} mods y ${num(libros)} libros`), " ya están traducidos: ",
     crear("b", "", plural(d.total, "texto", "textos")), ` que compartieron ${plural(d.historico.length, "persona", "personas")}. El mod los baja solo: lo que está acá no hay que volver a traducirlo.`);
 
-  const hoy = new Date(), actual = `${hoy.getFullYear()}-${String(hoy.getMonth() + 1).padStart(2, "0")}`;
   $("periodo").append(new Option("desde el comienzo", ""));
-  for (const m of new Set([actual, ...Object.keys(d.meses)])) $("periodo").append(new Option(nombreMes(m), m));
+  for (const m of new Set([mesActual(), ...Object.keys(d.meses)])) $("periodo").append(new Option(nombreMes(m), m));
   const usadas = [...new Set(d.archivos.map(a => a[1]))].sort((a, b) => (PAIS[a] || a).localeCompare(PAIS[b] || b, "es"));
   for (const v of usadas) $("variante").append(new Option(PAIS[v] || v, v));
 
-  const deNuevo = () => { visibles = PASO; pintarMods(); };
-  $("periodo").addEventListener("change", () => { pintarRanking(); pintarMods(); });
+  const deNuevo = () => { visibles = INICIO; pintarMods(); };
+  $("periodo").addEventListener("change", () => {
+    visibles = INICIO;
+    pintarRanking();
+    pintarMods();
+    if (persona) history.replaceState(null, "", direccion());
+  });
   $("buscar").addEventListener("input", deNuevo);
   $("variante").addEventListener("change", deNuevo);
-  $("quitar").addEventListener("click", () => { elegir(""); $("buscar").focus(); });
+  $("quitar").addEventListener("click", () => {
+    elegir("");
+    history.pushState(null, "", direccion());
+    $("buscar").focus();
+  });
+  $("copiar").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(new URL(direccion(), location.href).href);
+      $("copiar").textContent = "¡Copiado!";
+    } catch {
+      $("copiar").textContent = "Copialo de la barra de direcciones";
+    }
+  });
+  addEventListener("popstate", () => {
+    const mes = $("periodo").value, antes = persona + mes;
+    leerDireccion();
+    if (!persona) $("periodo").value = mes; // ir a otra sección no cambia el mes elegido
+    if (persona + $("periodo").value === antes) return;
+    visibles = INICIO;
+    pintarRanking();
+    pintarMods();
+  });
   $("mas").addEventListener("click", () => {
     const desde = visibles;
     visibles += PASO;
@@ -138,9 +187,14 @@ function preparar(d) {
     const primero = $("lista").children[desde];
     if (primero) { primero.tabIndex = -1; primero.focus({ preventScroll: true }); }
   });
+  leerDireccion();
   pintarRanking();
   pintarMods();
+  // Las listas recién llenas corren lo de abajo: se vuelve a la sección del link, salvo que ya se haya movido.
+  if (/^#[a-z]+$/.test(location.hash) && !tocada) $(location.hash.slice(1))?.scrollIntoView({ behavior: "instant" });
 }
+let tocada = false;
+for (const e of ["wheel", "touchstart", "keydown", "pointerdown"]) addEventListener(e, () => { tocada = true; }, { once: true, passive: true });
 
 async function pintarPedidos() {
   const ul = $("lista-pedidos"), aviso = (titulo, texto) => {
