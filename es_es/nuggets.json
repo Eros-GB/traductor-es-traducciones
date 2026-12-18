@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Ctrl + Scroll to grow or shrink the bounding": "Ctrl + Rueda para ampliar o reducir la caja",
+  "Ctrl + Scroll to mirror the structure.": "Ctrl + Rueda para reflejar la estructura.",
+  "Ctrl + Scroll to move in the direction you are facing.": "Ctrl + Rueda para mover en la dirección a la que miras.",
+  "Ctrl + Scroll to move up and down.": "Ctrl + Rueda para mover hacia arriba y hacia abajo.",
+  "Ctrl + Scroll to rotate the structure 90 degrees.": "Ctrl + Rueda para rotar la estructura 90 grados.",
+  "Deletes the visual and closes the GUI.": "Elimina la visualización y cierra la interfaz.",
+  "Dismisses the management tool and keeps the visual in the world.": "Cierra la herramienta de gestión y mantiene la visualización en el mundo.",
+  "Places the structure in the world. (Creative Only)": "Coloca la estructura en el mundo. (Solo creativo)",
+  "Right Click to set a corner of the bounding box.": "Clic derecho para establecer una esquina de la caja de colisión.",
+  "Right-click to place. Ctrl + Scroll to adjust the maximum placement distance.": "Clic derecho para colocar. Ctrl + Rueda para ajustar la distancia máxima de colocación.",
+  "box while looking at it.": "de colisión mientras la miras."
+ }
+}

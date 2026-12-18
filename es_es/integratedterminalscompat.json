@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Started auto-crafting for %s, but failed for %s": "Se ha iniciado la fabricación automática para %s, pero ha fallado para %s",
+  "Synchronize search box with EMI.": "Sincronizar cuadro de búsqueda con EMI.",
+  "Synchronize search box with JEI.": "Sincronizar cuadro de búsqueda con JEI.",
+  "Synchronize search box with REI.": "Sincronizar cuadro de búsqueda con REI."
+ }
+}

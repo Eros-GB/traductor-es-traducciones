@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Conjure Island: Blazing": "Conjurar isla: Llameante",
+  "Conjure Island: Cascading": "Conjurar isla: Cascada",
+  "Conjure Island: Deep Dark": "Conjurar isla: Oscuridad profunda",
+  "Conjure Island: End Portal": "Conjurar isla: Portal del End",
+  "Conjure Island: Flourishing": "Conjurar isla: Próspera",
+  "Conjure Island: Geode": "Conjurar isla: Geoda",
+  "Conjure Island: Starter": "Conjurar isla: Inicial",
+  "Conjure Island: Vexing": "Conjurar isla: Vejatoria",
+  "Conjure Island: Village": "Conjurar isla: Aldea",
+  "Conjures an archwood village island with several villagers.": "Conjura una isla de aldea de Archwood con varios aldeanos.",
+  "Converts four nearby water sources and will produce cobblestone on the last source consumed. Augment with Deepslate to produce Deepslate instead.": "Convierte cuatro fuentes de Agua cercanas y producirá Roca en la última fuente consumida. Auméntalo con Pizarra profunda para producir Pizarra profunda en su lugar.",
+  "Creates an island in the shape of an Amethyst Geode. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla con forma de geoda de amatista. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island of Blazing Archwoods and lava, converts the area to Archwood Forest. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla de Archwood llameante y lava, convierte la zona en Bosque de Archwood. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island of Cascading Archwoods, coral, and sugarcane. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla de Archwood en cascada, coral y caña de azúcar. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island of Flourishing Archwoods, moss, glow berries, and bamboo. Converts the area to Mangrove Swamp. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla de Archwood floreciente, musgo, bayas luminosas y bambú. Convierte la zona en Manglar. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island of Sculk and turns the biome to Deep Dark. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla de Sculk y convierte el bioma en Oscuridad profunda. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island of Vexing Archwoods, source berries, mycelium, and mushrooms. Converts the area to Mushroom Island. Requires a full jar of Source to begin. NOTE: This ritual should be performed at least 14 blocks from any other block. ": "Crea una isla de Archwood vexante, bayas de Source, micelio y setas. Convierte la zona en Isla de setas. Requiere un tarro de cristal lleno de Source para comenzar. NOTA: Este ritual debe realizarse al menos a 14 bloques de distancia de cualquier otro bloque. ",
+  "Creates an island with an end portal. This ritual requires a full jar of Source. NOTE: This ritual must be performed 14 blocks away from other blocks.": "Crea una isla con un Portal del End. Este ritual requiere un tarro de cristal lleno de Source. NOTA: Este ritual debe realizarse a 14 bloques de distancia de otros bloques.",
+  "Grants mana regeneration to all players nearby.": "Otorga Regeneración de maná a todos los jugadores cercanos.",
+  "Mana Regeneration": "Regeneración de maná",
+  "Sedimentation": "Sedimentación",
+  "Summon Guardians": "Invocar guardianes",
+  "Summons waves of Guardians. Can be augmented with a Sea Lantern to summon an Elder Guardian.": "Invoca oleadas de Guardianes. Se puede aumentar con una Linterna marina para invocar a un Guardián anciano.",
+  "Tablet of %s": "Tableta de %s"
+ }
+}

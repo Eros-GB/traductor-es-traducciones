@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Close Wiki.": "Cerrar la wiki.",
+  "Go back to last page.": "Volver a la última página.",
+  "Invalid crafting recipe data: expected 9 inputs": "Datos de receta de crafteo inválidos: se esperaban 9 entradas",
+  "It is not the default file because of jar size limitations.": "No es el archivo predeterminado debido a limitaciones en el tamaño del tarro de cristal.",
+  "Open Search. You can always open this by pressing [CTRL + %s] or [%s].": "Abrir búsqueda. Siempre puedes abrir esto pulsando [CTRL + %s] o [%s].",
+  "Smart search that supports full sentences and math expressions.": "Búsqueda inteligente que admite frases completas y expresiones matemáticas.",
+  "Sorry, Oracle Index Search is not available on your platform.": "Lo siento, la búsqueda del índice de Oracle no está disponible en tu plataforma.",
+  "To use search, install the xplat jar available on the mod's GitHub page.": "Para usar la búsqueda, instala el tarro de cristal xplat disponible en la página de GitHub del mod."
+ }
+}

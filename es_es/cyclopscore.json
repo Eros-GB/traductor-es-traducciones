@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s contains an invalid block %s.": "%s contiene un bloque no válido %s.",
+  "Dimensions %s forms no cube, dimensions are not equal.": "Las dimensiones %s no forman un cubo, las dimensiones no son iguales.",
+  "Expected at least %s of %s, while %s were found.": "Se esperaba un mínimo de %s de %s, pero se han encontrado %s.",
+  "Expected at most %s of %s, while %s were found.": "Se esperaba un máximo de %s de %s, pero se han encontrado %s.",
+  "Expected exactly %s of %s, while %s were found.": "Se esperaban exactamente %s de %s, pero se han encontrado %s.",
+  "Found dimensions %s, while a maximum of %s was expected.": "Se han encontrado las dimensiones %s, pero se esperaba un máximo de %s.",
+  "Found dimensions %s, while a minimum of %s was expected.": "Se han encontrado las dimensiones %s, pero se esperaba un mínimo de %s.",
+  "Found dimensions %s, while exactly %s was expected.": "Se han encontrado las dimensiones %s, pero se esperaban exactamente %s.",
+  "Position %s must be hollow.": "La posición %s debe estar hueca.",
+  "The player '%s' was lit on fire for %s ticks": "El jugador '%s' ha sido prendido fuego durante %s ticks",
+  "There were no config values found that can be set": "No se han encontrado valores de configuración que se puedan establecer"
+ }
+}

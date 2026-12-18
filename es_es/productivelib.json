@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Right click entities to add them to the filter.": "Haz clic en las entidades para agregarlas al filtro.",
+  "Sneak right click on valid block to install or insert through the GUI": "Haz clic con el botón Izquierdo mientras estás escondido para instalar o insertar a través de la interfaz gráfica de usuario",
+  "To clear the filter, put it in the crafting grid.": "Para vaciar el filtro, colócalo en la grilla de creación.",
+  "Upgrade Base": "Base de mejora",
+  "Upgrade: AdultBee": "Mejora: Abeja adulta",
+  "Upgrade: Anti-Teleportation": "Mejora: Antiteletransporte",
+  "Upgrade: BaBee": "Mejora: Abejita",
+  "Upgrade: Biome": "Mejora: Bioma",
+  "Upgrade: Block": "Mejora: Bloque",
+  "Upgrade: Filter": "Mejora: Filtro",
+  "Upgrade: Pokey pokey gene sampler": "Mejora: Muestreador de genes",
+  "Upgrade: Pollen Sieve": "Mejora: Tamiz de polen",
+  "Upgrade: Productivity Alpha": "Mejora: Productividad alfa",
+  "Upgrade: Productivity Beta": "Mejora: Productividad beta",
+  "Upgrade: Productivity Gamma": "Mejora: Productividad gamma",
+  "Upgrade: Productivity Omega": "Mejora: Productividad omega",
+  "Upgrade: Range": "Mejora: Alcance",
+  "Upgrade: Simulator": "Mejora: Simulador",
+  "Upgrade: Speed": "Mejora: Velocidad",
+  "Upgrade: Speedier": "Mejora: Velocidad superior",
+  "Upgrade: Stability": "Mejora: Estabilidad"
+ }
+}

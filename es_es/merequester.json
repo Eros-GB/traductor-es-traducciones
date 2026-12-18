@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically keeps items and fluids in stock by requesting new crafts when needed. Has to be connected to an ME network and can be accessed from an ME Requester Terminal. Will lose its configuration when broken. Settings can be copied with a Memory Card.": "Mantiene automáticamente objetos y fluidos en stock solicitando nuevas fabricaciones cuando es necesario. Debe estar conectado a una red ME y se puede acceder a él desde una Terminal de solicitador ME. Perderá su configuración al romperse. Los ajustes se pueden copiar con una Tarjeta de Memoria.",
+  "Locked! Request in progress.": "¡Bloqueado! Solicitud en curso.",
+  "ME Requester": "Solicitador ME",
+  "ME Requester Terminal": "Terminal de solicitador ME",
+  "The Requester is idling when the requested amount is already reached or there is no crafting pattern for this item or fluid.": "El Solicitador está inactivo cuando ya se ha alcanzado la cantidad solicitada o no hay ningún patrón de diseño para este objeto o fluido.",
+  "The Requester is trying to export the crafting results to the system. If the Requester has this status for a long time, there is no available space for the export.": "El Solicitador está intentando exportar los resultados de la artesanía al sistema. Si el Solicitador mantiene este estado durante mucho tiempo, no hay espacio disponible para la exportación.",
+  "The system can't find a suitable CPU for the craft. The process is continued when a CPU is found.": "El sistema no encuentra una CPU adecuada para la artesanía. El proceso continúa cuando se encuentra una CPU.",
+  "The system is currently crafting the requested item or fluid.": "El sistema está fabricando actualmente el objeto o fluido solicitado.",
+  "The system is missing ingredients to craft the requested item or fluid. The process is continued when the ingredients are available.": "Al sistema le faltan ingredientes para fabricar el objeto o fluido solicitado. El proceso continuará cuando los ingredientes estén disponibles.",
+  "Wireless Requester Terminal": "Terminal de solicitador inalámbrico"
+ }
+}

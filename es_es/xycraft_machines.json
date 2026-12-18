@@ -1,0 +1,25 @@
+{
+ "revisadas": {},
+ "ia": {
+  "70%% seems excessive! Let's bring it down a bit.": "70%% parece excesivo! Vamos a bajarlo un poco.",
+  "Aluminum Dust": "Polvo de aluminio",
+  "Automatically pumps water into a connected tank.": "Bomba agua automáticamente en un tanque conectado.",
+  "Base Rate: %s per cycle.": "Tasa base: %s por ciclo.",
+  "Black hole contained within! Can be used to void things.": "¡Agujero negro contenido dentro! Se puede usar para vaciar cosas.",
+  "Can be extracted from at a higher rate.": "Puede extraerse a una tasa más alta.",
+  "Crafts items automatically.": "Crea objetos automáticamente.",
+  "Crusher": "Trituradora industrial",
+  "Extracts Items & Fluids out of the environment.": "Extrae objetos y fluidos del entorno.",
+  "Filterable & collects items before they become entities.": "Filtrable y recoge objetos antes de que se conviertan en entidades.",
+  "Looting Module": "Módulo de botín",
+  "Prevents spawns in a cubed volume.": "Previene los nacimientos en un volumen cúbico.",
+  "Silk Touch Module": "Módulo de toque de seda",
+  "Specializes a modular tool with Fortune VII": "Especializa una herramienta modular con Fortuna VII",
+  "Specializes a modular weapon for  Looting VII": "Especializa un arma modular para Botín VII",
+  "Stops fluids from flowing into adjacent blocks.": "Detiene el flujo de fluidos hacia bloques adyacentes.",
+  "Sulfur": "Azufre",
+  "The fill or drain side can be toggled with a wrench": "El lado de llenado o drenaje se puede alternar con una llave inglesa",
+  "Too many blocks in the specified area (maximum %s, specified %s)": "Demasiados bloques en el área especificada (máximo %s, especificado %s)",
+  "Utilizes the full extent of the modular tool to snipe its target": "Utiliza la extensión completa de la herramienta modular para disparar su objetivo"
+ }
+}

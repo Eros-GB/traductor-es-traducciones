@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Backup started...": "¡Inicio de la copia de seguridad…",
+  "Merging backups completed successfully": "Fusión de copias de seguridad completada con éxito",
+  "Not enough space on disk to create backup. Aborted!": "No hay suficiente espacio en el disco para crear la copia de seguridad. ¡Abortado!",
+  "Not only modified files are being backed up, please check your configuration file": "No se están respaldando solo archivos modificados, comprueba tu archivo de configuración"
+ }
+}

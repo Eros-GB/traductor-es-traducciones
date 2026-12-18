@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s a chest to deposit contents.": "%s un cofre para depositar el contenido.",
+  "%s a chest to withdraw matching contents.": "%s un cofre para retirar el contenido coincidente.",
+  "Holds %s different items, up to %s of each.": "Almacena %s objetos diferentes, hasta %s de cada uno.",
+  "Only simple items(no data) are allowed inside the Pocket Storage Unit.": "Solo se permiten objetos simples (sin datos) dentro de la unidad de almacenamiento de bolsillo.",
+  "Pocket Storage Unit Tier: 1": "Unidad de almacenamiento de bolsillo nivel: 1",
+  "Pocket Storage Unit Tier: 2": "Unidad de almacenamiento de bolsillo nivel: 2",
+  "Pocket Storage Unit Tier: 3": "Unidad de almacenamiento de bolsillo nivel: 3",
+  "Pocket Storage Unit Tier: 4": "Unidad de almacenamiento de bolsillo nivel: 4",
+  "Press <%s> for info.": "Pulsa <%s> para más información.",
+  "Storage Unit Migrated.": "Unidad de almacenamiento migrada.",
+  "Storage Unit Upgraded.": "Unidad de almacenamiento mejorada.",
+  "on pickup, voids excess.": "al recoger, descarta el exceso."
+ }
+}

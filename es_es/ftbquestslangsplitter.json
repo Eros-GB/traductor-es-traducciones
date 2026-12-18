@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "File at %s already exists, skipping...": "El archivo en %s ya existe, omitiendo...",
+  "You are in edit mode and looks like a lang file was saved, remember to split it when you are fully done!": "Estás en modo edición y parece que se ha guardado un archivo de idioma, ¡recuerda dividirlo cuando hayas terminado por completo!",
+  "You don't have permission to run this command": "No tienes permiso para ejecutar este comando"
+ }
+}

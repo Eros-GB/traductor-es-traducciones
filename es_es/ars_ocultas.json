@@ -1,0 +1,11 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Alternate recipe when diamonds are scarce.": "Receta alternativa cuando los diamantes escasean.",
+  "Items can also be pushed into the containment jar using a hopper or starbuncles (any pipe should also work!). Players can also right-click any item directly on the jar. Spirits in Jars exhibit their default behaviour, this means that a Crusher Spirit will automatically process and fling the output in one of directions": "Los objetos también pueden introducirse en el Tarro de contención usando una Tolva o starbuncles (¡cualquier Tubería también debería funcionar!). Los jugadores también pueden hacer clic derecho con cualquier objeto directamente sobre el tarro. Los espíritus en los tarros exhiben su comportamiento predeterminado, esto significa que un Espíritu triturador procesará automáticamente y lanzará el resultado en una de las direcciones.",
+  "Janitor Spirits inside jars have a special property. They automatically try to pickup items nearby and push to inventory next to it. This makes automation super easy!": "Los Espíritus conserjes dentro de los tarros tienen una propiedad especial. Intentan recoger automáticamente los objetos cercanos y empujarlos al inventario adyacente. ¡Esto hace que la automatización sea súper fácil!",
+  "Occultism Spirits can work inside Containment Jars. They maintain their original behaviour and do not decay making them perfect from automations! Spirit Jar will automatically pickup any item in 7x7 centered around it that matches spirit's filter (for crushing spirits, it will automatically pickup any ore that it can process).": "Los espíritus de Occultism pueden trabajar dentro de Tarros de contención. Mantienen su comportamiento original y no se degradan, ¡lo que los hace perfectos para automatizaciones! El Tarro de contención recogerá automáticamente cualquier objeto en un radio de 7x7 centrado en él que coincida con el filtro del espíritu (para los espíritus trituradores, recogerá automáticamente cualquier mena que pueda procesar).",
+  "Sacrificial Altar": "Altar de sacrificio",
+  "You can convert surplus amounts of silver into gold and vice-vera!": "¡Puedes convertir cantidades sobrantes de plata en oro y viceversa!"
+ }
+}

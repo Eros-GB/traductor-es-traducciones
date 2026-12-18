@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "An otherworldly force prevents your teleportation.": "Una fuerza de otro mundo impide tu teletransporte.",
+  "Atom Enlarging Module": "Módulo de ampliación atómica",
+  "Atom Shrinking Module": "Módulo de reducción atómica",
+  "Created a new machine item and gave it to %s.": "Se ha creado un objeto de máquina nuevo y se le ha dado a %s.",
+  "Damage shrinking devices by leaving rooms": "Dañar los dispositivos de reducción al salir de las salas",
+  "Failed to give a new machine to player.": "No se pudo dar una máquina nueva al jugador.",
+  "Generates %s structures upon room creation.": "Genera %s estructuras al crear la sala.",
+  "Hold shift for details.": "Mantén pulsado Mayús para ver detalles.",
+  "Machine at %1$s is bound to a %2$s size room at %3$s": "La máquina en %1$s está vinculada a una sala de tamaño %2$s en %3$s",
+  "Machines are used to make pocket dimensions. Craft a machine and place it in world, then use a Personal Shrinking Device to go inside.": "Las máquinas se utilizan para crear dimensiones de bolsillo. Fabrica una máquina y colócala en el mundo, luego usa un Dispositivo de reducción personal para entrar.",
+  "New spawn point set.": "Nuevo punto de aparición establecido.",
+  "Obtain a breakable wall block.": "Obtén un bloque de pared rompible.",
+  "Player '%1$s' is inside room %2$s.": "El jugador '%1$s' está dentro de la sala %2$s.",
+  "Room [%s] could not be found.": "No se ha podido encontrar la sala [%s].",
+  "Spawn point for room [%s] was changed successfully.": "El punto de aparición para la sala [%s] se ha cambiado correctamente.",
+  "To understand recursion, you must first understand recursion.": "Para entender la recursividad, primero debes entender la recursividad.",
+  "Use the Personal Shrinking Device (PSD) on a machine in order to enter a compact space.": "Usa el Dispositivo de reducción personal (PSD) en una máquina para entrar en un espacio compacto.",
+  "Warning! Unbreakable for non-creative players!": "¡Advertencia! ¡Indestructible para jugadores que no están en modo creativo!",
+  "You fumble with the shrinking device, to no avail. It refuses to work.": "Trasteas con el dispositivo de reducción, pero no sirve de nada. Se niega a funcionar."
+ }
+}

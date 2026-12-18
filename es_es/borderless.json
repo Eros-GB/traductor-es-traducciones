@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A borderless fullscreen which sets the width and height of the window to the monitor's video mode. Additionally, it removes the window's borders to simulate a fullscreen.\n\nThis fullscreen mode is the best option for Windows.": "Una pantalla completa sin bordes que ajusta la anchura y la altura de la ventana al modo de vídeo del monitor. Además, elimina los bordes de la ventana para simular una pantalla completa.\n\nEste modo de pantalla completa es la mejor opción para Windows.",
+  "Automatically chooses the best fullscreen mode for the current operating system. This fullscreen mode is the recommended option.": "Elige automáticamente el mejor modo de pantalla completa para el sistema operativo actual. Este modo de pantalla completa es la opción recomendada.",
+  "Borderless Window is disabled, standard Minecraft fullscreen is used.": "La ventana sin bordes está desactivada, se utiliza la pantalla completa estándar de Minecraft.",
+  "Borderless Window...": "Ventana sin bordes...",
+  "Configuration relating Borderless Window to provide advanced fullscreen options": "Configuración relacionada con la ventana sin bordes para ofrecer opciones avanzadas de pantalla completa",
+  "If the fullscreen mode is not correctly applied, try restarting Minecraft. If it still doesn't work, your operating system might not be fully compatible.": "Si el modo de pantalla completa no se aplica correctamente, intenta reiniciar Minecraft. Si sigue sin funcionar, es posible que tu sistema operativo no sea totalmente compatible.",
+  "The standard Minecraft fullscreen which minimizes the window on focus loss.\n\nThis fullscreen mode is the best option for unknown operating systems.": "La pantalla completa estándar de Minecraft que minimiza la ventana al perder el foco.\n\nEste modo de pantalla completa es la mejor opción para sistemas operativos desconocidos.",
+  "The standard Minecraft fullscreen, but the window will always be visible when the focus is lost. The window may be always on top, depending on the current operating system.\n\nThis fullscreen mode is the best option for most Linux distributions supporting X11.": "La pantalla completa estándar de Minecraft, pero la ventana siempre será visible cuando se pierda el foco. La ventana puede estar siempre encima, dependiendo del sistema operativo actual.\n\nEste modo de pantalla completa es la mejor opción para la mayoría de las distribuciones de Linux compatibles con X11.",
+  "The standard Minecraft fullscreen, but the window will switch to a windowed mode once the window loses focus.": "La pantalla completa estándar de Minecraft, pero la ventana cambiará a modo ventana una vez que pierda el foco."
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Axis too large! Max size is: %d. Size was: %d": "¡Eje %s demasiado grande! El tamaño máximo es: %d. El tamaño era: %d",
+  "Area too large! Max size is: %d. Size was: %d": "¡Área demasiado grande! El tamaño máximo es: %d. El tamaño era: %d",
+  "Building Gadget": "Dispositivo de construcción",
+  "Copy Paste Gadget": "Dispositivo de copiar y pegar",
+  "Copying Coordinates Failed.": "Error al copiar las coordenadas.",
+  "Cut Paste Gadget": "Dispositivo de cortar y pegar",
+  "Destruction Gadget": "Dispositivo de destrucción",
+  "Exchanging Gadget": "Dispositivo de intercambio",
+  "Name Required for Redprints. Please try again.": "Se requiere un nombre para los planos. Por favor, inténtalo de nuevo.",
+  "Not enough energy for cut, need: %d. Have: %d": "No hay suficiente energía para el corte, se necesitan: %d. Tienes: %d",
+  "Redprint": "Redprint",
+  "Render Block (DO NOT USE)": "Bloque de renderizado (NO USAR)",
+  "Template": "Plantilla",
+  "Template Manager": "Gestor de plantillas",
+  "This name is already in use, either delete it with commands or give a new name.": "Este nombre ya está en uso, elimínalo con comandos o introduce un nombre nuevo.",
+  "Tool already has cut data stored - click again to OVERWRITE this data": "La herramienta ya tiene datos de corte almacenados: haz clic de nuevo para SOBREESCRIBIR estos datos",
+  "Undo Failed: Chunks are not loaded (Too far away): %s": "Error al deshacer: los fragmentos (chunks) no están cargados (demasiado lejos): %s",
+  "Use absolute mode to switch to block coordinates": "Usa el modo absoluto para cambiar a coordenadas de bloque"
+ }
+}

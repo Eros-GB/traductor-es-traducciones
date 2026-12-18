@@ -1,0 +1,14 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s Capacitor": "%s Condensador",
+  "%s Energy Cell": "%s Celda de Energía",
+  "%s Jetpack": "%s Propulsor dorsal",
+  "%s Thruster": "%s Propulsor",
+  "Advanced Coil": "Bobina avanzada",
+  "Basic Coil": "Bobina básica",
+  "Elite Coil": "Bobina de élite",
+  "Leather Strap": "Correa de cuero",
+  "Ultimate Coil": "Bobina definitiva"
+ }
+}

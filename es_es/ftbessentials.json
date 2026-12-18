@@ -1,0 +1,19 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Added item(s) from kit '%s' to focused inventory": "Se han añadido objetos del kit \"%s\" al inventario seleccionado",
+  "Could not find a valid location to teleport to!": "¡No se ha podido encontrar una ubicación válida a la que teletransportarse!",
+  "Found good location after %s attempt(s) @ %s": "Se ha encontrado una buena ubicación tras %s intento(s) en %s",
+  "Invalid duration format. Expected: <number>[smhdw]": "Formato de duración no válido. Se esperaba: <number>[smhdw]",
+  "Kit \"%s\" is a one-time use kit (already given to \"%s\")": "El kit \"%s\" es de un solo uso (ya se le ha entregado a \"%s\")",
+  "Looking for random location...": "Buscando una ubicación aleatoria...",
+  "Maximum teleport distance cannot be less than minimum!": "¡La distancia máxima de teletransporte no puede ser menor que la mínima!",
+  "Not enough space in inventory to store kit": "No hay suficiente espacio en el inventario para guardar el kit",
+  "Player %s has been muted by %s - duration: %s": "El jugador %s ha sido silenciado por %s - duración: %s",
+  "Player is online! Use regular /tp command instead": "¡El jugador está conectado! Usa el comando /tp normal en su lugar",
+  "Teleportation from your dimension is not allowed!": "¡No está permitido teletransportarse desde tu dimensión!",
+  "Teleportation to this dimension is not allowed!": "¡No está permitido teletransportarse a esta dimensión!",
+  "Y-level too low! Homes must be set above Y=%s": "¡Nivel Y demasiado bajo! Los hogares deben establecerse por encima de Y=%s",
+  "You can't use chat, you've been muted by an admin!": "¡No puedes usar el chat, un administrador te ha silenciado!"
+ }
+}

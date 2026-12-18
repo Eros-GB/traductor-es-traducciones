@@ -1,0 +1,17 @@
+{
+ "revisadas": {},
+ "ia": {
+  "<Pressione Shift>": "<Presiona Shift>",
+  "Atrator": "Atractor",
+  "Botas de Vidro": "Botas de vidrio",
+  "Empurrador": "Expulsor",
+  "Este bloco apenas permite que entidades, itens, criaturas, jogadores, ... se movam em uma determinada direção": "Este bloque solo permite que entidades, objetos, criaturas, jugadores, ... se muevan en una dirección determinada",
+  "Este bloco atrai entidades, itens, criaturas, jogadores, ... de uma distância igual à força do sinal de redstone que recebe": "Este bloque atrae entidades, objetos, criaturas, jugadores, ... a una distancia igual a la fuerza de la señal de redstone que recibe",
+  "Este bloco empurra entidades, itens, criaturas, jogadores, ... de uma distância igual à força do sinal de redstone que recebe": "Este bloque empuja entidades, objetos, criaturas, jugadores, ... a una distancia igual a la fuerza de la señal de redstone que recibe",
+  "Isso força entidades, itens, criaturas, jogadores, ... a se moverem em uma determinada direção": "Esto obliga a entidades, objetos, criaturas, jugadores, ... a moverse en una dirección determinada",
+  "Parede de Sentido Único": "Pared de sentido único",
+  "Restrições": "Restricciones",
+  "Se você usar estas botas, o Atrator, Empurrador e Sentido Único não terão efeito sobre você": "Si usas estas botas, el Atractor, Expulsor y Sentido único no tendrán efecto sobre ti",
+  "Sentido Único": "Sentido único"
+ }
+}

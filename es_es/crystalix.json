@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allows certain mobs to pass through this block": "Permite que ciertas criaturas atraviesen este bloque",
+  "Allows you to place water in the same block as this one": "Permite colocar agua en el mismo bloque que este",
+  "Bordered Crystalix Glass": "Cristal de crystalix con borde",
+  "Clear Crystalix Glass": "Cristal de crystalix transparente",
+  "Crystalix Glass": "Cristal de crystalix",
+  "Crystalix Wand": "Varita de crystalix",
+  "Error sending Crystalix property change to server: %s": "Error al enviar el cambio de propiedad de Crystalix al servidor: %s",
+  "Fully indestructible and increased mining time": "Totalmente indestructible y con un tiempo de minado aumentado",
+  "Redstone will be conducted through this block": "La redstone se conducirá a través de este bloque",
+  "Will not display a shade thrown by other blocks": "No mostrará la sombra proyectada por otros bloques",
+  "You seem to have a large selection of blocks. This may take a few seconds": "Parece que tienes una gran selección de bloques. Esto puede tardar unos segundos"
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "revisadas": {},
+ "ia": {
+  "'Include Non-Ageable' will treat any 'non-ageable' mob as an adult.": "'Incluir no envejecibles' tratará a cualquier criatura 'no envejecible' como un adulto.",
+  "An entity will be accepted if it matches ALL of the filters in this group.": "Una entidad será aceptada si coincide con TODOS los filtros de este grupo.",
+  "An entity will be accepted if it matches ANY of the filters in this group.": "Una entidad será aceptada si coincide con CUALQUIERA de los filtros de este grupo.",
+  "Applies to tamable mobs that are not owned by a player.": "Se aplica a criaturas domesticables que no pertenecen a un jugador.",
+  "Build Error: Found invalid block \"%s\" at %s.": "Error de construcción: Se encontró un bloque no válido \"%s\" en %s.",
+  "Build Error: Unable to complete structure! Missing required block(s) \"%s\".": "Error de construcción: ¡No se puede completar la estructura! Falta(n) el/los bloque(s) requerido(s) \"%s\".",
+  "Combines item info hud and block info hud into one for convenience.": "Combina el HUD de información de objetos y el HUD de información de bloques en uno solo por comodidad.",
+  "Contents Saved.": "Contenido guardado.",
+  "Displays information about certain draconic blocks when you are looking at them.\nDisabled by default": "Muestra información sobre ciertos bloques dracónicos cuando los miras.\nDesactivado por defecto",
+  "Displays information about certain draconic items when you are holding them.\nDisabled by default": "Muestra información sobre ciertos objetos dracónicos cuando los tienes en la mano.\nDesactivado por defecto",
+  "Drop stack here to set\nOr click to clear": "Suelta la pila aquí para establecerla\nO haz clic para borrar",
+  "Fuzzy match will ignore damage and NBT.\nExact match will only detect an identical item stack.": "La coincidencia difusa ignorará el daño y el NBT.\nLa coincidencia exacta solo detectará una pila de objetos idéntica.",
+  "Match mode when no stack is specified.": "Modo de coincidencia cuando no se especifica ninguna pila.",
+  "Search available item tags.": "Buscar etiquetas de objeto disponibles.",
+  "Search...": "Buscar...",
+  "Select from entity list.": "Seleccionar de la lista de entidades.",
+  "This filter applies to all players.\nUnless a specific player name is entered.": "Este filtro se aplica a todos los jugadores.\nA menos que se introduzca un nombre de jugador específico."
+ }
+}

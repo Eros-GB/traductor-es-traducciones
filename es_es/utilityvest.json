@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Hold %s + a number key to open the quick-select menu": "Mantén %s + una tecla numérica para abrir el menú de selección rápida",
+  "Press %s to insert items matching your filters into the vest's inventory": "Pulsa %s para insertar los objetos que coincidan con tus filtros en el inventario del chaleco",
+  "Set filters via %s + a number key. Load filters via %s + a number key": "Establece filtros mediante %s + una tecla numérica. Carga filtros mediante %s + una tecla numérica"
+ }
+}

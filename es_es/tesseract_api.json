@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Can run %s recipes in batches.": "Puede ejecutar %s recetas en lotes.",
+  "Runs in batches of up to %d at %s the EU cost.": "Se ejecuta en lotes de hasta %d a %s el coste en EU."
+ }
+}
