@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Editing this field will only result in the regeneration of the documentation text files.": "Editar este campo solo provocará la regeneración de los archivos de texto de la documentación.",
+  "Enable generation of documentation files for information about configs?": "¿Activar la generación de archivos de documentación con información sobre las configuraciones?",
+  "Find ValkyrieofNights other mods on CurseForge": "Buscar otros mods de ValkyrieofNights en CurseForge",
+  "If this option is enabled documentation will be generated in the configs directory of the mod explaining what each setting does.": "Si esta opción está activada, se generará documentación en el directorio de configuraciones del mod explicando lo que hace cada ajuste.",
+  "Information Tablet": "Tableta de información",
+  "Search \"@ValkyrieLib Digital Guide\" in JEI for the in game guide": "Busca \"@ValkyrieLib Digital Guide\" en JEI para la guía en el juego",
+  "The documentation is only regenerated when a new version of the mod is out": "La documentación solo se regenera cuando haya una nueva versión del mod",
+  "This controller has no structure to build.": "Este controlador no tiene estructura para construir.",
+  "Try looking at a different side of the CCU.": "Intenta mirar en otro lado de la CCU.",
+  "View ValkyrieofNights projects on Curseforge": "Ver proyectos de ValkyrieofNights en Curseforge"
+ }
+}

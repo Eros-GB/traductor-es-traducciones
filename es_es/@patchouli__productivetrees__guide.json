@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Cuts wood...": "Corta madera...",
+  "Date Palm Juice": "Jugo de palmera datilera",
+  "Date Palm has great juicy trunks, take advantage of it.": "La palmera datilera tiene troncos muy jugosos, aprovéchalo.",
+  "Extracts pollen from leaves.": "Extrae polen de las hojas.",
+  "I'm not gonna list all 159 trees the mod has, you can look in JEI for that. Here's just a description of the machines and functional items the mod offer.$(br2)Use JEI to look up which trees breed together and any other recipe for this mod.": "No voy a listar los 159 árboles que tiene el mod, puedes buscarlo en JEI. Aquí tienes solo una descripción de las máquinas y objetos funcionales que ofrece el mod.$(br2)Usa JEI para buscar qué árboles se cruzan entre sí y cualquier otra receta de este mod.",
+  "If you use bees you need to make sure that the leaves of the two trees you want to breed are withing 4 blocks of the beenest/hive and that the bees have flowers nearby. Each trip to the hive from the flower will trigger a pollination attempt on a nearby leaf.": "Si usas abejas, debes asegurarte de que las hojas de los dos árboles que quieres cruzar estén a menos de 4 bloques del nido/apiario y que las abejas tengan flores cerca. Cada viaje al apiario desde la flor provocará un intento de polinización en una hoja cercana.",
+  "Install in an advanced beehive from Productive Bees to have the bees collect pollen from nearby trees. The collection area is affected by range upgrades. More than one sieve upgrade will not increase the yield.": "Instálalo en un apiario avanzado de Productive Bees para que las abejas recojan polen de los árboles cercanos. El área de recolección se ve afectada por las mejoras de alcance. Más de una mejora de tamiz no aumentará el rendimiento.",
+  "Maple Syrup": "Jarabe de arce",
+  "Maple sap can be extracted from Sugar Maple trees.": "La resina de arce se puede extraer de los arces azucareros.",
+  "Maple sap makes Maple Syrup, delicious, delicious Maple Syrup.": "La resina de arce sirve para hacer jarabe de arce, un delicioso, delicioso jarabe de arce.",
+  "Pollen": "Polen",
+  "Pollen collected by bees can be used to manually pollinates leaves and create new tree species. Check in JEI which trees to be bred together to know which pollen to use on which leaves.": "El polen recogido por las abejas se puede usar para polinizar hojas manualmente y crear nuevas especies de árboles. Consulta en JEI qué árboles cruzar para saber qué polen usar en qué hojas.",
+  "Pollen collected by pollen sifters can be used to manually pollinates leaves and create new tree species. Check in JEI which trees to be bred together to know which pollen to use on which leaves.": "El polen recogido por los tamices de polen se puede usar para polinizar hojas manualmente y crear nuevas especies de árboles. Consulta en JEI qué árboles cruzar para saber qué polen usar en qué hojas.",
+  "Put one tree next to another tree near some bees, profit.$(br)The hive can be simulated and range upgrades increase the working area by 2 blocks per upgrade. Base range is 4.$(br2)Please note that this mod is in beta and not feature complete.$(br)Specifically the growth features for the trees (how they look when grown) are under development.": "Pon un árbol junto a otro cerca de unas abejas y obtén beneficios.$(br)La colmena se puede simular y las mejoras de alcance aumentan el área de trabajo en 2 bloques por mejora. El alcance base es 4.$(br2)Ten en cuenta que este mod está en fase beta y no tiene todas las funciones implementadas.$(br)Específicamente, las características de crecimiento de los árboles (cómo se ven al crecer) están en desarrollo.",
+  "Put one tree next to another tree near some bees, profit.$(br)You can also collect leaves and run them through a pollen sifter to extract pollen. Use the pollen balls on a leaf to pollinate it and get a new tree species.$(br2)Please not that this mod is in beta and not feature complete.$(br1)Specifically the growth features for the trees (how they look when grown) are under development.": "Pon un árbol junto a otro cerca de unas abejas y obtén beneficios.$(br)También puedes recoger hojas y pasarlas por un tamiz de polen para extraer polen. Usa las bolas de polen en una hoja para polinizarla y obtener una nueva especie de árbol.$(br2)Ten en cuenta que este mod está en fase beta y no tiene todas las funciones implementadas.$(br1)Específicamente, las características de crecimiento de los árboles (cómo se ven al crecer) están en desarrollo.",
+  "Sawmill": "Aserradero",
+  "Stripper": "Descortezadora",
+  "Takes the bark off the wood leaving it naked and stripped. Requires an axe to operate.": "Quita la corteza de la madera dejándola desnuda y pelada. Requiere un hacha para funcionar.",
+  "This mod has compatibility with the Tree Tap mod, opening up for some additional tree products to be extracted.": "Este mod es compatible con el mod Tree Tap, lo que permite extraer algunos productos adicionales de los árboles.",
+  "You can use a spyglass to better spot which leaves have been pollinated.": "Puedes usar un catalejo para ver mejor qué hojas han sido polinizadas.",
+  "You do not have Tree Tap installed :sadge:": "No tienes instalado Tree Tap :sadge:"
+ }
+}

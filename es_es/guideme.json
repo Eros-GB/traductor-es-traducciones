@@ -1,0 +1,8 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced Debugging Settings for Guide development": "Ajustes avanzados de depuración para el desarrollo de la Guía",
+  "Always load the original version of GuideME guides, regardless of the currently selected UI language": "Cargar siempre la versión original de las guías de GuideME, independientemente del idioma de la interfaz seleccionado actualmente",
+  "This command only works in single-player.": "Este comando solo funciona en un jugador."
+ }
+}

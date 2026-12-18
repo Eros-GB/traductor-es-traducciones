@@ -1,0 +1,18 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Acquiring Microsoft access token...": "Adquiriendo el token de acceso de Microsoft...",
+  "Acquiring Minecraft access token...": "Adquiriendo el token de acceso de Minecraft...",
+  "Acquiring Xbox XSTS token...": "Adquiriendo el token XSTS de Xbox...",
+  "Acquiring Xbox access token...": "Adquiriendo el token de acceso de Xbox...",
+  "Fetching your Minecraft profile...": "Obteniendo tu perfil de Minecraft...",
+  "If you did not make this change, then this could leak your account token. Do you wish to continue anyway?": "Si no has realizado este cambio, esto podría filtrar el token de tu cuenta. ¿Quieres continuar de todas formas?",
+  "Link copied to clipboard! Please open it in your browser.": "¡Enlace copiado al portapapeles! Ábrelo en tu navegador.",
+  "Please check your browser...": "Comprueba tu navegador...",
+  "Something went wrong! Please go back and try again.": "¡Algo ha ido mal! Vuelve atrás y inténtalo de nuevo.",
+  "Timed out! Please go back and try again.": "¡Se ha agotado el tiempo de espera! Vuelve atrás y inténtalo de nuevo.",
+  "Warning! Non-default options for Microsoft authentication": "¡Advertencia! Opciones no predeterminadas para la autenticación de Microsoft",
+  "You can use this if the link does not open automatically.": "Puedes usar esto si el enlace no se abre automáticamente.",
+  "You may now close this window and return to Minecraft!": "¡Ya puedes cerrar esta ventana y volver a Minecraft!"
+ }
+}

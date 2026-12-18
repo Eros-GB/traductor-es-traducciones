@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s now rests in a less spiky world": "%1$s ahora descansa en un mundo menos espinoso",
+  "%1$s oversaw a spike trying to flee from %2$s": "%1$s supervisó una espina intentando huir de %2$s",
+  "%s Heart(s)": "%s Corazón(es)",
+  "Damage: %s": "Daño: %s",
+  "Diamond Spike": "Pincho de diamante",
+  "Golden Spike": "Pica dorada",
+  "Hold %s for more information": "Mantén %s para más información",
+  "Iron Spike": "Púas de hierro",
+  "Killed mobs do not drop any loot or experience.": "Los mobs muertos no dejan botín ni experiencia.",
+  "Killed mobs drop all loot like when killed by a player. Accepts most sword enchantments via an anvil.": "Los mobs muertos dejan todo el botín como si fueran asesinados por un jugador. Acepta la mayoría de los encantamientos de espada mediante un yunque.",
+  "Killed mobs drop all loot like when killed by a player. Accepts most sword enchantments via an anvil. Resistant to explosions and the wither boss. Does not damage players.": "Los mobs muertos dejan todo el botín como si fueran asesinados por un jugador. Acepta la mayoría de los encantamientos de espada mediante un yunque. Resistente a explosiones y al jefe de descomposición. No daña a los jugadores.",
+  "Killed mobs only drop experience without any loot.": "Los mobs muertos solo dejan experiencia sin botín.",
+  "Killed mobs only drop normal loot without experience.": "Los mobs muertos solo dejan botín normal sin experiencia.",
+  "Netherite Spike": "Púas de netherita",
+  "Shift": "Shift",
+  "Slowly damages mobs, but does not deal a killing blow.": "Daña lentamente a los mobs, pero no causa la muerte.",
+  "Spiky Spikes": "Espinas espinosas",
+  "Stone Spike": "Pincho de piedra",
+  "Wooden Spike": "Pincho de madera"
+ }
+}

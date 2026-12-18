@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A vehicle card. Use the Vehicle Builder to put a vehicle in this card": "Una tarjeta de vehículo. Usa el Constructor de vehículos para colocar un vehículo en esta tarjeta",
+  "Infusing bonus: reduced power consumption": "Bonificación de infusión: consumo de poder reducido",
+  "Infusing bonus: reduced power consumption and increased damage": "Bonificación de infusión: consumo de energía reducido y daño aumentado",
+  "Infusing bonus: reduced power consumption and increased speed": "Bonificación de infusión: consumo de energía reducido y velocidad aumentada",
+  "Scanner": "Escáner",
+  "Sneak right-click on a space chamber controller to set the channel for this card. Right-click in the air to show an overview of the area contents. Insert it in a builder to copy/move the linked area": "Agáchate y haz clic derecho en un controlador de cámara de espacio para establecer el canal de esta tarjeta. Haz clic derecho en el aire para mostrar una visión general del contenido del área. Insértala en un constructor para copiar/mover el área vinculada",
+  "The Mover control screen (page 1). With this block you can control movement of this platform": "La pantalla de control del movilizador (página 1). Con este bloque puedes controlar el movimiento de esta plataforma",
+  "The Mover control screen (page 2). With this block you can control movement of this platform": "La pantalla de control del movilizador (página 2). Con este bloque puedes controlar el movimiento de esta plataforma",
+  "The Mover control screen (page 3). With this block you can control movement of this platform": "La pantalla de control del movilizador (página 3). Con este bloque puedes controlar el movimiento de esta plataforma",
+  "The Mover control screen (page 4). With this block you can control movement of this platform": "La pantalla de control del movilizador (página 4). Con este bloque puedes controlar el movimiento de esta plataforma",
+  "The Mover status screen. With this block you can get more information about this platform": "La pantalla de estado del movilizador. Con este bloque puedes obtener más información sobre esta plataforma",
+  "The controller for the mover system. Place this next to one of the movers": "El controlador del sistema de movilizador. Colócalo junto a uno de los movilizadores",
+  "This block can be used to build a shield. The set of template blocks with the same color should touch the shield projector": "Este bloque se puede usar para construir un escudo. El conjunto de bloques de plantilla del mismo color debe tocar el proyector de escudo",
+  "This block can move vehicles to other movers": "Este bloque puede mover vehículos a otros movilizadores",
+  "This block can quarry areas, pump liquids, move/copy/swap structures, collect items and XP, move entities, build structures, ...": "Este bloque puede extraer áreas, bombear líquidos, mover/copiar/intercambiar estructuras, recoger objetos y experiencia, mover entidades, construir estructuras, ...",
+  "This block is one of the eight corners of an area of space you want to copy/move elsewhere. The other corners should be normal space chamber blocks": "Este bloque es una de las ocho esquinas de un área de espacio que deseas copiar/mover a otro sitio. Las demás esquinas deben ser bloques normales de cámara de espacio",
+  "This card represents an area that can be used by the shield or builder. Sneak right click on builder to start mark mode, then right click to mark two corners of wanted area": "Esta tarjeta representa un área que puede ser usada por el escudo o el constructor. Agáchate y haz clic derecho en el constructor para iniciar el modo de marcado, luego haz clic derecho para marcar las dos esquinas del área deseada",
+  "This machine combines shape cards into a composition card and lets you rotate, flip, and apply boolean operations to each child shape": "Esta máquina combina tarjetas de forma en una tarjeta de composición y permite rotar, voltear y aplicar operaciones booleanas a cada forma hija",
+  "This machine forms a shield out of adjacent template blocks. It can filter based on type of mob and do various things (damage, solid, ...). Use the Smart Wrench to add sections to the shield": "Esta máquina forma un escudo a partir de bloques de plantilla adyacentes. Puede filtrar según el tipo de mob y realizar varias acciones (daño, sólido, ...). Usa la Llave inglesa inteligente para añadir secciones al escudo",
+  "Use in combination with a mover controller": "Usar en combinación con un controlador de movilizador",
+  "Use this card to link with a space chamber": "Usa esta tarjeta para enlazar con una cámara de espacio",
+  "Using a space card linked to a space chamber, this block can make a vehicle in the vehicle card": "Usando una tarjeta de espacio vinculada a una cámara de espacio, este bloque puede crear un vehículo en la tarjeta de vehículo"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Automatically watch config files and reload them when they are changed outside the game.": "Supervisa automáticamente los archivos de configuración y los recarga cuando se modifican fuera del juego.",
+  "Controls automatic config file watching and reload timing.": "Controla la supervisión automática de archivos de configuración y el tiempo de recarga.",
+  "Controls optional MezzConfig diagnostic logging.": "Controla el registro de diagnóstico opcional de MezzConfig.",
+  "Log category and value localization keys that are missing from the active language. Enabled by default in development environments.": "Registra las claves de localización de categorías y valores que no estén en el idioma activo. Activado por defecto en entornos de desarrollo.",
+  "Milliseconds between attempts to start watching config directories that do not exist yet.": "Milisegundos entre intentos de supervisar directorios de configuración que aún no existen.",
+  "Milliseconds to wait after the last filesystem event before reloading changed config files.": "Milisegundos de espera tras el último evento del sistema de archivos antes de recargar los archivos de configuración modificados.",
+  "Requires a game restart to take effect.": "Requiere reiniciar el juego para surtir efecto.",
+  "Requires a world restart to take effect.": "Requiere reiniciar el mundo para surtir efecto."
+ }
+}

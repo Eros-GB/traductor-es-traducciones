@@ -1,0 +1,24 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Advanced Laser Connector": "Conector láser avanzado",
+  "Basic Filter": "Filtro básico",
+  "Card Cloner": "Clonador de tarjetas",
+  "Card Holder": "Soporte para tarjetas",
+  "Card Overclocker": "Tarjeta de overclocking",
+  "Chemical Card": "Tarjeta química",
+  "Counting Filter": "Filtro de conteo",
+  "Data Filter": "Filtro de datos",
+  "Energy Card": "Tarjeta energética",
+  "Fluid Card": "Tarjeta de fluidos",
+  "Laser Connector": "Conector láser",
+  "Laser Node": "Nodo láser",
+  "Laser Wrench": "Llave inglesa láser",
+  "Logic Chip": "Chip lógico",
+  "Mod Filter": "Filtro de mod",
+  "Node Overclocker": "Overclocker de nodo",
+  "Raw Logic Chip": "Chip lógico en bruto",
+  "Redstone Card": "Tarjeta de redstone",
+  "Tag Filter": "Filtro de etiquetas"
+ }
+}

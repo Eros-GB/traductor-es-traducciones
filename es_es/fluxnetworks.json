@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Enables Wireless Charging on your Flux Network": "Habilita la carga inalámbrica en tu red de Flux",
+  "Obtained by compressing Redstone Dust with Bedrock and Obsidian": "Se obtiene comprimiendo Polvo de redstone con Piedra base y Obsidiana",
+  "Provides energy to adjacent blocks actively, removing energy from your Flux Network": "Proporciona energía a bloques adyacentes de forma activa, eliminando energía de tu red de Flux",
+  "Receives energy from adjacent blocks passively, adding energy to your Flux Network": "Recibe energía de bloques adyacentes de forma pasiva, añadiendo energía a tu red de Flux",
+  "The network already has a Flux Controller": "La red ya tiene un Controlador de flux",
+  "The operation requires admin access to perform": "La operación requiere acceso de administrador para realizarse",
+  "The operation requires owner access to perform": "La operación requiere acceso de propietario para realizarse",
+  "You have reached the maximum number of networks you can create": "Has alcanzado el número máximo de redes que puedes crear"
+ }
+}

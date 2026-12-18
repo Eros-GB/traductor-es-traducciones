@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s is not valid for the Energizer's exterior": "%1$s no es válido para el exterior del Energizador",
+  "%1$s is not valid for the Energizer's interior": "%1$s no es válido para el interior del Energizador",
+  "Energizer Active FE Power Port": "Puerto de energía FE activo de energizador",
+  "Energizer Casing": "Carcasa de energizador",
+  "Energizer Computer Port": "Puerto de ordenador de energizador",
+  "Energizer Controller": "Controlador de energizador",
+  "Energizer FE Charging Port": "Puerto de carga FE de energizador",
+  "Energizer Passive FE Power Port": "Puerto de energía FE pasivo de energizador",
+  "Energizer Status Display": "Pantalla de estado de energizador",
+  "Energy Cell": "Celda de energía",
+  "Energy Core": "Núcleo de energía",
+  "Might take a while...": "Podría llevar un tiempo...",
+  "Not enough Controllers. Energizers require at least one": "No hay suficientes controladores. Los Energizadores requieren al menos uno",
+  "Only casing may be used as part of a Energizer's frame": "Solo se puede usar la carcasa como parte del marco de un Energizador",
+  "Sets this Power Port to input mode.": "Establece este puerto de poder en modo de entrada.",
+  "Sets this Power Port to output mode.": "Establece este puerto de poder en modo de salida.",
+  "The amount of energy extracted from the Energizer": "La cantidad de energía extraída del Energizador",
+  "The amount of energy inserted into the Energizer": "La cantidad de energía introducida en el Energizador",
+  "The amount of energy inserted or extracted from the Energizer": "La cantidad de energía introducida o extraída del Energizador",
+  "The maximum amount of energy that can be stored in this Energizer": "La cantidad máxima de energía que puede almacenar este Energizador",
+  "This Energizer part may not be placed in the Energizer's interior": "Esta pieza del Energizador no puede colocarse en el interior del Energizador"
+ }
+}

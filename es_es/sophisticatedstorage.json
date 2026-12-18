@@ -1,6 +1,9 @@
 {
  "revisadas": {},
  "ia": {
-  "Sophisticated Storage": "Sophisticated Storage"
+  "Iron Tank": "Tanque de hierro",
+  "Only Main linked storage can have its tier upgraded": "Solo el almacenamiento principal enlazado puede subir de nivel",
+  "Sophisticated Storage": "Sophisticated Storage",
+  "Use Generic Wood Storage Mod IDs as Allow List": "Usar los ID de mods de Generic Wood Storage como lista de permitidos"
  }
 }

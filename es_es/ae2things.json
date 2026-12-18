@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s has recovered a DISK Drive with the UUID of [%s].": "%s ha recuperado una unidad de DISCO con el UUID [%s].",
+  "Error, given DISK is empty/no uuid found.": "Error, el DISCO indicado está vacío o no se ha encontrado ningún UUID.",
+  "Error, given item is not a DISK.": "Error, el objeto indicado no es un DISCO.",
+  "Failed to recover DISK Drive: UUID [%s] does not exist.": "Error al recuperar la unidad de DISCO: el UUID [%s] no existe.",
+  "ME DISK Drives": "Unidades de dISCO ME"
+ }
+}

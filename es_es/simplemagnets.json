@@ -1,0 +1,9 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Can pick up items and xp up to %d blocks away when activated": "Puede recoger objetos y XP hasta %d bloques de distancia cuando está activado",
+  "Can pick up items and xp up to %d blocks away when activated, items can be filtered": "Puede recoger objetos y XP hasta %d bloques de distancia cuando está activado, los objetos pueden ser filtrados",
+  "Prevents items up to %d blocks away from being attracted by magnets": "Previene que los objetos hasta %d bloques de distancia sean atraídos por imanes",
+  "Prevents items up to %d blocks away from being attracted by magnets, items can be filtered": "Previene que los objetos hasta %d bloques de distancia sean atraídos por imanes, los objetos pueden ser filtrados"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Mod Filter": "Filtro de mod",
+  "Tag Filter": "Filtro de etiquetas",
+  "Transfer only if it has same count as the defined filter": "Transferir solo si tiene la misma cantidad que el filtro definido",
+  "Transfer only if it has the same mod id as the defined filter": "Transferir solo si tiene el mismo id de mod que el filtro definido",
+  "Transfer only if it has the same tag as the defined in the filter": "Transferir solo si tiene la misma etiqueta que la definida en el filtro",
+  "Transfer only if it is the same as the filter": "Transferir solo si es igual al filtro",
+  "Transfer to keep the defined filter amount on the destination": "Transferir para mantener la cantidad del filtro en el destino"
+ }
+}

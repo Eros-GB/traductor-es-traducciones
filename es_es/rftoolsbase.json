@@ -1,0 +1,20 @@
+{
+ "revisadas": {},
+ "ia": {
+  "@aContents: %s stacks\n@fThis block manages your security cards": "@aContents: %s pilas\n@fEste bloque gestiona tus tarjetas de seguridad",
+  "Empty tablet: open the gui to combine with a possible tablet information item": "Tableta vacía: abre la interfaz para combinarla con un posible objeto de información de tableta",
+  "General Smart Wrench. Right-click on air to change mode": "Llave inglesa inteligente general. Haz clic con botón derecho en el aire para cambiar modo",
+  "Infusing bonus: reduced power consumption": "Bonificación de infusión: consumo de poder reducido",
+  "Place this block on a powercell to display information about that cell. Right click with a wrench to change modes": "Coloca este bloque sobre una celda de energía para mostrar información sobre esa celda. Haz clic con una llave inglesa para cambiar modos",
+  "Sneak-right click on an inventory to configure based on contents or sneak-right click on a block to add that block to the filter": "Clic con botón derecho mientras agachas sobre un inventario para configurarlo según su contenido o clic con botón derecho mientras agachas sobre un bloque para añadir ese bloque al filtro",
+  "Tablet containing information: right click for information gui, sneak right click for tablet gui": "Tableta con información: clic derecho para la interfaz de información, clic con botón derecho mientras agachas para la interfaz de la tableta",
+  "Tablet that can be used to reference remote gui's and information": "Tableta que se puede usar para referenciar interfaces remotas e información",
+  "This block can also display power information about any block that supports RF/FE": "Este bloque también puede mostrar información de energía sobre cualquier bloque que soporte RF/FE",
+  "This filter module is used in various situations (XNet, storage, builder, crafter, ...). It can make sure the block only accepts certain items": "Este módulo de filtro se usa en varias situaciones (XNet, almacenamiento, constructor, fabricador, ...). Puede asegurarse de que el bloque solo acepte ciertos objetos",
+  "This guide is the manual for all RFTools based technology mods": "Esta guía es el manual de todas las tecnologías basadas en RFTools",
+  "This item can be used for crafting. It stores ingredients and end result for a recipe": "Este objeto se puede usar para craftear. Guarda los ingredientes y el resultado final de una receta",
+  "Use as a block selector: sneak-right-click to select master block and right-click to associate blocks with master": "Usar como selector de bloques: clic con botón derecho mientras agachas para seleccionar el bloque maestro y clic con botón derecho para asociar bloques con el maestro",
+  "Use as a normal wrench: sneak-right-click to pick up and right-click to rotate": "Usar como una llave inglesa normal: clic con botón derecho mientras agachas para recoger y clic con botón derecho para rotar",
+  "With this machine you can improve most other machines in RFTools in various ways. This needs dimensional shards": "Con esta máquina puedes mejorar la mayoría de las demás máquinas en RFTools de varias formas. Necesita fragmentos dimensionales"
+ }
+}

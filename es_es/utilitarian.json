@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s was killed by angry grass while playing with %2$s": "%1$s fue asesinado por hierba enojada mientras jugaba con %2$s",
+  "%1$s was killed by drit while playing with %2$s": "%1$s fue asesinado por drit mientras jugaba con %2$s",
+  "Angel Block": "Bloque de ángel",
+  "Arriving traders will end up on this block instead of in your face.": "Los comerciantes que lleguen terminarán en este bloque en lugar de en tu cara.",
+  "Draft. Sneak right click to activate.": "Borrador. Agáchate y haz clic derecho para activar.",
+  "Gets visibly excited to see its friends when visiting a slime chunk.": "Se emociona visiblemente al ver a sus amigos cuando visita un chunk de slimes.",
+  "It also hurts. Don't let it be struck by lightning!": "También hace daño. ¡No lo dejes que sea golpeado por la iluminación!",
+  "It hurts. Grass can grow on this.": "Hace daño. La hierba puede crecer aquí.",
+  "Lights up an area on the client side only, it's still dark, you just can't see it.": "Ilumina un área solo en el lado del cliente, sigue oscuro, simplemente no lo ves.",
+  "Mutes sounds within a %s block radius.": "Silencia los sonidos dentro de un radio de %s bloques.",
+  "Outputs a redstone signal based on the dimensions TPS": "Emite una señal de redstone basada en los TPS de la dimensión.",
+  "Place in an outpost to stop raiders from returning": "Colócalo en un puesto avanzado para impedir que los saqueadores regresen",
+  "Redstone Clock": "Reloj de redstone",
+  "Replenishes your breath under water.": "Restaura tu respiración bajo el agua.",
+  "Right click the redstone clock block with an empty hand to change pulse frequency, sneak to increase faster.": "Haz clic derecho en el bloque de reloj de redstone con la mano vacía para cambiar la frecuencia de pulso, agáchate para aumentarla más rápido.",
+  "Sound Muffler": "Silenciador de sonido",
+  "Spawns extra mobs.": "Genera mobs adicionales.",
+  "Stamped and enforced. Sneak right click to deactivate.": "Sellado y aplicado. Agáchate y haz clic derecho para desactivar.",
+  "This carpet is trapped and will kill the trader...you monster :D": "Esta alfombra está atrapada y matará al comerciante... ¡tú monstruo :D",
+  "Tiny Charcoal": "Carbón vegetal pequeño",
+  "Trowel": "Paleta"
+ }
+}

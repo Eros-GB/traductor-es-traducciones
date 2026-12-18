@@ -1,0 +1,12 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Decreases damage from magical damage sources": "Reduce el daño recibido de fuentes de daño mágico",
+  "Increases Damage when dealing critical hits": "Aumenta el daño al realizar golpes críticos",
+  "Increases chance for a high amount of drops on variable count drops": "Aumenta la probabilidad de obtener una mayor cantidad de objetos en botines con cantidad variable",
+  "Increases chance for drops that are not guaranteed": "Aumenta la probabilidad de obtener botines que no están garantizados",
+  "Increases experience drops by blocks and kills": "Aumenta la experiencia soltada por bloques y eliminaciones",
+  "Increases the range at which hostile mobs can detect you": "Aumenta el rango al que los monstruos hostiles pueden detectarte",
+  "Influences the range where you pick up stuff around you": "Influye en el rango en el que recoges objetos a tu alrededor"
+ }
+}

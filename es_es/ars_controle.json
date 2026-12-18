@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%s can not adapt another adaptive Filter.": "%s no puede adaptar otro Filtro adaptativo.",
+  "%s can not be part of another adaptive Filter.": "%s no puede ser parte de otro Filtro adaptativo.",
+  "%s requires the next glyph to be a Filter.": "%s requiere que el siguiente glifo sea un Filtro.",
+  "%s requires the next two glyphs to be Filters.": "%s requiere que los dos siguientes glifos sean Filtros.",
+  "Cleared target.": "Diana eliminada.",
+  "Linking other players is not allowed.": "No está permitido enlazar a otros jugadores.",
+  "Portable Brazier Relay": "Repetidor de brasero portátil",
+  "Scryer's Linkage": "Enlace de vidente",
+  "Set target to %s in %s.": "Diana establecida en %s en %s.",
+  "Set target to block at %s in %s.": "Diana establecida en el bloque en %s en %s.",
+  "Set target to yourself.": "Diana establecida en ti mismo.",
+  "Temporal Stability Sensor": "Sensor de estabilidad temporal",
+  "The Portable Brazier Relay allows you to carry the effects of a ritual on you. This requires the ritual brazier to stay loaded and have a supply of source.": "El Repetidor de brasero portátil te permite llevar los efectos de un ritual contigo. Esto requiere que el Brasero ritual permanezca cargado y tenga un suministro de fuente.",
+  "The Remote lets you remotely configure blocks and entities that the Dominion Wand can.\nIt has two radial menus, one for configuring which end of the connection is locked (first or second) accessible when holding Shift, and another for the mode of selection (single or multiple) accessible when not holding Shift.\nTo use it, first crouch and use it on the thing you would like to configure.": "El Control remoto te permite configurar remotamente bloques y entidades que la Varita de Dominio puede.\nTiene dos menús radiales, uno para configurar qué extremo de la conexión está bloqueado (primero o segundo), accesible al mantener pulsado Mayús, y otro para el modo de selección (único o múltiple), accesible al no mantener pulsado Mayús.\nPara usarlo, primero agáchate y úsalo en la cosa que te gustaría configurar.",
+  "The Scryer's Linkage links to another block, allowing machines to interact with its linked block from distance places. It is capable of linking items, liquids, energy, redstone, and a few other things. To configure it, use a Dominion Wand first on the block you want to link to, then on the linkage.": "El Enlace de vidente se conecta a otro bloque, permitiendo que las máquinas interactúen con su bloque enlazado desde lugares distantes. Es capaz de enlazar objetos, líquidos, energía, redstone y algunas otras cosas. Para configurarlo, usa una Varita de Dominio primero en el bloque al que quieres enlazar, y luego en el enlace.",
+  "The Temporal Stability Sensor shows how unstable the time of the world is. Using a comparator, you can find out how close the world is to lagging, with higher redstone output meaning the world is closer to lagging. You can use this to turn off farms automatically to prevent the server from lagging.": "El Sensor de estabilidad temporal muestra cuán inestable es el tiempo del mundo. Usando un comparador, puedes averiguar qué tan cerca está el mundo de sufrir lag, donde una mayor salida de redstone significa que el mundo está más cerca de sufrir lag. Puedes usar esto para apagar granjas automáticamente y evitar que el servidor sufra lag.",
+  "The Warp Scroll Holder allows you to easily open and close warp portals to your desired destinations. Simply replace one of your portal frames with a Warp Scroll Holder in an appropriate direction and insert a Warp Scroll while having some Source within 10 blocks.": "El Soporte de pergaminos de teletransportación te permite abrir y cerrar fácilmente portales de teletransporte a tus destinos deseados. Simplemente reemplaza uno de los marcos de tu portal con un Soporte de pergaminos de teletransportación en la dirección adecuada e inserta un Pergamino de Teletransportación mientras tengas algo de Fuente en un radio de 10 bloques.",
+  "The Warping Spell Prism allows you to warp a spell projectile to anywhere in the world, even across dimensions!": "El Prisma de hechizos de teletransporte te permite teletransportar un proyectil de hechizo a cualquier parte del mundo, ¡incluso entre dimensiones!",
+  "Then, you can use it again on other blocks or entities depending on what the thing you are configuring accepts.\nFor example, selecting a Storage Lectern with Locking Last allows you to link inventories with ease.\nSelecting a Starbuncle with Locking First would let you select many inventories to deposit items to.\nWhen you are finished, left clicking air will clear the Remote's target.": "Luego, puedes usarlo de nuevo en otros bloques o entidades dependiendo de lo que acepte la cosa que estás configurando.\nPor ejemplo, seleccionar un atril de almacenamiento con Bloqueo último te permite enlazar inventarios con facilidad.\nSeleccionar un Starbunco con Bloqueo primero te permitiría seleccionar muchos inventarios para depositar objetos.\nCuando hayas terminado, hacer clic izquierdo en el aire eliminará la diana del Control remoto.",
+  "Warp Scroll Holder": "Soporte de pergaminos de teletransportación",
+  "Warping Spell Prism": "Prisma de hechizos de teletransporte"
+ }
+}

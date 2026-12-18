@@ -1,0 +1,13 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A tool with the %s affix can convert between these blocks.": "Una herramienta con el afijo %s puede convertir estos bloques entre sí.",
+  "Fired arrows are unaffected by gravity.": "Las flechas disparadas no se ven afectadas por la gravedad.",
+  "Malice intertwines with %s and fully claims your item!": "¡La malicia se entrelaza con %s y reclama tu objeto por completo!",
+  "Press %s to toggle all Movement Speed and Step Height bonuses.": "Pulsa %s para activar o desactivar todas las bonificaciones de velocidad de movimiento y altura de paso.",
+  "Press %s to toggle all Movement Speed bonuses.": "Pulsa %s para activar o desactivar todas las bonificaciones de velocidad de movimiento.",
+  "Press %s to toggle all Step Height bonuses.": "Pulsa %s para activar o desactivar todas las bonificaciones de altura de paso.",
+  "Shift-right-click a block to select a target.": "Mantén pulsado Mayús y haz clic derecho en un bloque para seleccionar una diana.",
+  "Your boots do not have an attribute toggle affix.": "Tus botas no tienen un afijo de activación de atributos."
+ }
+}

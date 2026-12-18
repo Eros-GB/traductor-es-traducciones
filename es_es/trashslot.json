@@ -1,0 +1,15 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Allow Deletion While TrashSlot is Invisible": "Permitir borrado mientras la ranura de basura está invisible",
+  "List of items that cannot be deleted, in comma-separated format of \"modid:name\".": "Lista de objetos que no se pueden borrar, en formato \"modid:nombre\" separado por comas.",
+  "Not recommended, but this will allow you to use the keybinds for deleting items even if the trash slot itself is hidden.": "No recomendado, pero permitirá usar las teclas de borrado incluso si la ranura de basura está oculta.",
+  "Press %s to enable the trash slot for this screen!": "Pulsa %s para activar la ranura de basura en esta pantalla!",
+  "Set to true if you want the delete keybindings to work in creative as well. Note: Items will be deleted permanently in creative, regardless of instantDeletion setting!": "Activa si quieres que las teclas de borrado funcionen también en creativo. Nota: Los objetos se borrarán permanentemente en creativo, sin importar la configuración instantDeletion!",
+  "This causes the deletion slot to delete items instantly, similar to Creative Mode.": "Hace que la ranura de borrado elimine los objetos instantáneamente, similar al Modo Creativo.",
+  "Trash slot locked. Press %s to unlock it.": "Ranura de basura bloqueada. Pulsa %s para desbloquearla.",
+  "Trash slot unlocked. Press %s to lock it.": "Ranura de basura desbloqueada. Pulsa %s para bloquearla.",
+  "TrashSlot will show a hint the first time the trash slot is toggled off or can be enabled on a supported screen. Set to false to disable.": "La ranura de basura mostrará una pista la primera vez que se desactive o puede activarse en una pantalla compatible. Establece a false para desactivar.",
+  "You've toggled off the trash slot! Press %s to re-enable it.": "¡Has desactivado la ranura de basura! Pulsa %s para volver a activarla."
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds some new uses for slime\n\nLicense: https://github.com/MincraftEinstein/UsefulSlime/blob/main/LICENSE.md": "Añade algunos nuevos usos para slime\n\nLicencia: https://github.com/MincraftEinstein/UsefulSlime/blob/main/LICENSE.md",
+  "Allows the player to keep momentum and continue bouncing endlessly below 1.5 blocks of fall distance by holding the jump key": "Permite al jugador mantener el impulso y seguir rebotando sin fin con menos de 1,5 bloques de caída al mantener la tecla de salto",
+  "Bouncing Damages Slime Boots": "Daño por rebote a las botas de slime",
+  "Bouncy Slime Block": "Bloque de slime saltarín",
+  "Hang Climbing Damages Slime Helmet": "Daño por trepar al techo a la casco de slime",
+  "Jello": "Gelatina",
+  "License": "Licencia",
+  "Max Slippery Slime Block Speed": "Velocidad máxima del bloque de slime resbaladizo",
+  "Should Slime Boots be damaged by bouncing": "¿Que las Botas de slime se dañen al rebotar?",
+  "Should Slime Chestplates and Slime Leggings be damaged by wall climbing (not including already climbable blocks)": "¿Que la Pechera y Pantalones de slime se dañen al trepar paredes (excluyendo bloques ya escalables)?",
+  "Should the Slime Helmet be damaged by climbing on the ceiling": "¿Que la Casco de slime se dañe al trepar sobre el techo?",
+  "Slime Boot Surfing": "Surf con botas de slime",
+  "Slime Boots": "Botas de slime",
+  "Slime Chestplate": "Pechera de slime",
+  "Slime Helmet": "Casco de slime",
+  "Slime Leggings": "Pantalones de slime",
+  "Slime Sling": "Honda de slime",
+  "Slippery Slime Block": "Bloque de slime resbaladizo",
+  "The maximum speed an entity on a Slippery Slime Block can go.\n\n§cWARNING!§r\nSetting this to a high value can cause lag due to entities being sent hundreds\\thousands of blocks away": "La velocidad máxima que puede alcanzar una entidad sobre un Bloque de slime resbaladizo.\n\n§c¡ADVERTENCIA!§r\nEstablecer un valor alto puede provocar lag al enviar entidades cientos\\miles de bloques de distancia",
+  "This block is a WIP and may have its ID changed in the future": "Este bloque es un WIP y su ID puede cambiar en el futuro",
+  "Useful Slime Config": "Configuración de slime útil",
+  "Wall Climbing Damages Slime Chestplate And Leggings": "Daño por trepar paredes a la pechera y pantalones de slime"
+ }
+}

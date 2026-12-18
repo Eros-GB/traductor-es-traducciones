@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A ferramenta já possui dados de recorte armazenados - clique novamente para SOBRESCREVER estes dados": "La herramienta ya tiene datos de recorte almacenados; haz clic de nuevo para SOBREESCRIBIR estos datos",
+  "AVISO: Anula itens largados por blocos removidos!!": "AVISO: ¡¡Elimina los objetos soltados por los bloques eliminados!!",
+  "Bloco de Renderização (NÃO USE)": "Bloque de renderizado (NO USAR)",
+  "Dispositivo de Construção": "Herramienta de construcción",
+  "Dispositivo de Copiar e Colar": "Herramienta de copiar y pegar",
+  "Dispositivo de Destruição": "Herramienta de destrucción",
+  "Dispositivo de Recortar e Colar": "Herramienta de recortar y pegar",
+  "Dispositivo de Troca": "Herramienta de intercambio",
+  "Eixo %s muito grande! O tamanho máximo é: %d. O tamanho era: %d": "¡Eje %s demasiado grande! El tamaño máximo es: %d. El tamaño era: %d",
+  "Energia insuficiente para recortar, necessário: %d. Possui: %d": "Energía insuficiente para recortar, se necesitan: %d. Tienes: %d",
+  "Este nome já está em uso, exclua-o com comandos ou dê um novo nome.": "Este nombre ya está en uso, elimínalo con comandos o elige un nombre nuevo.",
+  "Falha ao Copiar Coordenadas.": "Error al copiar las coordenadas.",
+  "Falha ao Desfazer: Chunks não estão carregadas (Muito longe): %s": "Error al deshacer: Los chunks no están cargados (demasiado lejos): %s",
+  "Gerenciador de Modelos": "Gestor de plantillas",
+  "Modelo": "Plantilla",
+  "Nome necessário para Redprints. Por favor, tente novamente.": "Se requiere un nombre para los planos (Redprints). Por favor, inténtalo de nuevo.",
+  "Recorte em progresso - por favor, aguarde!": "Recorte en curso, ¡por favor, espera!",
+  "Redprint": "Redprint",
+  "Substituir Blocos (AVISO: Anula Itens Largados)": "Reemplazar bloques (AVISO: Elimina los objetos soltados)",
+  "Use o modo absoluto para alternar para coordenadas de bloco": "Usa el modo absoluto para cambiar a coordenadas de bloque",
+  "Área muito grande! O tamanho máximo é: %d. O tamanho era: %d": "¡Área demasiado grande! El tamaño máximo es: %d. El tamaño era: %d"
+ }
+}
