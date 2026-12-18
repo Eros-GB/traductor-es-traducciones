@@ -118,7 +118,7 @@ function pintarMods() {
       texto && !persona && !v ? "Probá con menos palabras o con el nombre del archivo del mod, que a veces es otro. Si no está, pedilo, o traducilo y compartilo: queda a tu nombre." : "Probá con otro país o sacá el filtro de la persona.");
     if (texto && !persona) {
       const a = crear("a", "boton", `Pedir «${texto}»`);
-      a.href = linkPedir(texto, v);
+      a.href = linkPedir(texto);
       li.append(a);
     }
     ul.append(li);

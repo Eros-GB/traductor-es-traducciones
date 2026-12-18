@@ -115,7 +115,7 @@ function pintar() {
       crear("span", "detalle", faltan ? `${faltan === 1 ? "queda" : "quedan"} ${plural(faltan, "texto", "textos")} en inglés` : "completo"));
     if (!indice.has(`${pais}/${x.ns}`) && faltan >= 10) { // nadie lo trajo en este español: se puede pedir
       const a = crear("a", "pedir", "Pedirlo");
-      a.href = linkPedir(x.ns, pais);
+      a.href = linkPedir(x.ns);
       a.target = "_blank";
       a.rel = "noopener";
       a.setAttribute("aria-label", `Pedir la traducción de ${nombreMod(x.ns)}`);

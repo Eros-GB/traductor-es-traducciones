@@ -4,10 +4,9 @@ export const num = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 export const plural = (n, uno, varios) => `${num(n)} ${n === 1 ? uno : varios}`;
 export const PAIS = { es_ar: "Argentina", es_mx: "México", es_es: "España", es_cl: "Chile", es_uy: "Uruguay", es_ve: "Venezuela", es_ec: "Ecuador" };
 const PEDIDOS = "https://github.com/luchomart/traductor-es-traducciones/issues";
-/** El formulario para pedir un mod, con lo que ya se sabe puesto. */
-export function linkPedir(mod, variante) {
+/** El formulario para pedir un mod, con el nombre puesto. El país no: GitHub no completa listas desde el link. */
+export function linkPedir(mod) {
   const q = new URLSearchParams({ template: "pedir-mod.yml", title: `Pedido: ${mod}`, mod });
-  if (PAIS[variante]) q.set("pais", PAIS[variante]);
   return `${PEDIDOS}/new?${q}`;
 }
 export function crear(tag, clase, texto) {
