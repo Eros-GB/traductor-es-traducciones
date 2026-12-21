@@ -1,0 +1,27 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a line to the upper-left corner of the F3 screen to show the HUD FPS.": "Añade una línea en la esquina superior izquierda de la pantalla F3 para mostrar los FPS del HUD.",
+  "Are you sure you want to reset all the configurations?\n\nResetting the configurations might help solve some issues. However, this action cannot be undone.": "¿Seguro que quieres restablecer todas las configuraciones?\n\nRestablecer las configuraciones podría ayudar a solucionar algunos problemas. Sin embargo, esta acción no se puede deshacer.",
+  "Caching for this element is forcefully disabled.": "El almacenamiento en caché para este elemento está desactivado forzosamente.",
+  "Caching for this element is forcefully enabled.": "El almacenamiento en caché para este elemento está activado forzosamente.",
+  "Could not load pass duration data. Please try again later.": "No se han podido cargar los datos de duración de la pasada. Inténtalo de nuevo más tarde.",
+  "Determines whether to enable Gnetum, which distributes HUD updates over multiple frames to improve performance.": "Determina si activar Gnetum, que distribuye las actualizaciones del HUD en varios fotogramas para mejorar el rendimiento.",
+  "Gnetum is working properly.\n\nWhen any performance issues are detected, they will show up here.": "Gnetum funciona correctamente.\n\nCuando se detecte cualquier problema de rendimiento, aparecerá aquí.",
+  "Gnetum will automatically decide whether to cache this element.\n\nCurrent Status: %s": "Gnetum decidirá automáticamente si almacenar este elemento en caché.\n\nEstado actual: %s",
+  "Modded Elements (Post)...": "Elementos de mods (post)...",
+  "Modded Elements (Pre)...": "Elementos de mods (pre)...",
+  "More Options...": "Más opciones...",
+  "Named Elements...": "Elementos nombrados...",
+  "No element is being rendered during pass %d! Consider moving some elements to that pass for the best performance.": "¡No se está renderizando ningún elemento durante la pasada %d! Considera mover algunos elementos a esa pasada para obtener el mejor rendimiento.",
+  "Pass %d is taking too long! Consider moving some elements from that pass to other passes for the best performance.": "¡La pasada %d está tardando demasiado! Considera mover algunos elementos de esa pasada a otras para obtener el mejor rendimiento.",
+  "Performance data is outdated. Come back again after playing for some seconds!": "Los datos de rendimiento están desactualizados. ¡Vuelve a comprobarlo después de jugar unos segundos!",
+  "Performance issues found! Click for details.": "¡Se han encontrado problemas de rendimiento! Haz clic para ver los detalles.",
+  "Reset Configurations...": "Restablecer configuraciones...",
+  "Search...": "Buscar...",
+  "Specifies the maximum framerate of the HUD. Priority is lower than the number of passes setting.": "Especifica la tasa de fotogramas máxima del HUD. Tiene menor prioridad que el ajuste de número de pasadas.",
+  "Specifies the total number of passes. Higher number provides better performance, but will make the HUD update slower.\n\nThe maximum framerate of the HUD will be the quotient of the game FPS divided by the number of passes.": "Especifica el número total de pasadas. Un número mayor proporciona un mejor rendimiento, pero hará que el HUD se actualice más lentamente.\n\nLa tasa de fotogramas máxima del HUD será el cociente de los FPS del juego divididos por el número de pasadas.",
+  "Uses a lower resolution for the HUD framebuffer based on current GUI scale. May cause HUDs to feel \"blurry\" and may not be compatible with all mods.": "Utiliza una resolución más baja para el búfer de fotogramas del HUD según la escala de la interfaz actual. Puede hacer que los HUD se vean \"borrosos\" y puede no ser compatible con todos los mods.",
+  "When set to a lower value than the HUD Framerate Limit, allows temporarily reducing the HUD FPS when in GUI screens. This can help improve performance in GUIs.": "Cuando se establece en un valor inferior al límite de tasa de fotogramas del HUD, permite reducir temporalmente los FPS del HUD al estar en pantallas de interfaz. Esto puede ayudar a mejorar el rendimiento en las interfaces."
+ }
+}

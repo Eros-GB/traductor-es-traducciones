@@ -2,8 +2,12 @@
  "revisadas": {},
  "ia": {
   "Parrot shoulder follows player animations": "Animación de loro en el hombro",
+  "Sodium fast vertex writing": "Escritura rápida de vértices de Sodium",
   "Sulfur Cube block default animation": "Animación por defecto del bloque de Cubo de azufre",
+  "The swing_progress value if the entity is swinging its left arm, otherwise 0": "El valor de swing_progress si la entidad agita su brazo izquierdo; de lo contrario, 0",
+  "The swing_progress value if the entity is swinging its right arm, otherwise 0": "El valor de swing_progress si la entidad agita su brazo derecho; de lo contrario, 0",
   "Will automatically make Sulfur Cube internal blocks animate by default, this is equivalent to having a 'sulfur_cube_block' attachment in the model's 'cube' part with offset 0,0,0.": "Hará que los bloques internos del Cubo de azufre se animen automáticamente por defecto; esto es equivalente a tener un anclaje 'sulfur_cube_block' en la parte 'cube' del modelo con un desplazamiento de 0,0,0.",
-  "Will automatically make parrot shoulder position follow the animated player position by default, this is not equivalent to the `parrot_left` and `parrot_right` attachment points as these will not rotate.": "Hará que la posición del loro en el hombro siga automáticamente la posición animada del jugador por defecto; esto no es equivalente a los puntos de anclaje `parrot_left` y `parrot_right`, ya que estos no rotarán."
+  "Will automatically make parrot shoulder position follow the animated player position by default, this is not equivalent to the `parrot_left` and `parrot_right` attachment points as these will not rotate.": "Hará que la posición del loro en el hombro siga automáticamente la posición animada del jugador por defecto; esto no es equivalente a los puntos de anclaje `parrot_left` y `parrot_right`, ya que estos no rotarán.",
+  "Writes custom model cubes directly into Sodium's vertex buffers\nwhich is faster than the vanilla path EMF must otherwise use for them.\nOnly has an effect with Sodium (or Embeddium on 1.20.1) installed.\nAlways skipped during resource reloading.\nThe 'emf.sodiumVertexWriter' JVM system property overrides this setting if set.": "Escribe cubos de modelos personalizados directamente en los búferes de vértices de Sodium,\nlo cual es más rápido que la ruta estándar que EMF debe usar en caso contrario.\nSolo tiene efecto si Sodium (o Embeddium en 1.20.1) está instalado.\nSiempre se omite durante la recarga de recursos.\nLa propiedad del sistema JVM 'emf.sodiumVertexWriter' anula este ajuste si está establecida."
  }
 }

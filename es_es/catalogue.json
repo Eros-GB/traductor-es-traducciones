@@ -26,6 +26,8 @@
   "Search": "Buscar",
   "Show Dependencies": "Mostrar dependencias",
   "Show Dependents": "Mostrar dependientes",
+  "Show Internal Libraries": "Mostrar bibliotecas internas",
+  "Show only mods with updates": "Mostrar solo mods con actualizaciones",
   "Sort": "Ordenar",
   "This menu is provided by Catalogue. Click here to open the CurseForge page for this mod!": "Este menú lo proporciona Catalogue. ¡Haz clic aquí para abrir la página de CurseForge de este mod!",
   "Update: %s": "Actualización: %s",

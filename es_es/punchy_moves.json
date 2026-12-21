@@ -1,0 +1,29 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A new version is out.": "Hay una nueva versión disponible.",
+  "A short tour of your third-person camera, your emotes and your settings. Use Next or the arrow keys to go on. You can skip it now and replay it any time with Replay tutorial in the Camera tab.": "Un breve recorrido por tu cámara en tercera persona, tus gestos y tus ajustes. Usa Siguiente o las flechas del teclado para continuar. Puedes omitirlo ahora y volver a verlo en cualquier momento con Repetir tutorial en la pestaña de la cámara.",
+  "Adjust framing for bows, crossbows and throwables.": "Ajusta el encuadre para arcos, ballestas y objetos lanzables.",
+  "Adjust framing when aiming at a nearby block.": "Ajusta el encuadre al apuntar a un bloque cercano.",
+  "Adjust framing when using spears and tridents.": "Ajusta el encuadre al usar lanzas y tridentes.",
+  "Already downloaded: enable Fluid & Foolish": "Ya descargado: activa Fluid & Foolish",
+  "Camera, Features and Shortcuts are in the column on the left. Opening the panel does not switch the camera on.": "Cámara, Características y Atajos están en la columna de la izquierda. Abrir el panel no enciende la cámara.",
+  "Coordinated camera and manual mirroring are not implemented yet. Experimental Full uses Spatial's camera.": "La cámara coordinada y el espejo manual aún no están implementados. El modo completo experimental usa la cámara de Spatial.",
+  "Experimental FULL — cursor, arm and torso": "COMPLETO experimental: cursor, brazo y torso",
+  "Frame the held map while looking down.": "Encuadra el mapa que sostienes al mirar hacia abajo.",
+  "In Camera, Horizontal moves the camera sideways, Vertical sets its height, Depth its distance and Field of View how wide you see. Scroll for the rotation sliders. While you drag one, only it stays on screen so you can judge the view; let go to see the panel again.": "En Cámara, Horizontal mueve la cámara lateralmente, Vertical establece su altura, Profundidad su distancia y Campo de visión la amplitud con la que ves. Usa la rueda del ratón para los controles deslizantes de rotación. Mientras arrastras uno, solo ese permanece en pantalla para que puedas evaluar la vista; suéltalo para volver a ver el panel.",
+  "Install Punchy First Person to open this menu. Punchy Moves works separately and does not include it.": "Instala Punchy First Person para abrir este menú. Punchy Moves funciona por separado y no lo incluye.",
+  "Keep the rendered body attached to the ladder.": "Mantiene el cuerpo representado sujeto a la escalera de mano.",
+  "Open compatibility modes and visual options.": "Abre los modos de compatibilidad y las opciones visuales.",
+  "Open the wheel and click an emote to play it; the X in the middle closes it. Each card shows its own shortcut. The emotes on offer come from your animation pack.": "Abre la rueda y haz clic en un gesto para reproducirlo; la X del centro la cierra. Cada tarjeta muestra su propio atajo. Los gestos disponibles provienen de tu paquete de animaciones.",
+  "Punchy Moves is not compatible with:\n%s\n\nThese projects also animate the player and may cause conflicts. Disable or remove them.": "Punchy Moves no es compatible con:\n%s\n\nEstos proyectos también animan al jugador y pueden causar conflictos. Desactívalos o elimínalos.",
+  "Smooth framing during elytra flight.": "Encuadre fluido durante el vuelo con élitros.",
+  "Smooth framing while balancing on fences.": "Encuadre fluido al mantener el equilibrio en vallas.",
+  "Smooth framing while climbing ladders.": "Encuadre fluido al trepar por escaleras de mano.",
+  "Switch the custom camera on in Camera. Features decides how the camera moves at fences, on ladders, with an elytra and near blocks, how it aims a bow or crossbow, and whether your body faces a ladder.": "Activa la cámara personalizada en Cámara. Características decide cómo se mueve la cámara en las vallas, en las escaleras de mano, con unos élitros y cerca de bloques, cómo apunta con un arco o una ballesta, y si tu cuerpo mira hacia una escalera de mano.",
+  "The camera key switches the custom camera on and off. The orbit key lets the camera circle your character without turning the body, while WASD still moves you; press it again to take the camera back.": "La tecla de la cámara activa y desactiva la cámara personalizada. La tecla de órbita permite que la cámara gire alrededor de tu personaje sin girar el cuerpo, mientras WASD te sigue moviendo; vuelve a pulsarla para recuperar la cámara.",
+  "To use Punchy Moves animations, download and enable the Fluid & Foolish resource pack.": "Para usar las animaciones de Punchy Moves, descarga y activa el paquete de recursos Fluid & Foolish.",
+  "Use pack attacks with Better Combat's timing.": "Usa ataques en grupo con la sincronización de Better Combat.",
+  "Your keys are listed here. Open Minecraft key binds to change them, under Punchy Moves. To see this guide again, use Replay tutorial in the Camera tab.": "Tus teclas se muestran aquí. Abre los controles de Minecraft para cambiarlos, en Punchy Moves. Para volver a ver esta guía, usa Repetir tutorial en la pestaña Cámara."
+ }
+}

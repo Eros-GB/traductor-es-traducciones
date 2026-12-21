@@ -2,6 +2,7 @@
  "revisadas": {},
  "ia": {
   "%s seconds remaining.": "Quedan %s segundos.",
+  "/lootr barrel | barrel <loot-table> | chest | chest <loot-table> | cart | cart <loot-table> | shulker | shulker <loot-table> | convert | custom <id> | refresh | decay": "/lootr barril | barril <loot-table> | cofre | cofre <loot-table> | vagoneta | vagoneta <loot-table> | shulker | shulker <loot-table> | convertir | personalizado <id> | actualizar | descomponer",
   "/lootr cart | cart <loot-table> | %s | custom-chest | custom-area <x> <y> <z> <x> <y> <z> | refresh | decay | open_as <player> | open_as_uuid <uuid> | id | openers | clear <player> | cclear <entity matcher>": "/lootr cart | cart <loot-table> | %s | custom-chest | custom-area <x> <y> <z> <x> <y> <z> | refresh | decay | open_as <player> | open_as_uuid <uuid> | id | openers | clear <player> | cclear <coincidencia de entidad>",
   "All Blocks that Convert to Lootr Containers": "Todos los bloques que se convierten en contenedores de Lootr",
   "Blocks Cats Can Sit On": "Bloques donde los gatos se pueden sentar",

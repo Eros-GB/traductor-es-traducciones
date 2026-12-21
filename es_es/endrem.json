@@ -1,7 +1,12 @@
 {
  "revisadas": {},
  "ia": {
+  "A New Protector...": "Un nuevo protector...",
   "End Remastered": "End Remastered",
-  "The portal is not built correctly": "El portal no está construido correctamente"
+  "The portal is not built correctly": "El portal no está construido correctamente",
+  "§7§oA holy talisman said to protect its owner from bad luck": "§7§oUn talismán sagrado que, según se dice, protege a su dueño de la mala suerte",
+  "§7§oA powerful yet destructive artifact; the Piglins swore to protect it at the cost of their lives": "§7§oUn artefacto poderoso pero destructivo; los piglins juraron protegerlo a costa de sus vidas",
+  "§7§oRemembrance of the past lives of those who live in death": "§7§oRecuerdo de las vidas pasadas de aquellos que viven en la muerte",
+  "§7§oThose who followed this eye were never seen again; rumors say they found the great city of Atlantis, or lost their way trying": "§7§oAquellos que siguieron este ojo nunca fueron vistos de nuevo; los rumores dicen que encontraron la gran ciudad de la Atlántida, o que se perdieron intentándolo"
  }
 }

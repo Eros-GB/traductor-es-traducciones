@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Anemometer": "Anemómetro",
+  "Displays wind direction": "Muestra la dirección del viento",
+  "Displays wind strength": "Muestra la fuerza del viento",
+  "East": "Este",
+  "Into Wind points towards the source; With Wind points downwind.": "Contra el viento apunta hacia la fuente; A favor del viento apunta hacia donde sopla.",
+  "Living Wind": "Living Wind",
+  "North": "Norte",
+  "Northeast": "Noreste",
+  "Northwest": "Noroeste",
+  "Pinwheel": "Molinillo de viento",
+  "Random Pinwheel Tilt": "Inclinación aleatoria del molinillo",
+  "Slightly tilt placed pinwheels around their base. Wall mounting angles remain.": "Inclina ligeramente los molinillos colocados alrededor de su base. Los ángulos de montaje en pared permanecen.",
+  "South": "Sur",
+  "Southeast": "Sureste",
+  "Southwest": "Suroeste",
+  "West": "Oeste",
+  "Wind Pointer": "Indicador de viento",
+  "Wind Pointer Direction": "Dirección del indicador de viento",
+  "Wind blowing toward %s": "Viento soplando hacia %s",
+  "Wind strength: %s": "Fuerza del viento: %s",
+  "Wind: Calm": "Viento: Calma"
+ }
+}

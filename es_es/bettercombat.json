@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
+  "Attack player animations to be shown. Only recommended to change if custom camera mods in use.": "Animaciones de ataque del jugador que se mostrarán. Solo se recomienda cambiar si se usan mods de cámara personalizados.",
   "Mine with weapon whitelist": "Minar con lista blanca de armas",
   "Weapons with an ID that matches this regex can always mine blocks, even when 'Mine with weapons' is disabled": "Las armas con un ID que coincida con esta expresión regular siempre pueden minar bloques, incluso cuando «Minar con armas» está desactivado"
  }

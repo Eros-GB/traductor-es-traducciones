@@ -1,6 +1,7 @@
 {
  "revisadas": {},
  "ia": {
-  "Unaltered Anvils": "Yunques inalterados"
+  "Unaltered Anvils": "Yunques inalterados",
+  "Use %s + %s to set a new name without an anvil.": "Usa %s + %s para establecer un nombre nuevo sin necesidad de un yunque."
  }
 }

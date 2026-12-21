@@ -1,0 +1,16 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Can be placed on furniture.": "Se puede colocar sobre muebles.",
+  "Changes the look of blocks.": "Cambia el aspecto de los bloques.",
+  "Right-click with a cushion to change the bed's pillow color.": "Haz clic derecho con un cojín para cambiar el color de la almohada de la cama.",
+  "Right-click with a cushion to change the block's look.": "Haz clic derecho con un cojín para cambiar el aspecto del bloque.",
+  "Right-click with a hammer to change the block's look.": "Haz clic derecho con un martillo para cambiar el aspecto del bloque.",
+  "Right-click with a hammer to change the block's shape.": "Haz clic derecho con un martillo para cambiar la forma del bloque.",
+  "Right-click with a sheet to change the bedsheets.": "Haz clic derecho con una sábana para cambiar las sábanas de la cama.",
+  "Right-click with a sheet to change the block's look.": "Haz clic derecho con una sábana para cambiar el aspecto del bloque.",
+  "Right-click with any item to place it on the plate.": "Haz clic derecho con cualquier objeto para colocarlo en el plato.",
+  "Right-click with wood or stone to change the counter surface.": "Haz clic derecho con madera o piedra para cambiar la superficie de la encimera.",
+  "Shift-right-click with a hammer to change the block's look.": "Mantén pulsado Mayús y haz clic derecho con un martillo para cambiar el aspecto del bloque."
+ }
+}

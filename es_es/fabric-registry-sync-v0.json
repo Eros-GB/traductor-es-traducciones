@@ -1,0 +1,10 @@
+{
+ "revisadas": {},
+ "ia": {
+  " See the client logs for more details.\nThe following registry entry namespaces may be related:\n\n": " Consulta los registros del cliente para obtener más detalles.\nLos siguientes espacios de nombres de entradas de registro podrían estar relacionados:\n\n",
+  "And %d more...": "Y %d más...",
+  "Received %d registry entries that are unknown to this client.\n": "Se han recibido %d entradas de registro desconocidas para este cliente.\n",
+  "Received a registry entry that is unknown to this client.\n": "Se ha recibido una entrada de registro desconocida para este cliente.\n",
+  "This is usually caused by a mismatched mod set between the client and server.": "Esto suele deberse a una discrepancia en los mods instalados entre el cliente y el servidor."
+ }
+}

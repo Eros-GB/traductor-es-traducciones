@@ -23,6 +23,7 @@
   "Not Enough Crashes Configuration": "Configuración de Not Enough Crashes",
   "Restart Minecraft": "Reiniciar Minecraft",
   "Show crash log": "Mostrar registro de error",
+  "Show crash log (old)": "Mostrar registro de errores (antiguo)",
   "The following mod(s) have been identified as potential causes:": "Se han identificado los siguientes mod(s) como posibles causas:",
   "This will be always disabled (even if the config is set to true) when Iris is installed.": "Esto estará siempre desactivado (incluso si la configuración está establecida en verdadero) cuando Iris esté instalado.",
   "This will be always disabled (even if true) when certain mods are installed.": "Esto estará siempre desactivado (incluso si es verdadero) cuando ciertos mods estén instalados.",

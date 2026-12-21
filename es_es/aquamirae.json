@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "A Scuttler's favorite treat. Some simply can't stop eating it.": "El manjar favorito de un corroeplayas. Algunos simplemente no pueden parar de comerlo.",
+  "An eerie glow that never fades.": "Un brillo misterioso que nunca se desvanece.",
+  "Can be consumed as food, reducing its durability by {durability}.": "Se puede consumir como comida, lo que reduce su durabilidad en {durability}.",
+  "Can't find the configuration you're looking for? Feel free to ask for help or request a new configuration on the %s Discord server.": "¿No encuentras la configuración que buscas? No dudes en pedir ayuda o solicitar una nueva configuración en el servidor de Discord de %s.",
+  "Controls how Aquamirae spawns are added to biomes tagged with aquamirae:ice_maze.\n\n§fOVERRIDE§7 – Replaces all existing spawns with Aquamirae spawns.\n\n§fMERGE§7 – Adds Aquamirae spawns while keeping existing spawns.\n\n§fNONE§7 – Disables Aquamirae spawns entirely.": "Controla cómo se añaden las apariciones de Aquamirae a los biomas etiquetados con aquamirae:ice_maze.\n\n§fOVERRIDE§7 – Reemplaza todas las apariciones existentes con las de Aquamirae.\n\n§fMERGE§7 – Añade apariciones de Aquamirae manteniendo las existentes.\n\n§fNONE§7 – Desactiva por completo las apariciones de Aquamirae.",
+  "Controls where the Shell Horn can be used.\n\n§fEVERYWHERE§7 – The Shell Horn can be used anywhere.\n\n§fICE_MAZE§7 – The Shell Horn can only be used within the Ice Maze, regardless of dimension.\n\n§fTHE_MAELSTROM§7 – The Shell Horn can only be used in The Maelstrom dimension.": "Controla dónde se puede usar el cuerno de concha.\n\n§fEVERYWHERE§7 – El cuerno de concha se puede usar en cualquier lugar.\n\n§fICE_MAZE§7 – El cuerno de concha solo se puede usar dentro del laberinto de hielo, sin importar la dimensión.\n\n§fTHE_MAELSTROM§7 – El cuerno de concha solo se puede usar en la dimensión del remolino.",
+  "Cooldown between attempts to use the Shell Horn.": "Tiempo de espera entre intentos de usar el cuerno de concha.",
+  "Dead Sea Scroll": "Pergamino del mar muerto",
+  "Delay between using the Shell Horn and spawning Captain Cornelia or reporting a failed summon.": "Retraso entre el uso del cuerno de concha y la aparición de la capitana Cornelia o el aviso de fallo en la invocación.",
+  "Edit...": "Editar...",
+  "How far from the point of use to search for a valid location to spawn Captain Cornelia.": "Distancia desde el punto de uso para buscar una ubicación válida donde aparezca la capitana Cornelia.",
+  "How frequently this mob spawns relative to other mobs.": "Frecuencia con la que aparece esta criatura en relación con otras.",
+  "Its gentle current hastens nearby swimmers.": "Su suave corriente acelera a los nadadores cercanos.",
+  "Maximum number of this mob spawned in a group.": "Número máximo de esta criatura que aparece en un grupo.",
+  "Minimum number of this mob spawned in a group.": "Número mínimo de esta criatura que aparece en un grupo.",
+  "Supplies air underwater and prevents freezing in the icy waters of the Ice Maze.": "Suministra aire bajo el agua y evita la congelación en las aguas heladas del laberinto de hielo.",
+  "The Exiled Fellow - Forsaken Drownage": "The Exiled Fellow - Forsaken Drownage",
+  "Vertical offset of Captain Cornelia's spawn position from the water surface.": "Desplazamiento vertical de la posición de aparición de la capitana Cornelia respecto a la superficie del agua.",
+  "Whether this mob can spawn through the Aquamirae spawning system.": "Indica si esta criatura puede aparecer mediante el sistema de generación de Aquamirae.",
+  "Your attacks inflict Superconductor for {duration} seconds. Striking an affected enemy triggers a chain discharge that jumps to nearby affected enemies, shocking them for {shock_duration} seconds. When lightning strikes an affected enemy, it also strikes nearby affected enemies.": "Tus ataques infligen superconductor durante {duration} segundos. Atacar a un enemigo afectado desencadena una descarga en cadena que salta a los enemigos afectados cercanos, aturdiéndolos durante {shock_duration} segundos. Cuando un rayo alcanza a un enemigo afectado, también alcanza a los enemigos afectados cercanos.",
+  "[color=light_purple]Summons Captain Cornelia.[/color] [/br][/br] Can be used near water in the Ice Maze.": "[color=light_purple]Invoca a la capitana Cornelia.[/color] [/br][/br] Se puede usar cerca del agua en el laberinto de hielo."
+ }
+}

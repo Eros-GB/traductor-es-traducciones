@@ -18,6 +18,7 @@
   "Enchanting Commands": "Comandos de encantamiento",
   "End Portal Recipe": "Receta del portal del End",
   "Entity Information": "Información de entidades",
+  "Extended Creative Inventory": "Inventario creativo extendido",
   "Full Brightness Toggle": "Alternar brillo máximo",
   "GUI Clock": "Reloj en la interfaz",
   "GUI Followers": "Seguidores de interfaz",
@@ -54,6 +55,7 @@
   "Village Spawn Point": "Punto de aparición en aldea",
   "Villager Death Messages": "Mensajes de muerte de aldeanos",
   "Villager Names": "Nombres de aldeanos",
-  "Void Vanguards": "Vanguardias del vacío"
+  "Void Vanguards": "Vanguardias del vacío",
+  "World Border": "World Border"
  }
 }

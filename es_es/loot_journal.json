@@ -1,0 +1,7 @@
+{
+ "revisadas": {},
+ "ia": {
+  "If the server has Loot Journal installed, it reports exact pickup amounts (partial pickups, backpacks). Enable this to ignore those reports and rely only on what the client can see. Use it if the same pickup is ever shown twice.": "Si el servidor tiene instalado Loot Journal, informa de las cantidades exactas recogidas (recogidas parciales, mochilas). Activa esto para ignorar esos informes y depender solo de lo que el cliente puede ver. Úsalo si alguna vez se muestra la misma recogida dos veces.",
+  "Ignore Server Pickups": "Ignorar recogidas del servidor"
+ }
+}

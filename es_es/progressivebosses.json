@@ -1,0 +1,32 @@
+{
+ "revisadas": {},
+ "ia": {
+  "%1$s was acidballed by %2$s": "%1$s recibió una bola ácida de %2$s",
+  "%1$s was charged by %2$s": "%1$s fue cargado por %2$s",
+  "Armored Wither": "Wither acorazado",
+  "Corrupted Dragon": "Dragón corrupto",
+  "Corrupted End Crystal": "Cristal del End corrupto",
+  "Corrupted Ender Dragon": "Enderdragón corrupto",
+  "Corrupted Soul Sand": "Arena de almas corrupta",
+  "Corruption level: %d": "Nivel de corrupción: %d",
+  "Dragon Minion": "Esbirro del dragón",
+  "Elder Guardian Spike": "Púas de guardián anciano",
+  "Elder Minion": "Esbirro anciano",
+  "Ender Dragon": "Enderdragón",
+  "Entity %s is not valid": "La entidad %s no es válida",
+  "It's gonna exploooode": "Va a explotaaaar",
+  "Kill a Wither and flee before it explodes": "Mata a un Wither y huye antes de que explote",
+  "Kill the strongest Dragon": "Mata al dragón más fuerte",
+  "Kill the strongest Wither": "Mata al Wither más fuerte",
+  "Nether Star Shard": "Fragmento de estrella del Nether",
+  "Seems like you're approaching an Ocean Monument, until you defeat all the Elder guardians ... or unless you flee ... you'll not be able to break blocks.": "Parece que te estás acercando a un monumento oceánico; hasta que derrotes a todos los guardianes ancianos... o a menos que huyas... no podrás romper bloques.",
+  "Summoned %s with difficulty %d": "Se ha invocado a %s con dificultad %d",
+  "Summoner Wither": "Wither invocador",
+  "This dimension can't stand this corruption level. The nether might work.": "Esta dimensión no soporta este nivel de corrupción. Puede que el Nether funcione.",
+  "Ultimate Wither": "Wither definitivo",
+  "Use it in the middle of the Wither summoning structure": "Úsalo en el centro de la estructura de invocación del Wither",
+  "Wither": "Wither",
+  "Wither Minion": "Esbirro del Wither",
+  "You may get more than one by slaying Dragons": "Puedes conseguir más de uno matando dragones"
+ }
+}

@@ -16,6 +16,7 @@
   "Removed team stage: %s": "Etapa de equipo eliminada: %s",
   "Set property %s to %s": "Propiedad %s establecida en %s",
   "Team %s already exists!": "¡El equipo %s ya existe!",
+  "Team name is too short! (must be >=3 characters)": "¡El nombre del equipo es demasiado corto! (debe tener >=3 caracteres)",
   "Your party has %s / %s lives remaining!": "¡A tu equipo le quedan %s / %s vidas!",
   "Your party has lost a life! %s / %s lives remaining!": "¡Tu equipo ha perdido una vida! ¡Quedan %s / %s vidas!",
   "Your party has run out of lives! Can't invite new members!": "¡A tu equipo se le han acabado las vidas! ¡No se pueden invitar nuevos miembros!",

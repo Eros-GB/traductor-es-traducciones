@@ -1,0 +1,26 @@
+{
+ "revisadas": {},
+ "ia": {
+  "Adds a generated network of paths and trails to the overworld, with biome-specific styles and roadside decorations like cairns, signposts and lamps. Fully configurable through datapacks.": "Añade una red generada de caminos y senderos al mundo principal, con estilos específicos de bioma y decoraciones en los arcenes como mojones, señales y farolas. Totalmente configurable mediante paquetes de datos.",
+  "Adds a generated network of paths and trails to the overworld, with biome-specific surfaces and scattered decorations like cairns, signposts and shrines. Fully configurable through datapacks.": "Añade una red generada de caminos y senderos al mundo principal, con superficies específicas de bioma y decoraciones dispersas como mojones, señales y santuarios. Totalmente configurable mediante paquetes de datos.",
+  "Cloth Config needed": "Se necesita Cloth Config",
+  "CurseForge": "CurseForge",
+  "Desert Village Roads": "Caminos de aldea del desierto",
+  "GitHub Releases": "Lanzamientos de GitHub",
+  "How often each path network lays a path, from 0% (never) to 100% (every time). Changes apply when a world starts, to paths not laid yet. Lowering one only leaves paths out; it never moves a path. A server uses its own config/moogs_paths.json.": "Con qué frecuencia cada red de caminos genera un camino, desde el 0% (nunca) hasta el 100% (siempre). Los cambios se aplican al iniciar un mundo, a los caminos que aún no se hayan generado. Reducir el valor solo elimina caminos; nunca los mueve. Un servidor usa su propio archivo config/moogs_paths.json.",
+  "Ko-fi": "Ko-fi",
+  "Modrinth": "Modrinth",
+  "Moog's Paths": "Moog's Paths",
+  "Path rarity": "Rareza de caminos",
+  "Plains Village Roads": "Caminos de aldea de la llanura",
+  "Savanna Village Roads": "Caminos de aldea de la sabana",
+  "Snowy Village Roads": "Caminos de aldea nevados",
+  "Taiga Village Roads": "Caminos de aldea de la taiga",
+  "The path rarity sliders need Cloth Config. Without it, set each path's chance (0 to 100) in config/moogs_paths.json.": "Los controles deslizantes de rareza de caminos necesitan Cloth Config. Si no la tienes, establece la probabilidad de cada camino (de 0 a 100) en config/moogs_paths.json.",
+  "Voyager Desert House": "Casa de viajero del desierto",
+  "Voyager House": "Casa de viajero",
+  "Voyager Small Swamp House": "Casa pequeña de viajero del pantano",
+  "Voyager Tall House": "Casa alta de viajero",
+  "config/%s can't be read, so changes here won't be saved. Fix or delete the file.": "No se puede leer config/%s, por lo que los cambios aquí no se guardarán. Corrige o borra el archivo."
+ }
+}
